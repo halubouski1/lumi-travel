@@ -1,0 +1,53 @@
+@use '../abstract/index' as *;
+
+.header {
+  position: absolute;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  padding: 34px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+  @include font($size: 3.4rem, $weight: 100);
+
+  @include media-laptop-xl {
+    @include font($size: 1.2rem, $weight: 500);
+    padding: 16px;
+  }
+
+  @include media-laptop-lg {
+    @include font($size: 1.1rem, $weight: 500);
+    padding: 15px;
+  }
+
+  @include media-laptop {
+    @include font($size: 1rem, $weight: 500);
+    padding: 15px;
+
+  }
+
+  @include media-tablet-lg {
+    gap: 19px;
+  }
+
+  @include media-tablet {
+    padding: 12px 10px;
+  }
+}
+
+.header__title {
+  color: #fff;
+  @extend %font-esh;
+  justify-self: center;
+
+  &_black {
+    color: $color-black;
+  }
+}
+
+
+.header__button {
+  justify-self: start;
+}

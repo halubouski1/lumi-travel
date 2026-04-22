@@ -1,0 +1,140 @@
+@use '../abstract/index' as *;
+
+.popular-categories {
+  color: $color-white;
+  padding: 0 20px;
+  @include media-tablet {
+    padding: 0 15px;
+    margin-bottom: 20px;
+  }
+}
+
+.popular-categories__header {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 0 35px;
+  @include font($size: 3.5rem, $height: 4.4rem, $weight: 400);
+  letter-spacing: -1px;
+  @include media-laptop-xl {
+    @include font($size: 3.2rem, $height: 126%, $weight: 400);
+  }
+  @include media-laptop-lg {
+    @include font($size: 3rem, $height: 126%, $weight: 400);
+  }
+  @include media-tablet-sm {
+    padding: 40px 0;
+    @include font($size: 2rem, $height: 126%, $weight: 400);
+  }
+  @include media-mobile {
+    padding: 30px 0;
+    @include font($size: 2.3rem, $height: 2.7rem, $weight: 400);
+  }
+  @include media-mobile-sm {
+    padding: 30px 0;
+    @include font($size: 2rem, $height: 2.6rem, $weight: 400);
+  }
+}
+
+.popular-categories__card {
+  position: relative;
+  flex-basis: 23.6%;
+
+  &::after {
+    position: absolute;
+    content: '';
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 35%;
+    background: rgba(30, 29, 28, 0.7);
+    filter: blur(100px);
+    @include media-mobile {
+      filter: blur(60px);
+    }
+  }
+}
+
+.popular-categories__content {
+  gap: 25px;
+  margin-bottom: 40px;
+  & > * {
+    @include media-laptop-lg {
+      flex-basis: 23.3%;
+    }
+    @include media-tablet-lg {
+      flex-basis: 22%;
+    }
+  }
+  @include media-tablet {
+    @include columns($width: 47%);
+    gap: 18px;
+  }
+  @include media-mobile {
+    @include columns($width: 48.4%);
+    gap: 8px;
+  }
+}
+
+.popular-categories__title {
+  :last-child {
+    color: #8b8f94;
+  }
+}
+
+.popular-categories__image {
+  width: 100%;
+}
+
+.popular-categories__subtitle {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  padding: 35px 30px;
+  @include font($size: 3.5rem, $height: 3.6rem, $weight: 400);
+  letter-spacing: -1px;
+  @include media-laptop-xl {
+    @include font($size: 3rem, $height: 3.1rem, $weight: 400);
+  }
+  @include media-laptop-lg {
+    @include font($size: 2.8rem, $height: 2.9rem, $weight: 400);
+    padding: 30px;
+  }
+  @include media-laptop {
+    @include font($size: 2.2rem, $height: 2.3rem, $weight: 400);
+    padding: 20px;
+  }
+  @include media-tablet-lg {
+    @include font($size: 1.9rem, $height: 2rem, $weight: 400);
+    padding: 10px;
+  }
+  @include media-tablet {
+    padding: 20px 10px;
+  }
+  @include media-mobile-sm {
+    @include font($size: 1.6rem, $height: 1.7rem, $weight: 400);
+  }
+}
+
+.popular-categories__button {
+  width: 285px;
+  margin: 0 auto 70px;
+  img {
+    rotate: -45deg;
+  }
+  @include media-laptop-xl {
+    width: 275px;
+  }
+  @include media-tablet-sm {
+    display: none;
+  }
+}
+
+.popular-categories__logo {
+  @include media-tablet-sm {
+    display: none;
+  }
+}

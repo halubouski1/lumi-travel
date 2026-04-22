@@ -1,0 +1,137 @@
+@use '../abstract/index' as *;
+
+.hero {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  color: $color-white;
+  height: 1200px;
+  max-height: 100vh;
+
+  &::after {
+    position: absolute;
+    content: '';
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 22%;
+    background: #080302;
+    filter: blur(200px);
+  }
+
+
+
+  @include media-laptop-lg {
+    height: 800px;
+  }
+
+  @include media-laptop {
+    height: 700px;
+  }
+
+
+  @include media-tablet {
+    max-height: calc(var(--fixed-vh) - 50px);
+  }
+}
+
+.hero__video-block {
+  position: absolute;
+  bottom: 0;
+  height: 100%;
+  left: -13%;
+  width: 115%;
+  object-fit: cover;
+}
+
+.hero__content {
+  position: absolute;
+  display: flex;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  padding: 45px;
+
+  @include media-laptop-lg {
+    gap: 30px;
+  }
+
+  @include media-tablet-lg {
+    gap: 25px;
+    padding: 40px;
+  }
+
+  @include media-tablet {
+    padding: 30px;
+  }
+
+  @include media-tablet-sm {
+    padding: 20px;
+  }
+}
+
+.hero__title {
+  @extend %font-forum;
+  letter-spacing: -3px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: fit-content;
+  text-wrap: nowrap;
+  @include font($size: 16rem, $height: 16rem, $weight: 400);
+
+  @include media-laptop-xl {
+    @include font($size: 7.2rem, $height: 6.4rem, $weight: 400);
+  }
+
+  @include media-laptop-lg {
+    @include font($size: 6.5rem, $height: 5rem, $weight: 400);
+  }
+
+  @include media-laptop {
+    @include font($size: 5.5rem, $height: 4rem, $weight: 400);
+  }
+
+  @include media-tablet-lg {
+    @include font($size: 3.6rem, $height: 4rem, $weight: 400);
+    letter-spacing: 0;
+  }
+
+  @include media-mobile-sm {
+    @include font($size: 3.5rem, $height: 3.6rem, $weight: 400);
+  }
+}
+
+.hero__description {
+  width: 442px;
+  letter-spacing: -0.5px;
+  margin: auto auto 0 0;
+  @include font($size: 1.6rem, $height: 2.4rem, $weight: 500);
+
+  @include media-laptop-xl {
+    width: 715px;
+    @include font($size: 1.5rem, $height: 2.8rem, $weight: 400);
+  }
+
+  @include media-laptop-lg {
+    width: 663px;
+    @include font($size: 1.4rem, $height: 2.5rem, $weight: 400);
+  }
+
+  @include media-tablet-lg {
+    width: 60%;
+    @include font($size: 1.2rem, $height: 2rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    width: 70%;
+    @include font($size: 1rem, $height: 1.8rem, $weight: 400);
+  }
+
+  @include media-tablet-sm {
+    display: none;
+  }
+}
