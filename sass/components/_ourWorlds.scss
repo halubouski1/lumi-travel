@@ -1,0 +1,90 @@
+@use '../abstract/index' as *;
+
+.our-worlds__cards {
+  margin: 0 30px;
+
+  @include media-laptop-xl {
+    margin: 0 28px;
+  }
+
+  @include media-laptop-lg {
+    margin: 0 24px;
+  }
+
+  @include media-laptop {
+    margin: 0 20px;
+  }
+}
+
+.our-worlds__card1 {
+  .card__footer-description {
+    max-width: 314px;
+
+    @include media-laptop-xl {
+      max-width: 280px;
+    }
+
+    @include media-laptop-lg {
+      max-width: 240px;
+    }
+
+    @include media-laptop {
+      max-width: 200px;
+    }
+  }
+}
+
+.our-worlds__card2 {
+  .card__footer-description {
+    max-width: 371px;
+
+    @include media-laptop-xl {
+      max-width: 290px;
+    }
+
+    @include media-laptop-lg {
+      max-width: 250px;
+    }
+
+    @include media-laptop {
+      max-width: 230px;
+    }
+  }
+}
+
+.our-worlds__card3 {
+  .card__footer-description {
+    max-width: 385px;
+
+    @include media-laptop-xl {
+      max-width: 340px;
+    }
+
+    @include media-laptop-lg {
+      max-width: 290px;
+    }
+
+    @include media-laptop {
+      max-width: 240px;
+    }
+  }
+}
+
+.our-worlds {
+  .section__title {
+    max-width: 914px;
+
+    @include media-laptop-xl {
+      max-width: 770px;
+    }
+
+    @include media-laptop-lg {
+      max-width: 680px;
+    }
+
+    @include media-laptop {
+      max-width: 600px;
+    }
+  }
+
+}

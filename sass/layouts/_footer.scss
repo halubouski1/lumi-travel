@@ -2,41 +2,55 @@
 
 .footer {
   margin: 0 20px;
-  padding: 80px 0 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.2);
-  color: $color-white;
+  background-color: $color-white;
+  color: $color-text-primary;
+  border-radius: 10px;
+  padding: 60px;
 
-  @include media-tablet-sm {
-    padding-top: 0;
-    border-top: none;
+  @include media-laptop-xl {
+    margin: 0 18px;
+    padding: 60px;
   }
+
+  @include media-laptop-lg {
+    margin: 0 16px;
+    padding: 50px;
+  }
+
 }
 
 .footer__layout {
   display: flex;
-  justify-content: space-between;
-
-  @include media-tablet-sm {
-    flex-direction: column;
-    gap: 50px;
-  }
+  flex-direction: column;
 }
 
 .footer__navigation {
   width: 100%;
   display: grid;
-  gap: 50px;
-  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  grid-template-columns: repeat(4, max-content);
   grid-template-areas: 'a b c d';
+  justify-content: space-between;
+  padding-bottom: 50px;
+  border-bottom: 1px solid $color-text-primary;
+
+  @include media-laptop-xl {
+    padding-bottom: 40px;
+  }
 
   @include media-laptop-lg {
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-    grid-template-areas:
-      'a b'
-      'a c'
-      'a d';
+    padding-bottom: 34px;
   }
+
+  // @include media-laptop-lg {
+  //   grid-template-columns: 1fr 1fr;
+  //   gap: 25px;
+  //   grid-template-areas:
+  //     'a b'
+  //     'a c'
+  //     'a d';
+  // }
 }
 
 .footer__contact-us {
@@ -46,137 +60,181 @@
   flex-direction: column;
   gap: 85px;
 
-  @include media-tablet {
-    width: 125px;
-    gap: 50px;
-    margin-left: 8px;
-  }
 
-  @include media-tablet-sm {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-    margin-left: 0;
-  }
 }
 
 .footer__links {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 34px;
 }
 
 .footer__title {
-  @include font($size: 2.4rem, $height: 2.4rem, $weight: 400);
-  margin-bottom: 20px;
+  @include font($size: 2rem, $height: 2rem, $weight: 500);
+  margin-bottom: 50px;
 
   @include media-laptop-xl {
-    @include font($size: 2.2rem, $height: 2.2rem, $weight: 400);
+    margin-bottom: 40px;
+    @include font($size: 1.8rem, $height: 1.8rem, $weight: 500);
   }
 
-  @include media-tablet {
-    @include font($size: 1.9rem, $height: 1.9rem, $weight: 400);
+  @include media-laptop {
+    margin-bottom: 34px;
+    @include font($size: 1.7rem, $height: 1.7rem, $weight: 500);
   }
 }
 
 .footer__link {
-  @include font($size: 1.7rem, $height: 2.3rem, $weight: 400);
-  letter-spacing: -1px;
-  color: #858585;
+  @include font($size: 1.5rem, $height: 1.5rem, $weight: 500);
 
   @include media-laptop-xl {
-    @include font($size: 1.6rem, $height: 2.1rem, $weight: 400);
+    @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
   }
 
-  @include media-tablet {
-    @include font($size: 1.5rem, $height: 1.9rem, $weight: 400);
+  @include media-laptop {
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
   }
+
 }
 
-.footer__socials {
+.footer__contact-us {
   display: flex;
   flex-direction: column;
-}
+  gap: 100px;
+  width: 100%;
+  padding-top: 56px;
 
-.footer__contacts {
-  display: flex;
-  gap: 15px;
-
-  img {
-    width: 20px;
-    height: 20px;
+  @include media-laptop-xl {
+    gap: 80px;
+    padding-top: 46px;
   }
 
-  @include media-tablet {
-    gap: 10px;
+  @include media-laptop-lg {
+    gap: 70px;
+    padding-top: 40px;
+  }
+
+  @include media-laptop {
+    gap: 60px;
+    padding-top: 30px;
+  }
+}
+
+.footer__controls {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.footer__btn {
+  width: 61px;
+  height: 61px;
+  border-radius: 100%;
+  background-color: $color-text-primary;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    width: 13px;
+    transform: rotate(-90deg);
+  }
+
+  @include media-laptop-xl {
+    width: 52px;
+    height: 52px;
 
     img {
-      width: 16px;
-      height: 16px;
+      width: 12px;
+    }
+  }
+
+  @include media-laptop-lg {
+    width: 47px;
+    height: 47px;
+
+    img {
+      width: 11px;
+    }
+  }
+
+  @include media-laptop {
+    width: 42px;
+    height: 42px;
+
+    img {
+      width: 10px;
     }
   }
 }
 
-.footer__address {
+
+.footer__email {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  @include font($size: 1.7rem, $height: 1.7rem, $weight: 700);
+  align-items: flex-end;
+  gap: 16px;
 
-  :last-child {
-    @include font($size: 1.3rem, $height: 2.2rem, $weight: 400);
-    color: #696969;
+  span:nth-child(1) {
+    @include font($size: 1.6rem, $height: 1.6rem, $weight: 500);
   }
 
-  @include media-tablet {
-    gap: 10px;
-    @include font($size: 1.6rem, $height: 1.6rem, $weight: 700);
+  span:nth-child(2) {
+    @include font($size: 2.2rem, $height: 2.2rem, $weight: 500);
+  }
 
-    :last-child {
-      @include font($size: 1.2rem, $height: 2rem, $weight: 400);
+  @include media-laptop-xl {
+    gap: 14px;
+
+    span:nth-child(1) {
+      @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+    }
+
+    span:nth-child(2) {
+      @include font($size: 1.8rem, $height: 1.8rem, $weight: 500);
+    }
+  }
+
+  @include media-laptop-lg {
+    gap: 12px;
+
+    span:nth-child(1) {
+      @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
+    }
+
+    span:nth-child(2) {
+      @include font($size: 1.7rem, $height: 1.7rem, $weight: 500);
+    }
+  }
+
+  @include media-laptop {
+    gap: 10px;
+
+    span:nth-child(1) {
+      @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
+    }
+
+    span:nth-child(2) {
+      @include font($size: 1.6rem, $height: 1.6rem, $weight: 500);
     }
   }
 }
 
-.footer__logos {
-  margin-top: 80px;
+
+.footer__bottom {
   display: flex;
   justify-content: space-between;
+  @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
 
-  div:last-child {
-    width: 130px;
+  @include media-laptop-xl {
+    @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
   }
 
-  @include media-tablet-sm {
-    flex-direction: column-reverse;
-    gap: 80px;
-    align-items: center;
-
-    div:last-child {
-      width: auto;
-    }
+  @include media-laptop {
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
   }
 }
 
-.footer__logo {
-  width: 130px;
-  height: auto;
-}
-
-.footer__payments {
-  display: flex;
-  gap: 15px;
-
-  img {
-    width: 50px;
-    height: auto;
-  }
-
-  img:nth-child(3) {
-    width: 70px;
-  }
-}
 
 .footer__s1 {
   grid-area: a;
@@ -184,14 +242,21 @@
 
 .footer__s2 {
   grid-area: b;
+  // justify-self: center;
 }
 
 .footer__s3 {
   grid-area: c;
+  justify-self: center;
 }
 
 .footer__s4 {
   grid-area: d;
+  justify-self: end;
+
+  a {
+    text-align: end;
+  }
 }
 
 

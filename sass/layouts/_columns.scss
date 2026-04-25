@@ -1,13 +1,13 @@
 @use '../abstract/index' as *;
 
 .layout-4-column {
-  @include columns($width: 23%);
+  @include columns($n: 4);
 }
 
 .layout-3-column {
-  @include columns($width: 30%);
+  @include columns($n: 3);
 }
 
 .layout-2-column {
-  @include columns($width: 48%);
+  @include columns($n: 2);
 }

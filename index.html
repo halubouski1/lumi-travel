@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="./libs/swiper/swiper-bundle.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css" />
   <link rel="icon" href="./assets/icons/favicon.png" />
-  <title>BRAVEX</title>
+  <title>LUMI</title>
   <script>
     document.documentElement.style.setProperty('--fixed-vh', `${window.innerHeight}px`);
   </script>
@@ -45,22 +45,27 @@
     </div> -->
 
   <header class="header">
-    <button class="header__button icon-button burger-button">
+    <button class="burger-button">
       <span></span>
       <span></span>
       <span></span>
     </button>
 
 
-    <p class="header__title header__title_black">LUMI TRAVEL</p>
+    <p class="header__title">LUMI CLUB</p>
 
-
+    <button class="button header__button">
+      <p>Start Your Journey</p>
+      <div>
+        <img src="./assets/icons/right-arrow.svg" alt="arrow" />
+      </div>
+    </button>
 
   </header>
 
   <main>
     <div class="hero fade-in">
-      <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto" autoplay="">
+      <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto">
         <source src="./assets/video/home-web.mp4" type="video/mp4" media="(min-width: 1000px)" />
         <source src="./assets/video/home-mob.mp4" type="video/mp4" media="(max-width: 999px)" />
       </video>
@@ -70,494 +75,419 @@
           We create personalized premium-class trips where every detail is thought out to perfection. Exclusive itineraries, the best hotels, and impeccable service around the world.
         </p>
       </div>
-    </div>
-
-    <div class="section">
-      <p class="section__label">
-        <img src="./assets/icons/star.svg" alt="" class="section__label-image">
-        <span>Our Worlds</span>
-      </p>
-      Section
-    </div>
-
-    <!-- <div class="popular-categories fade-in">
-        <div class="popular-categories__header">
-          <p class="popular-categories__title">
-            <span>Categorías</span>
-            <span>populares</span>
-          </p>
-          <img src="./assets/icons/logo.svg" alt="" class="popular-categories__logo" />
-        </div>
-        <div class="layout-4-column popular-categories__content">
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories1.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Furniture & Sofas</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories2.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Muebles para Niños</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories3.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Muebles de baño y sanitarios</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories4.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Cocinas</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories5.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Iluminación y espejos</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories6.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Puertas, vidrio y mamparas</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories7.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Decoración y materiales de acabado</p>
-          </div>
-
-          <div class="popular-categories__card">
-            <img src="./assets/img/categories8.webp" alt="" class="popular-categories__image" />
-            <p class="popular-categories__subtitle">Arquitectura y escaleras</p>
-          </div>
-        </div>
-
-        <button class="button popular-categories__button">
-          <span>Ver todas las categorías</span>
-          <img src="./assets/icons/right-arrow.svg" alt="arrow" />
+      <div class="hero__side">
+        <img src="./assets/icons/scale.png" alt="" class="hero__scale">
+        <button class="hero__btn">
+          <img src="./assets/icons/scroll.svg" alt="">
         </button>
       </div>
+    </div>
 
-      <div class="catalog-overview fade-in">
-        <video
-          class="catalog-overview__video-block"
-          muted=""
-          loop=""
-          playsinline=""
-          preload="auto"
-          autoplay="">
-          <source src="./assets/catalog.mp4" type="video/mp4" media="(min-width: 1000px)" />
+    <div class="section section_mb our-worlds">
+      <div class="section__header">
+        <p class="section__label">
+          <img src="./assets/icons/star.svg" alt="" class="section__label-image">
+          <span>Our Worlds</span>
+        </p>
+        <p class="section__title">
+          <span>Access the soul of iconic cities through private </span>
+          <span class="secondary">cultural immersions and hidden addresses</span>
+        </p>
+      </div>
 
-          <source src="./assets/catalog-mobile.mp4" type="video/mp4" media="(max-width: 999px)" />
+      <div class="layout-3-column our-worlds__cards fade-in">
+        <a class="card our-worlds__card1">
+          <img src="./assets/img/ourWorld1.webp" alt="" class="card__image" />
+          <div class="card__content">
+            <div class="card__header">
+              <div class="card__label">
+                <div>
+                  <span>90</span>
+                  <span>+</span>
+                  <span>Start Your Journey</span>
+                </div>
+              </div>
+              <div class="card__rank">
+                <p class="card__id">001</p>
+                <div class="card__stars">
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star"></div>
+                  <div class="card__star"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__footer">
+              <div class="card__footer-title">Urban Discoveries</div>
+              <div class="card__footer-description">Access the soul of iconic cities through private cultural immersions and hidden addresses.</div>
+            </div>
+          </div>
+        </a>
+        <a class="card our-worlds__card2">
+          <img src="./assets/img/ourWorld2.webp" alt="" class="card__image" />
+          <div class="card__content">
+            <div class="card__header">
+              <div class="card__label">
+                <div>
+                  <span>15</span>
+                  <span>+</span>
+                  <span>Start Your Journey</span>
+                </div>
+              </div>
+              <div class="card__rank">
+                <p class="card__id">002</p>
+                <div class="card__stars">
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star card__star_filled"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__footer">
+              <div class="card__footer-title">Untamed Serenity</div>
+              <div class="card__footer-description">Reconnect with the elements through secluded stays in the world’s most breathtaking natural landscapes.</div>
+            </div>
+          </div>
+        </a>
+        <a class="card our-worlds__card3">
+          <img src="./assets/img/ourWorld3.webp" alt="" class="card__image" />
+          <div class="card__content">
+            <div class="card__header">
+              <div class="card__label">
+                <div>
+                  <span>22</span>
+                  <span>+</span>
+                  <span>Start Your Journey</span>
+                </div>
+              </div>
+              <div class="card__rank">
+                <p class="card__id">003</p>
+                <div class="card__stars">
+                  <div class="card__star card__star_filled"></div>
+                  <div class="card__star "></div>
+                  <div class="card__star "></div>
+                  <div class="card__star"></div>
+                  <div class="card__star"></div>
+                </div>
+              </div>
+            </div>
+            <div class="card__footer">
+              <div class="card__footer-title">Epicurean Quests</div>
+              <div class="card__footer-description">Savor the world’s finest flavors through exclusive kitchen access, vineyard secrets, and private chef encounters.</div>
+            </div>
+          </div>
+        </a>
+
+
+      </div>
+
+    </div>
+
+    <div class="section section_mb philosophy">
+      <div class="section__header">
+
+        <p class="section__label">
+          <img src="./assets/icons/planet.svg" alt="" class="section__label-image">
+          <span>Our Philosophy</span>
+        </p>
+        <p class="section__title">
+          <span>Savor the world’s finest flavors </span>
+          <span class="secondary">through exclusive kitchen access</span>
+        </p>
+      </div>
+      <div class="hero philosophy__hero fade-in">
+        <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto" autoplay="">
+          <source src="./assets/video/home-web.mp4" type="video/mp4" media="(min-width: 1000px)" />
+          <source src="./assets/video/home-mob.mp4" type="video/mp4" media="(max-width: 999px)" />
         </video>
-        <div class="catalog-overview__content">
-          <div class="catalog-overview__header">
-            <p class="catalog-overview__title">
-              Descubre tu próxima pieza favorita — Explora el catálogo
+        <div class="hero__content">
+          <div class="philosophy__label">
+            <p><img src="./assets/icons/star-dark.svg" alt="">True luxury is the profound</p>
+            <p>connection to the essence</p>
+            <p>of a destination.</p>
+          </div>
+          <div class="philosophy__content">
+            <img src="./assets/img/world-elepsis.webp" alt="">
+            <div class="philosophy__info">
+
+              <div class="philosophy__title">
+                <p>We design journeys</p>
+                <p>where every detail serves a singular purpose:</p>
+                <p>to<img src="./assets/icons/arrow-curvy.svg" alt="" class="philosophy__arrow">silence the outside</p>
+                <p>world<img src="./assets/icons/globus-white.svg" alt="" class="philosophy__globus">and awaken<span>a personal resonance.</span></p>
+              </div>
+
+              <button class="button">
+                <p>Start Your Journey</p>
+                <div>
+                  <img src="./assets/icons/right-arrow.svg" alt="arrow" />
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <section class="destinations fade-in" id="destinations">
+      <div class="destinations__layout">
+        <div class="destinations__visual">
+          <img src="./assets/img/destinations-bg.webp" alt="Destination" class="destinations__background" />
+
+          <div class="destinations__panel">
+            <p class="destinations__caption">
+              <img src="./assets/icons/house.svg" alt="">
+              Rental of villas and chalets
             </p>
-            <div class="catalog-overview__description">
-              <img src="./assets/icons/logo.svg" alt="" class="catalog-overview__logo" />
-              <p class="catalog-overview__subtitle">
-                Explora nuestras colecciones seleccionadas y descubre muebles que definen el estilo
-                de vida moderno
-              </p>
+
+            <div class="destinations__slider-wrapper swiper" id="destinations-slider">
+              <div class="swiper-wrapper destinations__slider-track">
+                <div class="swiper-slide destinations__slide">
+                  <img src="./assets/img/insights1.webp" alt="Residence" class="destinations__slide-image" />
+                  <p class="destinations__slide-title">Handpicked residences for those who appreciate privacy and premium comfort</p>
+                  <p class="destinations__slide-text">This allows us to design the reality of your journey without compromise.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="destinations__controls">
+              <button class="destinations__control destinations__control_prev" type="button" aria-label="Previous slide">
+                <img src="./assets/icons/right-arrow-prim.svg" alt="">
+              </button>
+              <button class="destinations__control destinations__control_next" type="button" aria-label="Next slide"><img src="./assets/icons/right-arrow-prim.svg" alt=""></button>
             </div>
           </div>
-          <div class="catalog-overview__controls">
-            <button class="button catalog-overview__button">
-              <span>Ver catálogo</span>
-              <img src="./assets/icons/right-arrow.svg" alt="arrow" />
-            </button>
-            <div class="catalog-overview__cards">
-              <button class="button-card catalog-overview__card">
-                Colecciones de sala de estar
-              </button>
-              <button class="button-card catalog-overview__card">
-                Inspiraciones para dormitorios
-              </button>
-              <button class="button-card catalog-overview__card">
-                Espacios de comedor y cocina
-              </button>
-              <button class="button-card catalog-overview__card">
-                Paquetes completos de interiores
-              </button>
+
+          <div class="destinations__scale" aria-hidden="true">
+            <div class="destinations__scale-track">
+              <div class="destinations__scale-progress"></div>
             </div>
           </div>
+          VISUAL
+        </div>
+
+        <div class="destinations__directions">
+          <p class="destinations__description">[Handpicked residences for those who appreciate privacy and premium comfort ]</p>
+          <ul class="destinations__list">
+            <li>
+              <button class="destinations__direction is-active" type="button" data-direction="saint-tropez">Saint-Tropez</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="ramatuelle">Ramatuelle</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="gassin">Gassin</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="grimaud">Grimaud</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="la-croix-valmer">La Croix-Valmer</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="saint-jean-cap-ferrat">Saint-Jean-Cap-Ferrat</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="villefranche-sur-mer">Villefranche-sur-Mer</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="courchevel">Courchevel</button>
+            </li>
+            <li>
+              <button class="destinations__direction" type="button" data-direction="meribel">Meribel</button>
+            </li>
+          </ul>
         </div>
       </div>
+    </section>
 
-      <div class="layout-2-column catalog-overview__mobile">
-        <div class="catalog-overview__mobile-item">
-          <p>Colecciones de sala de estar</p>
-        </div>
-        <div class="catalog-overview__mobile-item">
-          <p>Inspiraciones para dormitorios</p>
-        </div>
-        <div class="catalog-overview__mobile-item">
-          <p>Espacios de comedor y cocina</p>
-        </div>
-        <div class="catalog-overview__mobile-item">
-          <p>Paquetes completos de interiores</p>
-        </div>
-      </div>
+    <div class="technologies">
+      <div class="hero  fade-in">
+        <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto" autoplay="">
+          <source src="./assets/video/home-web.mp4" type="video/mp4" media="(min-width: 1000px)" />
+          <source src="./assets/video/home-mob.mp4" type="video/mp4" media="(max-width: 999px)" />
+        </video>
+        <div class="technologies__content">
+          <img src="./assets/img/world-elepsis.webp" alt="" class="technologies__globus">
+          <div class="technologies__content">
+            <div class="technologies__header">
+              <p>TECHNOLOGIES USED IN PROJECTS</p>
+              <p>LUMI club</p>
+            </div>
+            <div class="technologies__body">
+              <div class="technologies__title">Your Journey Awaits</div>
+              <div class="technologies__subtitle">The first step is a conversation. Share your aspirations below.</div>
 
-      <div class="new-items fade-in">
-        <div class="swiper fade-in" id="new-items-slider">
-          <div class="new-items__header">
-            <p>Novedades</p>
+              <form action="" class="technologies__form">
+                <input type="text" class="input input_lg" placeholder="+1 (000)-000-00-00" name="phone" />
+                <button class="button technologies__button">
+                  <p>Start Your Journey</p>
+                  <div>
+                    <img src="./assets/icons/right-arrow.svg" alt="arrow" />
+                  </div>
+                </button>
+              </form>
+              <p class="technologies__policy">нажимая на кнопку, вы соглашаетесь с <a href="">политикой конфиденциальности</a></p>
+            </div>
+            <div class="technologies__footer">
+              <div class="technologies__cards">
+                <button class="technologies__card">
+                  <p>
+                    Scandinavian
+                  </p>
+                  <p>
 
-            <div class="new-items__controls fade-in">
-              <div class="slider-button new-items-button-prev">
-                <img src="./assets/icons/right-arrow.svg" alt="" class="slider-button-left" />
+                    projects
+                  </p>
+                </button>
+                <button class="technologies__card">
+                  <p>
+                    Modern
+                  </p>
+                  <p>
+                    Houses
+                  </p>
+                </button>
+                <button class="technologies__card">
+                  <p>
+                    Middle
+                  </p>
+                  <p>
+                    Eastern projects
+                  </p>
+                </button>
+                <button class="technologies__card">
+                  <p>
+                    Single-storey
+                  </p>
+                  <p>
+                    homes
+                  </p>
+                </button>
               </div>
 
-              <div class="slider-button new-items-button-next">
-                <img src="./assets/icons/right-arrow.svg" alt="" class="slider-button-right" />
+              <div class="technologies__info">
+
+                <div class="technologies__description">
+                  <p>LUMI CLUB</p>
+                  <p>Our SLC technology delivers durable, energy-efficient homes and buildings across diverse climates</p>
+                </div>
+                <button class="button">
+                  <p>Start Your Journey</p>
+                  <div>
+                    <img src="./assets/icons/right-arrow.svg" alt="arrow" />
+                  </div>
+                </button>
+              </div>
+
+            </div>
+          </div>
+          <!-- <div class="technologies__header">
+            <img src="./assets/icons/logo.svg" alt="" class="technologies__logo" />
+          </div>
+          <div class="technologies__footer">
+            <div class="technologies__info">
+              <p class="technologies__title">Sofa Boco Room</p>
+              <div class="technologies__description">
+                <p class="technologies__price">1 700€</p>
+                <p class="technologies__subtitle">El precio incluye entrega, instalación e IVA</p>
               </div>
             </div>
-          </div>
-
-          <div class="swiper-wrapper new-items__swiper-wrapper fade-in">
-            <div class="swiper-slide new-items__swiper-slide">
-              <img src="./assets/img/itemsSlider1.webp" alt="" class="new-items__image" />
-              <div class="new-items__info">
-                <p class="new-items__info-title">XL 110x150</p>
-                <p class="new-items__info-subtitle">
-                  <span>Sofa Boco 2025</span>
-                  <span>1 700€</span>
-                </p>
-              </div>
-              <button class="new-items__button">
-                <img src="./../assets/icons/plus.svg" alt="" />
-              </button>
-            </div>
-
-            <div class="swiper-slide new-items__swiper-slide">
-              <img src="./assets/img/itemsSlider2.webp" alt="" class="new-items__image" />
-              <div class="new-items__info">
-                <p class="new-items__info-title">XL 110x150</p>
-                <p class="new-items__info-subtitle">
-                  <span>Sofa Boco 2025</span>
-                  <span>1 700€</span>
-                </p>
-              </div>
-              <button class="new-items__button">
-                <img src="./../assets/icons/plus.svg" alt="" />
-              </button>
-            </div>
-
-            <div class="swiper-slide new-items__swiper-slide">
-              <img src="./assets/img/itemsSlider3.webp" alt="" class="new-items__image" />
-              <div class="new-items__info">
-                <p class="new-items__info-title">XL 110x150</p>
-                <p class="new-items__info-subtitle">
-                  <span>Sofa Boco 2025</span>
-                  <span>1 700€</span>
-                </p>
-              </div>
-              <button class="new-items__button">
-                <img src="./../assets/icons/plus.svg" alt="" />
-              </button>
-            </div>
-
-            <div class="swiper-slide new-items__swiper-slide">
-              <img src="./assets/img/itemsSlider4.webp" alt="" class="new-items__image" />
-              <div class="new-items__info">
-                <p class="new-items__info-title">XL 110x150</p>
-                <p class="new-items__info-subtitle">
-                  <span>Sofa Boco 2025</span>
-                  <span>1 700€</span>
-                </p>
-              </div>
-              <button class="new-items__button">
-                <img src="./../assets/icons/plus.svg" alt="" />
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="advantages fade-in">
-        <div class="advantages__header">
-          <p class="advantages__title">
-            <span>Nuestras</span>
-            <span>Ventajas</span>
-          </p>
-          <img src="./assets/icons/logo.svg" alt="" class="advantages__logo" />
-        </div>
-        <div class="advantages__content">
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage1.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Materiales de confianza</span>
-              <span
-                >Utilizamos materiales europeos de primera calidad para una calidad y un estilo
-                duraderos</span
-              >
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage2.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Artesanos expertos</span>
-              <span
-                >Nuestros especialistas fabrican muebles con precisión y atención al detalle</span
-              >
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage3.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Garantía de calidad</span>
-              <span>Cada proyecto incluye garantía oficial y soporte de servicio</span>
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage4.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Precios transparentes</span>
-              <span>Precios claros, sin costos ocultos ni cargos inesperados</span>
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage5.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Diseño innovador</span>
-              <span>Diseñamos utilizando herramientas avanzadas y visualización 3D</span>
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage6.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Entrega puntual</span>
-              <span>Entregamos e instalamos sus muebles puntualmente</span>
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage7.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Soluciones personalizadas</span>
-              <span>Cada proyecto se adapta a su gusto, presupuesto y estilo de vida</span>
-            </div>
-          </div>
-          <div class="advantages__card">
-            <div class="advantages__image">
-              <img src="./assets/icons/advantage8.png" alt="advantage" />
-            </div>
-            <div class="advantages__info">
-              <span>Consulta gratuita</span>
-              <span>Obtenga asesoramiento experto sobre planificación y selección de muebles</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="new-collection fade-in">
-        <img
-          class="new-collection__background"
-          src="/assets/img/newCollection.webp"
-          alt="new collection" />
-
-        <div class="new-collection__content">
-          <div class="new-collection__header">
-            <p class="new-collection__label">Nueva colección</p>
-            <img src="./assets/icons/logo.svg" alt="" class="new-collection__logo" />
-          </div>
-          <div class="new-collection__footer">
-            <div class="new-collection__info">
-              <p class="new-collection__title">Sofa Boco Room</p>
-              <div class="new-collection__description">
-                <p class="new-collection__price">1 700€</p>
-                <p class="new-collection__subtitle">El precio incluye entrega, instalación e IVA</p>
-              </div>
-            </div>
-            <div class="new-collection__controls">
-              <button class="button new-collection__button">
+            <div class="technologies__controls">
+              <button class="button technologies__button">
                 <span>Más información</span>
                 <img src="./assets/icons/right-arrow.svg" alt="arrow" />
               </button>
-              <div class="new-collection__cards">
-                <button class="button-card new-collection__card">
+              <div class="technologies__cards">
+                <button class="button-card technologies__card">
                   <span>Tamaño</span>
                   <span>100x150cm</span>
                 </button>
-                <button class="button-card new-collection__card">
+                <button class="button-card technologies__card">
                   <span>Colección</span>
                   <span>Dragon</span>
                 </button>
-                <button class="button-card new-collection__card">
+                <button class="button-card technologies__card">
                   <span>Categoría</span>
                   <span>Furniture</span>
                 </button>
               </div>
             </div>
-          </div>
+          </div> -->
         </div>
       </div>
-
-      <div class="insights fade-in">
-        <div class="swiper fade-in" id="insights-slider">
-          <div class="insights__header">
-            <p class="insights__title">
-              <span>Explora nuestras</span>
-              <span>novedades recientes</span>
-            </p>
-
-            <div class="insights__controls fade-in">
-              <div class="slider-button insights-button-prev">
-                <img src="./assets/icons/right-arrow.svg" alt="" class="slider-button-left" />
-              </div>
-
-              <div class="slider-button insights-button-next">
-                <img src="./assets/icons/right-arrow.svg" alt="" class="slider-button-right" />
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-wrapper insights__swiper-wrapper fade-in">
-            <div class="swiper-slide insights__swiper-slide">
-              <img src="./assets/img/insights1.webp" alt="" class="insights__image" />
-              <div class="insights__info">
-                <p>New collection <span> of sofas from </span></p>
-                <span>a global brand</span>
-              </div>
-              <button class="insights__button">
-                <img src="./assets/icons/blackArrow.svg" alt="" class="insights__image" />
-              </button>
-            </div>
-
-            <div class="swiper-slide insights__swiper-slide">
-              <img src="./assets/img/insights2.webp" alt="" class="insights__image" />
-              <div class="insights__info">
-                <p>New collection <span> of sofas from </span></p>
-                <span>a global brand</span>
-              </div>
-              <button class="insights__button">
-                <img src="./assets/icons/blackArrow.svg" alt="" class="insights__image" />
-              </button>
-            </div>
-
-            <div class="swiper-slide insights__swiper-slide">
-              <img src="./assets/img/insights3.webp" alt="" class="insights__image" />
-              <div class="insights__info">
-                <p>New collection <span> of sofas from </span></p>
-                <span>a global brand</span>
-              </div>
-              <button class="insights__button">
-                <img src="./assets/icons/blackArrow.svg" alt="" class="insights__image" />
-              </button>
-            </div>
-
-            <div class="swiper-slide insights__swiper-slide">
-              <img src="./assets/img/insights4.webp" alt="" class="insights__image" />
-              <div class="insights__info">
-                <p>New collection <span> of sofas from </span></p>
-                <span>a global brand</span>
-              </div>
-              <button class="insights__button">
-                <img src="./assets/icons/blackArrow.svg" alt="" class="insights__image" />
-              </button>
-            </div>
-          </div>
-        </div>
-      </div> -->
+    </div>
   </main>
 
   <footer class="footer fade-in">
     <div class="footer__layout">
       <div class="footer__navigation">
         <div class="footer__nav-section footer__s1">
-          <p class="footer__title">Catalog</p>
+          <p class="footer__title">Navigation</p>
           <div class="footer__links">
-            <a class="footer__link" href="">Catálogo</a>
-            <a class="footer__link" href="">Escaleras</a>
-            <a class="footer__link" href="">Muebles</a>
-            <a class="footer__link" href="">Materiales de decoración</a>
-            <a class="footer__link" href="">Stretch ceilings</a>
-            <a class="footer__link" href="">Puertas</a>
-            <a class="footer__link" href="">Mobiliario infantil</a>
-            <a class="footer__link" href="">Muebles de baño</a>
-            <a class="footer__link" href="">Cocinas</a>
-            <a class="footer__link" href="">Luminarias</a>
-            <a class="footer__link" href="">Espejos</a>
-            <a class="footer__link" href="">Pinturas</a>
-            <a class="footer__link" href="">Paneles murales</a>
-            <a class="footer__link" href="">Armario</a>
-            <a class="footer__link" href="">Mobiliario de oficina</a>
-            <a class="footer__link" href="">Arquitectura paramétrica</a>
-            <a class="footer__link" href="">Vidrio</a>
-            <a class="footer__link" href="">Pistikupesad</a>
+            <a class="footer__link" href="">Main</a>
+            <a class="footer__link" href="">Team</a>
+            <a class="footer__link" href="">Investments</a>
+            <a class="footer__link" href="">Contacts</a>
+            <a class="footer__link" href="">Cases</a>
           </div>
         </div>
 
         <div class="footer__nav-section footer__s2">
-          <p class="footer__title">Nuestros servicios</p>
+          <p class="footer__title">About us</p>
           <div class="footer__links">
-            <a class="footer__link" href="">Servicios de diseño</a>
-            <a class="footer__link" href="">Servicios de cálculo de materiales</a>
-            <a class="footer__link" href="">Servicios de instalación</a>
-            <a class="footer__link" href="">EasySteps</a>
+
+            <a class="footer__link" href="">Team</a>
+            <a class="footer__link" href="">Vacancies</a>
           </div>
         </div>
 
         <div class="footer__nav-section footer__s3">
-          <p class="footer__title">Política</p>
+
+          <p class="footer__title">Investments</p>
           <div class="footer__links">
-            <a class="footer__link" href="">Términos y Condiciones</a>
-            <a class="footer__link" href="">Privacidad</a>
-            <a class="footer__link" href="">Catálogos</a>
+            <a class="footer__link" href="">What is it?</a>
+            <a class="footer__link" href="">What we offer</a>
+            <a class="footer__link" href="">Advantages of investments</a>
+            <a class="footer__link" href="">Investment models</a>
           </div>
         </div>
 
         <div class="footer__nav-section footer__s4">
-          <p class="footer__title">Sobre nosotros</p>
+
+          <p class="footer__title">Social networks</p>
           <div class="footer__links">
-            <a class="footer__link" href="">Escaleras</a>
-            <a class="footer__link" href="">Muebles</a>
-            <a class="footer__link" href="">Materiales de decoración</a>
-            <a class="footer__link" href="">Cielos tensados</a>
+            <a class="footer__link" href="">Instagram</a>
+            <a class="footer__link" href="">Telegram</a>
+            <a class="footer__link" href="">WhatsApp</a>
           </div>
         </div>
       </div>
       <div class="footer__contact-us">
-        <div class="footer__socials">
-          <p class="footer__title">Contáctanos</p>
-          <div class="footer__contacts">
-            <img src="./assets/icons/whatsapp.svg" alt="whatsapp" />
-            <img src="./assets/icons/tg.svg" alt="tg" />
-            <img src="./assets/icons/x.svg" alt="x" />
-            <img src="./assets/icons/in.svg" alt="linkedin" />
+        <div class="footer__controls">
+          <button class="footer__btn">
+            <img src="./assets/icons/right-arrow.svg" alt="">
+          </button>
+          <div class="footer__email">
+            <span>e-mail</span>
+            <span>Support@PneumaFit.com</span>
           </div>
         </div>
-        <div class="footer__address">
-          <p>BRAVEX CANARIAS, S.L.</p>
-          <p>Calle Baleares, 7-15, CP 38670, Adeje, S/C de Tenerife, España</p>
+
+        <div class="footer__bottom">
+          <p>Privacy Policy</p>
+          <p>LUMI club. All rights reserved</p>
+          <p>Ⓒ 2026</p>
         </div>
       </div>
     </div>
 
-    <div class="footer__logos">
-      <img src="./assets/icons/logo.svg" alt="" class="footer__logo" />
-      <div class="footer__payments">
-        <img src="./assets/icons/visa.svg" alt="visa" />
-        <img src="./assets/icons/mastercard.svg" alt="mastercard" />
-        <img src="./assets/icons/swift.svg" alt="swift" />
-        <img src="./assets/icons/sepa.svg" alt="sepa" />
-      </div>
-      <div></div>
-    </div>
+
   </footer>
   <img src="./assets/footer-logo.png" alt="" class="footer__background" />
 
@@ -565,6 +495,7 @@
   <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js" defer></script>
   <script src="./libs/gsap/gsap.min.js" defer></script>
   <script src="./libs/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="./js/destinations.js" defer></script>
   <script src="./script.js" defer></script>
   <script src="./js/burger.js" defer></script>
 </body>

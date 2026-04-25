@@ -7,13 +7,10 @@
   line-height: $height;
 }
 
-@mixin columns($width) {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  > * {
-    flex-basis: $width;
-  }
+@mixin columns($n, $minWidth: 150px) {
+  display: grid;
+  grid-template-columns: repeat($n, minmax($minWidth, 1fr));
+  gap: 20px
 }
 
 @mixin media-desktop {

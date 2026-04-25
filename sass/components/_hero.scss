@@ -8,39 +8,13 @@
   height: 1200px;
   max-height: 100vh;
 
-  &::after {
-    position: absolute;
-    content: '';
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 22%;
-    background: #080302;
-    filter: blur(200px);
-  }
-
-
-
-  @include media-laptop-lg {
-    height: 800px;
-  }
-
-  @include media-laptop {
-    height: 700px;
-  }
-
-
-  @include media-tablet {
-    max-height: calc(var(--fixed-vh) - 50px);
-  }
 }
 
 .hero__video-block {
   position: absolute;
   bottom: 0;
   height: 100%;
-  left: -13%;
-  width: 115%;
+  width: 100%;
   object-fit: cover;
 }
 
@@ -54,21 +28,16 @@
   left: 0;
   padding: 45px;
 
+  @include media-laptop-xl {
+    padding: 38px;
+  }
+
   @include media-laptop-lg {
-    gap: 30px;
+    padding: 34px;
   }
 
-  @include media-tablet-lg {
-    gap: 25px;
-    padding: 40px;
-  }
-
-  @include media-tablet {
+  @include media-laptop {
     padding: 30px;
-  }
-
-  @include media-tablet-sm {
-    padding: 20px;
   }
 }
 
@@ -84,15 +53,15 @@
   @include font($size: 16rem, $height: 16rem, $weight: 400);
 
   @include media-laptop-xl {
-    @include font($size: 7.2rem, $height: 6.4rem, $weight: 400);
+    @include font($size: 11.8rem, $height: 11.8rem, $weight: 400);
   }
 
   @include media-laptop-lg {
-    @include font($size: 6.5rem, $height: 5rem, $weight: 400);
+    @include font($size: 10.5rem, $height: 10.5rem, $weight: 400);
   }
 
   @include media-laptop {
-    @include font($size: 5.5rem, $height: 4rem, $weight: 400);
+    @include font($size: 9.2rem, $height: 9.2rem, $weight: 400);
   }
 
   @include media-tablet-lg {
@@ -107,23 +76,22 @@
 
 .hero__description {
   width: 442px;
-  letter-spacing: -0.5px;
   margin: auto auto 0 0;
   @include font($size: 1.6rem, $height: 2.4rem, $weight: 500);
 
   @include media-laptop-xl {
-    width: 715px;
-    @include font($size: 1.5rem, $height: 2.8rem, $weight: 400);
+    width: 388px;
+    @include font($size: 1.4rem, $height: 2rem, $weight: 500);
   }
 
   @include media-laptop-lg {
-    width: 663px;
-    @include font($size: 1.4rem, $height: 2.5rem, $weight: 400);
+    width: 344px;
+    @include font($size: 1.3rem, $height: 1.8rem, $weight: 400);
   }
 
   @include media-tablet-lg {
-    width: 60%;
-    @include font($size: 1.2rem, $height: 2rem, $weight: 400);
+    width: 320px;
+    @include font($size: 1.2rem, $height: 1.7rem, $weight: 400);
   }
 
   @include media-tablet {
@@ -134,4 +102,84 @@
   @include media-tablet-sm {
     display: none;
   }
+}
+
+.hero__side {
+  position: absolute;
+  right: 30px;
+  bottom: 40px;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 50px;
+  overflow: hidden;
+
+  @include media-laptop-xl {
+    gap: 38px;
+    right: 28px;
+    bottom: 37px;
+  }
+
+  @include media-laptop-lg {
+    gap: 32px;
+    right: 24px;
+    bottom: 34px;
+  }
+
+  @include media-laptop {
+    gap: 26px;
+    right: 20px;
+    bottom: 30px;
+  }
+}
+
+.hero__btn {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+  border-radius: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 20px;
+  }
+
+  @include media-laptop-xl {
+    width: 80px;
+    height: 80px;
+
+    img {
+      width: 17px;
+    }
+  }
+
+  @include media-laptop-lg {
+    width: 75px;
+    height: 75px;
+
+    img {
+      width: 15px;
+    }
+  }
+
+  @include media-laptop {
+    width: 70px;
+    height: 70px;
+
+    img {
+      width: 13px;
+    }
+  }
+}
+
+.hero__scale {
+  overflow: hidden;
 }

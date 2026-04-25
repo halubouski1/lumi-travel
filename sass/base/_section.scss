@@ -1,19 +1,62 @@
 @use '../abstract/index' as *;
 
 .section {
-    margin: 100px 30px 0;
-    border-top: 0.5px solid transparent;
+    margin-top: 100px;
 
+    &_mb {
+        margin-bottom: 100px;
+    }
+
+    @include media-laptop-xl {
+        margin-top: 80px;
+
+        &_mb {
+            margin-bottom: 80px;
+        }
+    }
+
+    @include media-laptop-lg {
+        margin-top: 65px;
+
+        &_mb {
+            margin-bottom: 65px;
+        }
+    }
+
+    @include media-laptop {
+        margin-top: 50px;
+
+        &_mb {
+            margin-bottom: 50px;
+        }
+    }
+}
+
+.section__header {
+    margin: 0 30px;
+    border-top: 0.5px solid transparent;
     border-image: repeating-linear-gradient(to right,
             $color-secondary 0 3px,
             transparent 3px 6px) 1;
+
+    @include media-laptop-xl {
+        margin: 0 28px;
+    }
+
+    @include media-laptop-lg {
+        margin: 0 24px;
+    }
+
+    @include media-laptop {
+        margin: 0 20px;
+    }
 }
 
 .section__label {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin-bottom: 20px;
+    margin: 10px 20px 50px 20px;
     color: $color-secondary;
     @include font($size: 1.5rem, $height: 1.5rem, $weight: 500);
 
@@ -25,5 +68,70 @@
     span {
         padding-top: 3px;
         opacity: 0.5;
+    }
+
+    @include media-laptop-xl {
+        margin: 10px 20px 45px 20px;
+        @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+
+        &-image {
+            width: 18px;
+            height: 18px;
+        }
+
+        @include media-laptop-lg {
+            margin: 10px 16px 40px 16px;
+            @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
+
+            &-image {
+                width: 16px;
+                height: 16px;
+            }
+
+            span {
+                padding-top: 2px;
+            }
+        }
+
+        @include media-laptop {
+            margin: 10px 12px 30px 12px;
+            @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
+
+            &-image {
+                width: 14px;
+                height: 14px;
+            }
+
+
+        }
+    }
+}
+
+.section__title {
+    margin-left: 20px;
+    margin-bottom: 60px;
+    @include font($size: 6rem, $height: 6rem, $weight: 400);
+    color: $color-text-primary;
+
+    .secondary {
+        color: $color-text-secondary;
+    }
+
+    @include media-laptop-xl {
+        margin-left: 18px;
+        margin-bottom: 50px;
+        @include font($size: 5rem, $height: 5rem, $weight: 400);
+    }
+
+    @include media-laptop-lg {
+        margin-left: 16px;
+        margin-bottom: 40px;
+        @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
+    }
+
+    @include media-laptop {
+        margin-left: 12px;
+        margin-bottom: 30px;
+        @include font($size: 3.9rem, $height: 3.9rem, $weight: 400);
     }
 }

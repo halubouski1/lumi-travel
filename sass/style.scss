@@ -28,7 +28,12 @@
 @use 'layouts/footer';
 
 //components
-@use 'components/hero';
+@use 'components/hero'; //
+@use 'components/card'; //
+@use 'components/ourWorlds'; //
+@use 'components/philosophy'; //
+@use 'components/technologies'; //
+@use 'components/destinations'; //
 @use 'components/popular-categories';
 @use 'components/catalog-overview';
 @use 'components/new-items';
