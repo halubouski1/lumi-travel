@@ -133,7 +133,7 @@
   }
 
   @include media-laptop-xl {
-    height: 65px;
+    height: 64px;
     @include font($size: 1.7rem, $height: 1.7rem, $weight: 500);
 
     div {
@@ -151,8 +151,8 @@
     @include font($size: 1.6rem, $height: 1.6rem, $weight: 500);
 
     div {
-      width: 45px;
-      height: 45px;
+      width: 46px;
+      height: 46px;
     }
 
     img {
@@ -174,80 +174,79 @@
     }
   }
 
-  // @include media-tablet-lg {
-  //   width: 180px;
-  //   height: 42px;
-  //   padding-left: 14px;
-  //   @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
+  &_sm {
+    width: 180px;
+    height: 42px;
+    aspect-ratio: auto;
+    padding-left: 14px;
+    @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
 
-  //   div {
-  //     width: 35px;
-  //     height: 35px;
-  //   }
+    div {
+      width: 35px;
+      height: 35px;
+    }
 
-  //   img {
-  //     width: 11px;
-  //   }
-  // }
+    img {
+      width: 11px;
+    }
 
-  // @include media-tablet {
-  //   width: 160px;
-  //   height: 38px;
-  //   padding-left: 12px;
-  //   @include font($size: 1.1rem, $height: 1.1rem, $weight: 500);
+    @include media-laptop-xl {
+      width: 160px;
+      height: 40px;
+      @include font($size: 1.1rem, $height: 1.1rem, $weight: 500);
 
-  //   div {
-  //     width: 30px;
-  //     height: 30px;
-  //   }
+      div {
+        width: 32px;
+        height: 32px;
+      }
 
-  //   img {
-  //     width: 10px;
-  //   }
-  // }
+      img {
+        width: 10px;
+      }
+    }
 
-  // @include media-mobile-sm {
-  //   width: 140px;
-  //   height: 34px;
+    @include media-laptop-lg {
+      width: 150px;
+      height: 36px;
+      @include font($size: 1rem, $height: 1rem, $weight: 500);
 
-  //   div {
-  //     width: 25px;
-  //     height: 25px;
-  //   }
+      div {
+        width: 28px;
+        height: 28px;
+      }
 
-  //   img {
-  //     width: 9px;
-  //   }
-  // }
+      img {
+        width: 9px;
+      }
+    }
+  }
 
-  // @include media-tablet-sm {
-  //   width: 320px;
-  // }
+
 }
 
 
 
-.slider-button {
-  width: 49px;
-  height: 49px;
-  border-radius: 50%;
-  border: 1px solid #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  @extend %transition;
+// .slider-button {
+//   width: 49px;
+//   height: 49px;
+//   border-radius: 50%;
+//   border: 1px solid #fff;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   cursor: pointer;
+//   @extend %transition;
 
-  img {
-    width: 15px;
-  }
+//   img {
+//     width: 15px;
+//   }
 
-  &:hover {
-    border: 1px solid #0840f4;
-    background-color: #0840f4;
-  }
+//   &:hover {
+//     border: 1px solid #0840f4;
+//     background-color: #0840f4;
+//   }
 
-  &-left {
-    transform: rotate(180deg);
-  }
-}
+//   &-left {
+//     transform: rotate(180deg);
+//   }
+// }

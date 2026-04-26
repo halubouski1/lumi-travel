@@ -5,9 +5,9 @@
   background-color: transparent;
   backdrop-filter: blur(40px);
   border-radius: 85px;
-  height: 53px;
+  height: 54px;
   padding: 0 20px 0 30px;
-  border: 1px solid rgba(65, 52, 33, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   @include font($size: 1.4rem, $height: 5.5rem, $weight: 500);
   overflow-x: hidden;
   text-overflow: ellipsis;
@@ -20,9 +20,7 @@
 
   &::placeholder {
     @include font($size: 1.4rem, $height: 5.5rem, $weight: 500);
-    color: rgba(65, 52, 33, 0.25);
     color: rgba(255, 255, 255, 0.7);
-    ;
   }
 
   &_lg {
@@ -31,6 +29,33 @@
 
     &::placeholder {
       @include font($size: 1.7rem, $height: 8rem, $weight: 500);
+    }
+
+    @include media-laptop-xl {
+      height: 64px;
+      @include font($size: 1.4rem, $height: 5.5rem, $weight: 500);
+
+      &::placeholder {
+        @include font($size: 1.5rem, $height: 5.5rem, $weight: 500);
+      }
+    }
+
+    @include media-laptop-lg {
+      height: 58px;
+      @include font($size: 1.3rem, $height: 5.5rem, $weight: 500);
+
+      &::placeholder {
+        @include font($size: 1.4rem, $height: 5.5rem, $weight: 500);
+      }
+    }
+
+    @include media-laptop {
+      height: 52px;
+      @include font($size: 1.2rem, $height: 5.5rem, $weight: 500);
+
+      &::placeholder {
+        @include font($size: 1.3rem, $height: 5.5rem, $weight: 500);
+      }
     }
   }
 }
