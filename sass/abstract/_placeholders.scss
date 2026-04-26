@@ -1,5 +1,14 @@
+@use 'constants' as *;
+
 %transition {
     transition: all .3s ease-out;
+}
+
+%border-custom {
+    border-color: transparent;
+    border-image: repeating-linear-gradient(to right,
+            $color-secondary 0 3px,
+            transparent 3px 6px) 1;
 }
 
 %font-prim {

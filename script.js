@@ -19,7 +19,7 @@ if (window.scrollY > 0) {
   window.scrollTo(0, 0); // Сбросить прокрутку в начало при загрузке
 }
 
-const classesToExclude = [];
+const classesToExclude = ['burger'];
 
 function getCurrentScale() {
   const body = document.body;
@@ -73,6 +73,8 @@ const lenis = new Lenis({
     return true;
   },
 });
+
+window.lenis = lenis;
 
 let resizeTimeout;
 window.addEventListener('resize', () => {
