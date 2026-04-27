@@ -107,9 +107,31 @@
     }
 }
 
-.section__title {
+.section__title-block {
+    display: flex;
+    justify-content: space-between;
     margin-left: 20px;
     margin-bottom: 60px;
+
+
+    @include media-laptop-xl {
+        margin-left: 18px;
+        margin-bottom: 50px;
+    }
+
+    @include media-laptop-lg {
+        margin-left: 16px;
+        margin-bottom: 40px;
+    }
+
+    @include media-laptop {
+        margin-left: 12px;
+        margin-bottom: 30px;
+    }
+}
+
+.section__title {
+
     @include font($size: 6rem, $height: 6rem, $weight: 400);
     color: $color-text-primary;
 
@@ -118,20 +140,75 @@
     }
 
     @include media-laptop-xl {
-        margin-left: 18px;
-        margin-bottom: 50px;
+
         @include font($size: 5rem, $height: 5rem, $weight: 400);
     }
 
     @include media-laptop-lg {
-        margin-left: 16px;
-        margin-bottom: 40px;
+
         @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
     }
 
     @include media-laptop {
-        margin-left: 12px;
-        margin-bottom: 30px;
+
         @include font($size: 3.9rem, $height: 3.9rem, $weight: 400);
+    }
+}
+
+.section__subtitle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: auto;
+    gap: 10px;
+
+    @include media-laptop-xl {
+        gap: 8px;
+    }
+
+    @include media-laptop-lg {
+        gap: 6px;
+    }
+
+    @include media-laptop {
+        gap: 4px;
+    }
+}
+
+.section__subtitle-logo {
+    @include font($size: 2.5rem, $height: 3.9rem, $weight: 500);
+    color: $color-secondary;
+    @extend %font-esh;
+
+    @include media-laptop-xl {
+        @include font($size: 2.2rem, $height: 3.5rem, $weight: 500);
+    }
+
+    @include media-laptop-lg {
+        @include font($size: 1.9rem, $height: 3.2rem, $weight: 500);
+    }
+
+    @include media-laptop {
+        @include font($size: 1.6rem, $height: 2.8rem, $weight: 500);
+    }
+}
+
+.section__subtitle-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+    color: rgba(173, 173, 172, 1);
+
+    @include media-laptop-xl {
+        @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+    }
+
+    @include media-laptop-lg {
+        @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+    }
+
+    @include media-laptop {
+        @include font($size: 1rem, $height: 1rem, $weight: 400);
     }
 }

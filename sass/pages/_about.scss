@@ -1,0 +1,191 @@
+@use '../abstract/index' as *;
+
+.about {
+    .hero__content {
+        padding: 0 0 20px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 88%;
+    }
+
+    .hero__description {
+        @include font($size: 2.2rem, $height: 2.2rem, $weight: 500);
+        margin-left: 20px;
+        margin-bottom: 20px;
+    }
+
+
+
+    .hero__footer {
+        width: 100%;
+    }
+}
+
+//ABOT PHILO
+
+.aboutPhilo {
+    .section__title {
+        max-width: 914px;
+
+        @include media-laptop-xl {
+            max-width: 770px;
+        }
+
+        @include media-laptop-lg {
+            max-width: 680px;
+        }
+
+        @include media-laptop {
+            max-width: 600px;
+        }
+    }
+
+
+
+}
+
+.aboutPhilo__hero {
+    position: relative;
+    aspect-ratio: 1920 / 880;
+    height: auto;
+    max-height: none;
+    overflow: hidden;
+
+    .hero__content {
+        width: 100%;
+    }
+
+}
+
+.aboutPhilo__bg {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 83%;
+    max-width: 1600px;
+    aspect-ratio: 1600 / 639;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    pointer-events: none;
+}
+
+//our networks
+
+.about {
+    .network {
+
+
+        .network__title {
+            margin-bottom: 20px;
+        }
+
+        .section__label {
+            margin-bottom: 24px;
+
+            @include media-laptop-xl {
+                margin-bottom: 20px;
+            }
+
+            @include media-laptop-lg {
+                margin-bottom: 16px;
+            }
+
+            @include media-laptop {
+                margin-bottom: 12px;
+            }
+        }
+
+
+
+        .network__title {
+            width: 50%;
+            margin: 0 17% 0 auto;
+            @include font($size: 6rem, $height: 6rem, $weight: 400);
+            color: $color-text-primary;
+            text-align: end;
+
+            .secondary {
+                color: $color-text-secondary;
+            }
+
+            .line1 {
+                display: flex;
+                justify-content: flex-end;
+                gap: 70px;
+                margin-right: 18px;
+
+
+            }
+
+            .line2 {
+                margin-right: 234px;
+            }
+
+
+            @include media-laptop-xl {
+                @include font($size: 5rem, $height: 5rem, $weight: 400);
+
+                .line1 {
+                    margin-right: 12px;
+                }
+
+                .line2 {
+                    margin-right: 200px;
+                }
+            }
+
+            @include media-laptop-lg {
+
+                @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
+
+                .line1 {
+                    gap: 60px;
+                    margin-right: 10px;
+                }
+
+                .line2 {
+                    margin-right: 178px;
+                }
+            }
+
+            @include media-laptop {
+
+                @include font($size: 3.9rem, $height: 3.9rem, $weight: 400);
+
+                .line1 {
+                    gap: 57px;
+                    margin-right: 8px;
+                }
+
+                .line2 {
+                    margin-right: 154px;
+                }
+            }
+        }
+
+        &__layout {
+            margin-top: 50px;
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            aspect-ratio: 1920 / 907;
+        }
+
+        &__bg {
+            position: absolute;
+            z-index: 2;
+            top: 0;
+
+            width: 100%;
+
+            height: auto;
+            object-fit: contain;
+            display: block;
+            pointer-events: none;
+        }
+    }
+}

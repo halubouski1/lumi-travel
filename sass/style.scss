@@ -11,14 +11,10 @@
 @use 'base/input';
 @use 'base/radioButton';
 @use 'base/checkBox';
-@use 'base/icons';
 @use 'base/loader';
-@use 'base/rangeFilter';
 @use 'base/select';
-@use 'base/select-sizes';
 @use 'base/accordion';
 @use 'base/pagination';
-@use 'base/inputNumber';
 @use 'base/breadcrumbs';
 @use 'base/section';
 
@@ -34,24 +30,8 @@
 @use 'components/philosophy'; //
 @use 'components/technologies'; //
 @use 'components/destinations'; //
-@use 'components/popular-categories';
-@use 'components/catalog-overview';
-@use 'components/new-items';
-@use 'components/advantages';
-@use 'components/new-collection';
-@use 'components/insights';
-@use 'components/summary';
 @use 'components/catalog-cards-section';
-@use 'components/filter';
 @use 'components/burger';
 
 //pages
-@use 'pages/cart';
-@use 'pages/checkout';
-@use 'pages/catalogCover';
-@use 'pages/catalog';
-@use 'pages/product';
-@use 'pages/contacts';
-@use 'pages/returns';
-@use 'pages/singleNews';
-@use 'pages/news';
+@use 'pages/about';
