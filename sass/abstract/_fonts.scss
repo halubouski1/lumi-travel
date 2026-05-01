@@ -135,13 +135,13 @@
 @font-face {
   font-family: 'HelveticaNeueCyr';
   src: url('/fonts/HelveticaNeueCyr-Roman.eot');
-  src: local('HelveticaNeueCyr-Roman'),
-    url('/fonts/HelveticaNeueCyr-Roman.eot?#iefix') format('embedded-opentype'),
+  src: url('/fonts/HelveticaNeueCyr-Roman.eot?#iefix') format('embedded-opentype'),
     url('/fonts/HelveticaNeueCyr-Roman.woff2') format('woff2'),
     url('/fonts/HelveticaNeueCyr-Roman.woff') format('woff'),
     url('/fonts/HelveticaNeueCyr-Roman.ttf') format('truetype');
-  font-weight: normal;
+  font-weight: 400;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
@@ -220,7 +220,7 @@
 @font-face {
   font-family: 'Forum';
   src: local('Forum'),
-     url('/fonts/Forum-Regular.ttf') format('truetype');
+    url('/fonts/Forum-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -229,7 +229,7 @@
 @font-face {
   font-family: 'Forum';
   src: local('Forum Bold'),
-     url('/fonts/Forum-Regular.ttf') format('truetype');
+    url('/fonts/Forum-Regular.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -238,7 +238,7 @@
 @font-face {
   font-family: 'Esmarya Demo';
   src: local('Esmarya Demo'),
-     url('/fonts/EsmaryaDemo-Regular.otf') format('opentype');
+    url('/fonts/EsmaryaDemo-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -247,8 +247,19 @@
 @font-face {
   font-family: 'Esmarya Demo';
   src: local('Esmarya Demo Italic'),
-     url('/fonts/EsmaryaDemo-Regular.otf') format('opentype');
+    url('/fonts/EsmaryaDemo-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
+
+// @font-face {
+//   font-family: 'HelveticaNeueCyr';
+//   src: local('HelveticaNeueCyr-Roman'),
+//     url('../fonts/HelveticaNeueCyr-Roman.woff2') format('woff2'),
+//     url('../fonts/HelveticaNeueCyr-Roman.woff') format('woff'),
+//     url('../fonts/HelveticaNeueCyr-Roman.ttf') format('truetype');
+//   font-weight: 400;
+//   font-style: normal;
+//   font-display: swap;
+// }

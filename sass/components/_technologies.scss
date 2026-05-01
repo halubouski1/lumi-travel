@@ -9,20 +9,34 @@
   .hero {
     height: 100%;
     max-height: 100%;
+    border-radius: 16px;
   }
 
   @include media-laptop-xl {
-    height: 1000px;
+    height: 958px;
+    padding: 0 25px;
+
+    .hero {
+      border-radius: 13px;
+    }
   }
 
   @include media-laptop-lg {
-    height: 900x;
-    padding: 0 20px;
+    height: 863px;
+    padding: 0 23px;
+
+    .hero {
+      border-radius: 12px;
+    }
   }
 
   @include media-laptop {
-    height: 800px;
-    padding: 0 16px;
+    height: 719px;
+    padding: 0 19px;
+
+    .hero {
+      border-radius: 10px;
+    }
   }
 
   // @include media-tablet {
@@ -57,6 +71,18 @@
   justify-content: space-between;
   gap: 36px;
 
+  @include media-laptop-xl {
+    gap: 30px;
+  }
+
+  @include media-laptop-lg {
+    gap: 27px;
+  }
+
+  @include media-laptop {
+    gap: 23px;
+  }
+
 
 }
 
@@ -75,22 +101,22 @@
   }
 
   @include media-laptop-xl {
-    padding: 40px 40px 0;
+    padding: 42px 42px 0;
 
     p:nth-child(1) {
-      @include font($size: 1.9rem, $height: 1.9rem, $weight: 400);
+      @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
     }
 
     p:nth-child(2) {
-      @include font($size: 3rem, $height: 3rem, $weight: 100);
+      @include font($size: 2.8rem, $height: 2.8rem, $weight: 100);
     }
   }
 
   @include media-laptop-lg {
-    padding: 30px 30px 0;
+    padding: 38px 38px 0;
 
     p:nth-child(1) {
-      @include font($size: 1.7rem, $height: 1.7rem, $weight: 400);
+      @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
     }
 
     p:nth-child(2) {
@@ -99,14 +125,14 @@
   }
 
   @include media-laptop {
-    padding: 20px 20px 0;
+    padding: 31px 31px 0;
 
     p:nth-child(1) {
-      @include font($size: 1.5rem, $height: 1.5rem, $weight: 400);
+      @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
     }
 
     p:nth-child(2) {
-      @include font($size: 2.2rem, $height: 2.2rem, $weight: 100);
+      @include font($size: 2.1rem, $height: 2.1rem, $weight: 100);
     }
   }
 }
@@ -147,18 +173,18 @@
   margin-bottom: 20px;
 
   @include media-laptop-xl {
-    margin-bottom: 18px;
-    @include font($size: 5.2rem, $height: 5.2rem, $weight: 400);
+    margin-bottom: 17px;
+    @include font($size: 5rem, $height: 5rem, $weight: 400);
   }
 
   @include media-laptop-lg {
-    margin-bottom: 16px;
-    @include font($size: 4.7rem, $height: 4.7rem, $weight: 400);
+    margin-bottom: 15px;
+    @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
   }
 
   @include media-laptop {
-    margin-bottom: 14px;
-    @include font($size: 4.2rem, $height: 4.2rem, $weight: 400);
+    margin-bottom: 13px;
+    @include font($size: 3.8rem, $height: 3.8rem, $weight: 400);
   }
 }
 
@@ -167,15 +193,18 @@
   margin-bottom: 24px;
 
   @include media-laptop-xl {
-    @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+    margin-bottom: 20px;
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
   }
 
   @include media-laptop-lg {
-    @include font($size: 1.25rem, $height: 1.25rem, $weight: 400);
+    margin-bottom: 18px;
+    @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
   }
 
   @include media-laptop {
-    @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+    margin-bottom: 15px;
+    @include font($size: 1rem, $height: 1rem, $weight: 400);
   }
 
 }
@@ -188,15 +217,21 @@
   margin-bottom: 20px;
 
   @include media-laptop-xl {
-    width: min(100%, 360px);
+    gap: 8px;
+    width: min(100%, 342px);
+    margin-bottom: 17px;
   }
 
   @include media-laptop-lg {
-    width: min(100%, 330px);
+    gap: 8px;
+    width: min(100%, 308px);
+    margin-bottom: 15px;
   }
 
   @include media-laptop {
-    width: min(100%, 290px);
+    gap: 6px;
+    width: min(100%, 256px);
+    margin-bottom: 13px;
   }
 }
 
@@ -213,15 +248,15 @@
   }
 
   @include media-laptop-xl {
-    @include font($size: 1.05rem, $height: 1.4rem, $weight: 400);
+    @include font($size: 1rem, $height: 1.3rem, $weight: 400);
   }
 
   @include media-laptop-lg {
-    @include font($size: 0.95rem, $height: 1.2rem, $weight: 400);
+    @include font($size: 0.9rem, $height: 1.2rem, $weight: 400);
   }
 
   @include media-laptop {
-    @include font($size: 0.85rem, $height: 1.1rem, $weight: 400);
+    @include font($size: 0.75rem, $height: 1rem, $weight: 400);
   }
 }
 
@@ -233,17 +268,18 @@
   padding: 0 50px 20px 20px;
 
   @include media-laptop-xl {
-    padding: 0 40px 18px 20px;
+    gap: 117px;
+    padding: 0 42px 17px 17px;
   }
 
   @include media-laptop-lg {
-    gap: 120px;
-    padding: 0 30px 18px 20px;
+    gap: 105px;
+    padding: 0 38px 15px 15px;
   }
 
   @include media-laptop {
-    gap: 80px;
-    padding: 0 20px 18px 20px;
+    gap: 88px;
+    padding: 0 31px 13px 13px;
   }
 
 }
@@ -255,23 +291,19 @@
   flex: 0 0 350px;
   min-width: 0;
 
-  @media (max-width: 1700px) {
-    gap: 44px;
-  }
-
   @include media-laptop-xl {
-    gap: 50px;
-    flex: 0 0 310px;
+    gap: 60px;
+    flex: 0 0 292px;
   }
 
   @include media-laptop-lg {
-    gap: 36px;
-    flex: 0 0 282px;
+    gap: 54px;
+    flex: 0 0 263px;
   }
 
   @include media-laptop {
-    gap: 22px;
-    flex: 0 0 260px;
+    gap: 45px;
+    flex: 0 0 219px;
   }
 
   // @include media-laptop {
@@ -307,38 +339,44 @@
   }
 
   @include media-laptop-xl {
+    width: min(100%, 296px);
+
     p:nth-child(1) {
-      margin-bottom: 6px;
-      @include font($size: 2.2rem, $height: 2.5rem, $weight: 400);
+      margin-bottom: 7px;
+      @include font($size: 2.1rem, $height: 2.3rem, $weight: 400);
     }
 
     p:nth-child(2) {
       padding-top: 12px;
-      @include font($size: 1.4rem, $height: 3rem, $weight: 100);
-    }
-  }
-
-  @include media-laptop-lg {
-    p:nth-child(1) {
-      margin-bottom: 6px;
-      @include font($size: 2rem, $height: 2.3rem, $weight: 400);
-    }
-
-    p:nth-child(2) {
-      padding-top: 10px;
       @include font($size: 1.3rem, $height: 2.8rem, $weight: 100);
     }
   }
 
-  @include media-laptop {
+  @include media-laptop-lg {
+    width: min(100%, 266px);
+
     p:nth-child(1) {
       margin-bottom: 6px;
-      @include font($size: 1.8rem, $height: 2.1rem, $weight: 400);
+      @include font($size: 1.9rem, $height: 2.1rem, $weight: 400);
     }
 
     p:nth-child(2) {
-      padding-top: 10px;
+      padding-top: 11px;
       @include font($size: 1.2rem, $height: 2.5rem, $weight: 100);
+    }
+  }
+
+  @include media-laptop {
+    width: min(100%, 222px);
+
+    p:nth-child(1) {
+      margin-bottom: 5px;
+      @include font($size: 1.6rem, $height: 1.8rem, $weight: 400);
+    }
+
+    p:nth-child(2) {
+      padding-top: 9px;
+      @include font($size: 1rem, $height: 2.1rem, $weight: 100);
     }
   }
 
@@ -357,8 +395,16 @@
   min-width: 0;
   align-items: stretch;
 
+  @include media-laptop-xl {
+    gap: 8px;
+  }
+
+  @include media-laptop-lg {
+    gap: 8px;
+  }
+
   @include media-laptop {
-    gap: 7px;
+    gap: 6px;
   }
 }
 
@@ -382,32 +428,23 @@
   @include font($size: 3rem, $height: 3rem, $weight: 400);
   letter-spacing: -3%;
 
-  @media (max-width: 1700px) {
-    padding: 30px 33px;
-    @include font($size: 2.4rem, $height: 2.4rem, $weight: 400);
-
-  }
-
   @include media-laptop-xl {
-    padding: 26px 28px;
-    @include font($size: 2.2rem, $height: 2.2rem, $weight: 400);
+    max-width: 253px;
+    padding: 27px 29px;
+    @include font($size: 2.5rem, $height: 2.5rem, $weight: 400);
   }
 
   @include media-laptop-lg {
-    padding: 22px 24px;
-    @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
+    max-width: 227px;
+    padding: 24px 26px;
+    @include font($size: 2.3rem, $height: 2.3rem, $weight: 400);
   }
 
 
   @include media-laptop {
-    padding: 18px 21px;
-    @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
-  }
-
-  @media (max-width: 1080px) {
-    padding: 16px 18px;
-    @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
-
+    max-width: 189px;
+    padding: 20px 22px;
+    @include font($size: 1.9rem, $height: 1.9rem, $weight: 400);
   }
 
   // @include media-laptop {
@@ -451,17 +488,17 @@
   @include font($size: 1.6rem, $height: 1.6rem, $weight: 500);
 
   @include media-laptop-xl {
-    width: 250px;
-    @include font($size: 1.4rem, $height: 1.5rem, $weight: 500);
+    width: 254px;
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
   }
 
   @include media-laptop-lg {
-    width: 220px;
-    @include font($size: 1.3rem, $height: 1.4rem, $weight: 500);
+    width: 229px;
+    @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
   }
 
   @include media-laptop {
-    width: 200px;
-    @include font($size: 1.2rem, $height: 1.3rem, $weight: 500);
+    width: 191px;
+    @include font($size: 1rem, $height: 1rem, $weight: 500);
   }
 }

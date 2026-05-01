@@ -187,5 +187,857 @@
             display: block;
             pointer-events: none;
         }
+
+        &__content {
+            position: relative;
+            z-index: 3;
+            width: 85.5%;
+            display: grid;
+            grid-template-columns: minmax(320px, 656fr) minmax(420px, 785fr);
+            align-items: start;
+            gap: 8.2%;
+            padding: 70px 30px 100px;
+            height: 100%;
+
+        }
+
+        &__intro {
+            position: relative;
+            aspect-ratio: 656 / 717;
+            width: 100%;
+            align-self: flex-end;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            &-top {
+                // display: flex;
+                // justify-content: flex-end;
+                // align-items: flex-start;
+                display: grid;
+                grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+                aspect-ratio: 333 / 306;
+                width: 51%;
+                max-width: 333px;
+                align-self: flex-end;
+                /* (205+128) : (78+228) */
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    /* или contain — зависит от задачи */
+                    display: block;
+                }
+
+                img:nth-child(1) {
+                    // // transform: translateY(100%);
+                    // // flex-basis: 205px;
+                    // width: 100%;
+                    // flex-shrink: 0;
+                }
+
+                img:nth-child(2) {
+                    // @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+                    // flex-grow: 0;
+                    // flex-shrink: 0;
+                    // flex-basis: 128px;
+                }
+
+            }
+
+            &-bottom {
+                aspect-ratio: 528 / 364;
+                display: grid;
+                grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+                width: 80%;
+                grid-template-areas:
+                    'a .'
+                    'b .'
+                    '. c';
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    /* или contain — зависит от задачи */
+                    display: block;
+                }
+
+                p {
+                    grid-area: a;
+                    @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+                    color: rgba(173, 173, 172, 1);
+                    margin-bottom: 20px;
+                }
+
+                img:nth-of-type(1) {
+                    grid-area: b;
+                }
+
+                img:nth-of-type(2) {
+                    grid-area: c;
+                    // @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+                    // flex-grow: 0;
+                    // flex-shrink: 0;
+                    // flex-basis: 128px;
+                }
+
+                @include media-laptop-xl {
+                    p {
+                        @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+                        color: rgba(173, 173, 172, 1);
+                        margin-bottom: 15px;
+                    }
+                }
+
+                @include media-laptop-lg {
+                    p {
+                        @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+                        margin-bottom: 10px;
+                    }
+                }
+
+                @include media-laptop {
+                    p {
+                        @include font($size: 1rem, $height: 1.2rem, $weight: 400);
+                        margin-bottom: 8px;
+                    }
+                }
+
+
+            }
+        }
+
+
+
+
+
+
+
+        &__feature {
+            // width: min(100%, 760px);
+            // justify-self: end;
+            aspect-ratio: 785 / 737;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: rgba(65, 52, 33, 1);
+            padding: 15px;
+
+            @include media-laptop-xl {
+                padding: 13px;
+            }
+
+            @include media-laptop-lg {
+                padding: 11px;
+            }
+
+            @include media-laptop {
+                padding: 10px;
+            }
+
+            // @include media-tablet-lg {
+            //     width: 100%;
+            // }
+        }
+
+        // &__feature-frame {
+        //     height: 100%;
+        //     background: $color-secondary;
+        //     padding: clamp(12px, 1.3vw, 16px) clamp(12px, 1.3vw, 16px) clamp(18px, 1.8vw, 28px);
+        // }
+
+        &__feature-image {
+            width: 100%;
+            aspect-ratio: 756 / 567;
+            object-fit: cover;
+            display: block;
+            height: calc(100% - 135px);
+
+            @include media-laptop-xl {
+                height: calc(100% - 100px);
+            }
+
+            @include media-laptop-lg {
+                height: calc(100% - 90px);
+            }
+
+            @include media-laptop {
+                height: calc(100% - 72px);
+            }
+        }
+
+        &__feature-text {
+            margin-top: 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            color: rgba(244, 239, 232, 0.96);
+            @include font($size: 3rem, $height: 3rem, $weight: 400);
+            @extend %font-forum;
+
+            img {
+                margin: 9px 5px 0;
+                width: 14px;
+            }
+
+            span {
+                width: 645px;
+            }
+
+            @include media-laptop-xl {
+                @include font($size: 2.5rem, $height: 2.5rem, $weight: 400);
+                gap: 8px;
+
+                img {
+                    margin: 8px 4px 0;
+                    width: 12px;
+                }
+
+                span {
+                    width: 530px;
+                }
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 2.2rem, $height: 2.2rem, $weight: 400);
+                gap: 6px;
+
+                img {
+                    margin: 7px 4px 0;
+                    width: 10px;
+                }
+
+                span {
+                    width: 450px;
+                }
+            }
+
+            @include media-laptop {
+                @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
+                gap: 4px;
+
+                img {
+                    margin: 6px 3px 0;
+                    width: 8px;
+                }
+
+                span {
+                    width: 380px;
+                }
+            }
+
+            // @include media-laptop {
+            //     @include font($size: 1.6rem, $height: 2rem, $weight: 400);
+            // }
+
+            // @include media-mobile {
+            //     gap: 8px;
+            //     @include font($size: 1.4rem, $height: 1.7rem, $weight: 400);
+            // }
+        }
+
+
+
+
+    }
+
+    .partners {
+
+        &.hero {
+            position: relative;
+            height: auto;
+            max-height: none;
+            overflow: hidden;
+            height: 1200px;
+
+            @include media-laptop-xl {
+                height: 1000px;
+            }
+
+            @include media-laptop-lg {
+                height: 900px;
+            }
+
+            @include media-laptop {
+                height: 750px;
+            }
+
+        }
+
+        &__bg {
+            position: absolute;
+            z-index: 2;
+            top: 17%;
+            right: 3.5%;
+            width: 64%;
+            max-width: 1600px;
+            aspect-ratio: 1236 / 730;
+            object-fit: contain;
+            display: block;
+            pointer-events: none;
+        }
+
+        &__content {
+            position: absolute;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 50px 28px 224px;
+
+            @include media-laptop-xl {
+                padding: 42px 23px 186px;
+            }
+
+            @include media-laptop-lg {
+                padding: 38px 21px 168px;
+            }
+
+            @include media-laptop {
+                padding: 32px 18px 140px;
+            }
+        }
+
+        &__header {
+            display: flex;
+            flex-direction: column;
+            gap: 74px;
+
+            @include media-laptop-xl {
+                gap: 60px;
+            }
+
+            @include media-laptop-lg {
+                gap: 50px;
+            }
+
+            @include media-laptop {
+                gap: 40px;
+            }
+
+        }
+
+        &__label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            @include font($size: 1.5rem, $height: 1.5rem, $weight: 500);
+            color: rgba(244, 239, 232, 0.5);
+
+            img {
+                width: 20px;
+            }
+
+            p {
+                margin-top: 2px;
+            }
+
+            @include media-laptop-xl {
+                @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+
+                img {
+                    width: 18px;
+                }
+
+                p {
+                    margin-top: 3px;
+                }
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
+
+                img {
+                    width: 16px;
+                }
+            }
+
+            @include media-laptop {
+                @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
+
+                img {
+                    width: 14px;
+                }
+            }
+
+
+
+
+        }
+
+        &__title {
+            @include font($size: 6rem, $height: 6rem, $weight: 400);
+            width: 736px;
+
+            span:nth-of-type(2) {
+                color: rgba(255, 255, 255, 0.5);
+            }
+
+            @include media-laptop-xl {
+                @include font($size: 5rem, $height: 5rem, $weight: 400);
+                width: 620px;
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
+                width: 540px;
+            }
+
+            @include media-laptop {
+                @include font($size: 3.8rem, $height: 3.8rem, $weight: 400);
+                width: 460px;
+            }
+        }
+
+        &__footer {
+            display: flex;
+            gap: 50px;
+
+            @include media-laptop-xl {
+                gap: 42px;
+            }
+
+            @include media-laptop-lg {
+                gap: 38px;
+            }
+
+            @include media-laptop {
+                gap: 31px;
+            }
+
+
+
+
+        }
+
+        &__description {
+            @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+
+            &:nth-child(1) {
+                width: 326px;
+            }
+
+            &:nth-child(2) {
+                width: 294px;
+            }
+
+            span:nth-child(2) {
+                color: rgba(255, 255, 255, 0.5);
+            }
+
+            @include media-laptop-xl {
+                @include font($size: 1.5rem, $height: 1.5rem, $weight: 400);
+
+                &:nth-child(1) {
+                    width: 304px;
+                }
+
+                &:nth-child(2) {
+                    width: 260px;
+                }
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+
+                &:nth-child(1) {
+                    width: 280px;
+                }
+
+                &:nth-child(2) {
+                    width: 240px;
+                }
+            }
+
+            @include media-laptop {
+                @include font($size: 1.15rem, $height: 1.15rem, $weight: 400);
+
+                &:nth-child(1) {
+                    width: 232px;
+                }
+
+                &:nth-child(2) {
+                    width: 200px;
+                }
+            }
+        }
+    }
+
+    .clients {
+        .section__title {
+            max-width: 900px;
+
+            @include media-laptop-xl {
+                max-width: 750px;
+            }
+
+            @include media-laptop-lg {
+                max-width: 670px;
+            }
+
+            @include media-laptop {
+                max-width: 580px;
+            }
+        }
+
+        &__slider-wrap {
+            margin: 100px 0 0 50px;
+            overflow: hidden;
+            display: flex;
+            justify-content: space-between;
+            gap: 100px;
+
+            @include media-laptop-xl {
+                margin: 83px 0 0 42px;
+                gap: 83px;
+            }
+
+            @include media-laptop-lg {
+                margin: 75px 0 0 38px;
+                gap: 75px;
+            }
+
+            @include media-laptop {
+                margin: 63px 0 0 31px;
+                gap: 63px;
+            }
+        }
+
+        &__slider {
+            overflow: hidden;
+            width: 1260px;
+            margin-right: 0;
+
+            @include media-laptop-xl {
+                width: 1050px;
+            }
+
+            @include media-laptop-lg {
+                width: 945px;
+            }
+
+            @include media-laptop {
+                width: 788px;
+            }
+        }
+
+        &__slide {
+            position: relative;
+            // width: 465px;
+            width: 465px !important;
+            height: 670px;
+            overflow: hidden;
+
+            @include media-laptop-xl {
+                width: 388px !important;
+                height: 558px;
+            }
+
+            @include media-laptop-lg {
+                width: 349px !important;
+                height: 503px;
+            }
+
+            @include media-laptop {
+                width: 291px !important;
+                height: 419px;
+            }
+        }
+
+        &__slide-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        &__card {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 334px;
+            height: 382px;
+            padding: 40px 16px 40px 35px;
+            background-color: $color-white;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-bottom-right-radius: 4px;
+
+            &1 {
+                padding-right: 43px;
+            }
+
+            @include media-laptop-xl {
+                width: 278px;
+                height: 318px;
+                padding: 33px 13px 33px 29px;
+
+                &1 {
+                    padding-right: 36px;
+                }
+            }
+
+            @include media-laptop-lg {
+                width: 251px;
+                height: 287px;
+                padding: 30px 12px 30px 26px;
+
+                &1 {
+                    padding-right: 32px;
+                }
+            }
+
+            @include media-laptop {
+                width: 209px;
+                height: 239px;
+                padding: 25px 10px 25px 22px;
+
+                &1 {
+                    padding-right: 27px;
+                }
+            }
+
+        }
+
+        &__card-icon {
+            width: 17px;
+            height: 20px;
+            object-fit: contain;
+
+            @include media-laptop-xl {
+                width: 14px;
+                height: 17px;
+            }
+
+            @include media-laptop-lg {
+                width: 13px;
+                height: 15px;
+            }
+
+            @include media-laptop {
+                width: 11px;
+                height: 13px;
+            }
+        }
+
+        &__card-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            height: 142px;
+
+            @include media-laptop-xl {
+                gap: 17px;
+                height: 118px;
+            }
+
+            @include media-laptop-lg {
+                gap: 15px;
+                height: 107px;
+            }
+
+            @include media-laptop {
+                gap: 13px;
+                height: 89px;
+            }
+        }
+
+        &__card-title {
+            @include font($size: 2.5rem, $height: 2.5rem, $weight: 400);
+            color: #2E1D16;
+
+            @include media-laptop-xl {
+                @include font($size: 2.1rem, $height: 2.1rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 1.9rem, $height: 1.9rem, $weight: 400);
+            }
+
+            @include media-laptop {
+                @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+            }
+        }
+
+        &__card-text {
+            @include font($size: 1.6rem, $height: 1.9rem, $weight: 400);
+            color: rgba(46, 29, 22, 0.5);
+
+            @include media-laptop-xl {
+                @include font($size: 1.3rem, $height: 1.6rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 1.2rem, $height: 1.4rem, $weight: 400);
+            }
+
+            @include media-laptop {
+                @include font($size: 1rem, $height: 1.2rem, $weight: 400);
+            }
+        }
+
+        &__controls {
+            display: flex;
+            align-items: flex-end;
+            gap: 13px;
+
+            @include media-laptop-xl {
+                gap: 11px;
+            }
+
+            @include media-laptop-lg {
+                gap: 10px;
+            }
+
+            @include media-laptop {
+                gap: 8px;
+            }
+        }
+
+        .slider-button {
+            background-color: #fff;
+        }
+
+
+    }
+
+    .about-technologies {
+
+        &__text {
+            display: flex;
+            flex-direction: column;
+            gap: 26px;
+
+            @include media-laptop-xl {
+                gap: 22px;
+            }
+
+            @include media-laptop-lg {
+                gap: 20px;
+            }
+
+            @include media-laptop {
+                gap: 16px;
+            }
+        }
+
+        &__title {
+            width: 988px;
+            @include font($size: 10rem, $height: 8rem, $weight: 400);
+
+            .secondary {
+                opacity: 0.5;
+            }
+
+            @include media-laptop-xl {
+                width: 823px;
+                @include font($size: 8.3rem, $height: 6.7rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+                width: 741px;
+                @include font($size: 7.5rem, $height: 6rem, $weight: 400);
+            }
+
+            @include media-laptop {
+                width: 618px;
+                @include font($size: 6.3rem, $height: 5rem, $weight: 400);
+            }
+
+        }
+
+        &__description {
+            width: 444px;
+            @include font($size: 1.6rem, $height: 2.5rem, $weight: 400);
+
+            @include media-laptop-xl {
+                width: 370px;
+                @include font($size: 1.3rem, $height: 2.1rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+                width: 333px;
+                @include font($size: 1.2rem, $height: 1.9rem, $weight: 400);
+            }
+
+            @include media-laptop {
+                width: 278px;
+                @include font($size: 1rem, $height: 1.6rem, $weight: 400);
+            }
+        }
+
+        .technologies__footer {
+            gap: 30px;
+            padding: 0 50px 62px 62px;
+
+            @include media-laptop-xl {
+                padding: 0 42px 52px 52px;
+            }
+
+            @include media-laptop-lg {
+                padding: 0 38px 47px 47px;
+            }
+
+            @include media-laptop {
+                padding: 0 31px 39px 39px;
+            }
+        }
+
+        .technologies__info {
+            flex-basis: 380px;
+            gap: 34px;
+
+            @include media-laptop-xl {
+                flex-basis: 317px;
+                gap: 28px;
+            }
+
+            @include media-laptop-lg {
+                flex-basis: 285px;
+                gap: 26px;
+            }
+
+            @include media-laptop {
+                flex-basis: 238px;
+                gap: 21px;
+            }
+        }
+
+        .technologies__description {
+            width: 380px;
+
+            p {
+                padding-right: 66px;
+            }
+
+            @include media-laptop-xl {
+                width: 317px;
+
+                p {
+                    padding-right: 55px;
+                }
+            }
+
+            @include media-laptop-lg {
+                width: 285px;
+
+                p {
+                    padding-right: 40px;
+                }
+            }
+
+            @include media-laptop {
+                width: 238px;
+
+                p {
+                    padding-right: 30px;
+                }
+            }
+        }
+
+
     }
 }

@@ -226,27 +226,66 @@
 
 
 
-// .slider-button {
-//   width: 49px;
-//   height: 49px;
-//   border-radius: 50%;
-//   border: 1px solid #fff;
-//   display: flex;
-//   align-items: center;
-//   justify-content: center;
-//   cursor: pointer;
-//   @extend %transition;
+.slider-button {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background-color: $color-primary;
+  color: $color-secondary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
+  @extend %transition;
 
-//   img {
-//     width: 15px;
-//   }
+  &:disabled {
+    opacity: 0.5;
+  }
 
-//   &:hover {
-//     border: 1px solid #0840f4;
-//     background-color: #0840f4;
-//   }
+  &:hover:not(:disabled) {
+    opacity: 0.8;
+  }
 
-//   &-left {
-//     transform: rotate(180deg);
-//   }
-// }
+  &_prev {
+    transform: rotate(180deg);
+  }
+
+  img {
+    width: 13px;
+    height: 13px;
+  }
+
+  @include media-laptop-xl {
+    width: 52px;
+    height: 52px;
+    @include font($size: 1.5rem, $height: 1.5rem, $weight: 400);
+
+    img {
+      width: 11px;
+      height: 11px;
+    }
+  }
+
+  @include media-laptop-lg {
+    width: 47px;
+    height: 47px;
+    @include font($size: 1.35rem, $height: 1.35rem, $weight: 400);
+
+    img {
+      width: 10px;
+      height: 10px;
+    }
+  }
+
+  @include media-laptop {
+    width: 39px;
+    height: 39px;
+    @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+
+    img {
+      width: 8px;
+      height: 8px;
+    }
+  }
+
+}
