@@ -14,6 +14,8 @@
   @include media-laptop {
     margin: 0 20px;
   }
+
+
 }
 
 .our-worlds__card1 {
@@ -30,6 +32,10 @@
 
     @include media-laptop {
       max-width: 200px;
+    }
+
+    @include media-tablet-sm {
+      max-width: 280px;
     }
   }
 }
@@ -49,6 +55,10 @@
     @include media-laptop {
       max-width: 230px;
     }
+
+    @include media-tablet-sm {
+      max-width: 312px;
+    }
   }
 }
 
@@ -67,6 +77,10 @@
     @include media-laptop {
       max-width: 240px;
     }
+
+    @include media-tablet-sm {
+      max-width: 294px;
+    }
   }
 }
 
@@ -84,6 +98,11 @@
 
     @include media-laptop {
       max-width: 600px;
+    }
+
+    @include media-tablet-sm {
+
+      max-width: 330px;
     }
   }
 

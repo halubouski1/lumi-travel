@@ -104,6 +104,10 @@
 
 
         }
+
+        @include media-tablet {
+            margin: 14px 2px 30px;
+        }
     }
 }
 
@@ -127,6 +131,11 @@
     @include media-laptop {
         margin-left: 12px;
         margin-bottom: 30px;
+    }
+
+    @include media-tablet {
+        margin-left: 0;
+        margin-bottom: 50px;
     }
 }
 
@@ -152,6 +161,10 @@
     @include media-laptop {
 
         @include font($size: 3.9rem, $height: 3.9rem, $weight: 400);
+    }
+
+    @include media-tablet-sm {
+        @include font($size: 3.8rem, $height: 3.8rem, $weight: 400);
     }
 }
 

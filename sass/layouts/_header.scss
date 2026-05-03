@@ -13,26 +13,37 @@
   @include font($size: 3.4rem, $weight: 100);
 
   @include media-laptop-xl {
-    @include font($size: 3.2rem, $weight: 100);
+    @include font($size: 2.8rem, $weight: 100);
+    padding: 28px;
+    gap: 17px;
   }
 
   @include media-laptop-lg {
-    @include font($size: 3rem, $weight: 500);
-    padding: 28px;
+    @include font($size: 2.6rem, $weight: 100);
+    padding: 26px;
+    gap: 15px;
   }
 
   @include media-laptop {
-    @include font($size: 2.7rem, $weight: 500);
-    padding: 24px;
+    @include font($size: 2.1rem, $weight: 100);
+    padding: 21px;
+    gap: 13px;
 
   }
 
   @include media-tablet-lg {
-    gap: 19px;
+    gap: 12px;
   }
 
   @include media-tablet {
     padding: 12px 10px;
+  }
+
+  @include media-tablet-sm {
+    padding: 20px 14px 0 16px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
   }
 }
 
@@ -49,4 +60,8 @@
 
 .header__button {
   justify-self: end;
+
+  @include media-tablet-sm {
+    display: none;
+  }
 }

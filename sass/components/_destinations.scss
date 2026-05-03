@@ -2,12 +2,53 @@
 
 .destinations {
   margin: 0 30px 100px;
+
+  @include media-laptop-xl {
+    margin: 0 25px 83px;
+  }
+
+  @include media-laptop-lg {
+    margin: 0 22px 75px;
+  }
+
+  @include media-laptop {
+    margin: 0 19px 63px;
+  }
+
+  @include media-tablet-lg {
+    margin: 0 18px 90px;
+  }
 }
 
 .destinations__layout {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(360px, 1fr);
   gap: 20px;
+
+  @include media-laptop-xl {
+    grid-template-columns: minmax(0, 1.15fr) minmax(300px, 1fr);
+    gap: 17px;
+  }
+
+  @include media-laptop-lg {
+    grid-template-columns: minmax(0, 1.15fr) minmax(270px, 1fr);
+    gap: 15px;
+  }
+
+  @include media-laptop {
+    grid-template-columns: minmax(0, 1.15fr) minmax(200px, 1fr);
+    gap: 13px;
+  }
+
+  @include media-tablet-lg {
+    grid-template-columns: minmax(0, 1.15fr) minmax(186px, 1fr);
+    gap: 10px;
+  }
+
+  @include media-tablet {
+    grid-template-columns: 100%;
+    gap: 0;
+  }
 }
 
 .destinations__visual {
@@ -18,13 +59,21 @@
   border-radius: 5px;
   overflow: hidden;
 
-  >img {
+  @include media-tablet-lg {
+    border-radius: 3px;
+  }
+
+  >img:first-child {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+
+  @include media-tablet {
+    display: none;
   }
 }
 
@@ -36,13 +85,38 @@
 
 .destinations__panel {
   position: absolute;
-  inset: 0;
+  // inset: 0;
+  top: calc(50% + 62px);
+  left: 50%;
+  transform: translate(-50%, -50%);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: flex-end;
   padding: 16px 34px 30px;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.38) 100%);
+
+
+  @include media-laptop-xl {
+    padding: 13px 28px 25px;
+    top: calc(50% + 52px);
+  }
+
+  @include media-laptop-lg {
+    padding: 12px 26px 23px;
+    top: calc(50% + 47px);
+  }
+
+  @include media-laptop {
+    padding: 10px 21px 19px;
+    top: calc(50% + 39px);
+  }
+
+  @include media-tablet-lg {
+    padding: 8px 18px 16px;
+    top: calc(50% + 32px);
+  }
+
+
 }
 
 .destinations__caption {
@@ -54,12 +128,59 @@
   align-items: flex-end;
   color: rgba(255, 255, 255, 0.5);
   @include font($size: 1.5rem, $height: 1.5rem, $weight: 500);
+
+  @include media-laptop-xl {
+    top: 25px;
+    left: 25px;
+    gap: 8px;
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
+  }
+
+  @include media-laptop-lg {
+    top: 23px;
+    left: 23px;
+    gap: 8px;
+    @include font($size: 1.1rem, $height: 1.1rem, $weight: 500);
+  }
+
+  @include media-laptop {
+    top: 19px;
+    left: 19px;
+    gap: 6px;
+    @include font($size: 0.9rem, $height: 0.9rem, $weight: 500);
+  }
+
+  @include media-tablet-lg {
+    top: 16px;
+    left: 16px;
+    gap: 5px;
+    @include font($size: 0.8rem, $height: 0.8rem, $weight: 500);
+  }
 }
 
 .destinations__slider-wrapper {
-  // width: min(100%, 430px);
   width: 600px;
   height: 600px;
+
+  @include media-laptop-xl {
+    width: 500px;
+    height: 500px;
+  }
+
+  @include media-laptop-lg {
+    width: 450px;
+    height: 450px;
+  }
+
+  @include media-laptop {
+    width: 375px;
+    height: 375px;
+  }
+
+  @include media-tablet-lg {
+    width: 310px;
+    height: 310px;
+  }
 }
 
 .destinations__slide {
@@ -70,6 +191,36 @@
   border-radius: 5px;
   background-color: $color-white;
   color: $color-text-primary;
+
+  @include media-laptop-xl {
+    gap: 17px;
+    padding: 17px;
+    border-radius: 4px;
+  }
+
+  @include media-laptop-lg {
+    gap: 15px;
+    padding: 15px;
+    border-radius: 4px;
+  }
+
+  @include media-laptop {
+    gap: 13px;
+    padding: 13px;
+    border-radius: 3px;
+  }
+
+  @include media-tablet-lg {
+    gap: 10px;
+    padding: 10px;
+    border-radius: 3px;
+  }
+
+  @include media-tablet {
+    gap: 20px;
+    padding: 10px;
+    aspect-ratio: 1/1;
+  }
 }
 
 .destinations__slide-image {
@@ -77,16 +228,63 @@
   aspect-ratio: 559 / 367;
   object-fit: cover;
   border-radius: 5px;
+
+  @include media-tablet-lg {
+    border-radius: 3px;
+  }
 }
 
 .destinations__slide-title {
   max-width: 80%;
   @include font($size: 2.1rem, $height: 2.1rem, $weight: 400);
+
+  @include media-laptop-xl {
+    @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
+  }
+
+  @include media-laptop-lg {
+    @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+  }
+
+  @include media-laptop {
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+  }
+
+  @include media-tablet-lg {
+    @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+    max-width: 82%;
+  }
+
+
 }
 
 .destinations__slide-text {
   max-width: 75%;
   @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+
+  @include media-laptop-xl {
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+  }
+
+  @include media-laptop-lg {
+    @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+  }
+
+  @include media-laptop {
+    @include font($size: 1rem, $height: 1rem, $weight: 400);
+  }
+
+  @include media-tablet-lg {
+    @include font($size: 0.8rem, $height: 0.8rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    @include font($size: 1rem, $height: 1rem, $weight: 400);
+  }
 }
 
 .destinations__controls {
@@ -94,41 +292,51 @@
   display: flex;
   gap: 10px;
 
+  @include media-laptop-xl {
+    margin: 17px auto 0;
+    gap: 8px;
+  }
+
+  @include media-laptop-lg {
+    margin: 15px auto 0;
+    gap: 8px;
+  }
+
+  @include media-laptop {
+    margin: 13px auto 0;
+    gap: 6px;
+  }
+
+  @include media-tablet-lg {
+    margin: 10px auto 0;
+    gap: 5px;
+  }
+
+  @include media-tablet {
+    margin: 12px auto 0;
+    gap: 10px;
+  }
+
 }
-
-.destinations__control {
-  width: 62px;
-  height: 62px;
-  border-radius: 50%;
-  background-color: $color-primary;
-  color: $color-secondary;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
-  @extend %transition;
-
-  &:disabled {
-    opacity: 0.5;
-  }
-
-  &:hover:not(:disabled) {
-    opacity: 0.8;
-  }
-
-  &_prev {
-    transform: rotate(180deg);
-  }
-
-  img {
-    width: 16px;
-    height: 16px;
-  }
-}
-
 
 .destinations__directions {
   padding-top: 20px;
+
+  @include media-laptop-xl {
+    padding-top: 17px;
+  }
+
+  @include media-laptop-lg {
+    padding-top: 15px;
+  }
+
+  @include media-laptop {
+    padding-top: 13px;
+  }
+
+  @include media-tablet-lg {
+    padding-top: 10px;
+  }
 }
 
 .destinations__description {
@@ -136,6 +344,36 @@
   height: 200px;
   color: $color-text-primary;
   @include font($size: 2.1rem, $height: 2.1rem, $weight: 400);
+
+  @include media-laptop-xl {
+    max-width: 233px;
+    height: 167px;
+    @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
+  }
+
+  @include media-laptop-lg {
+    max-width: 210px;
+    height: 150px;
+    @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+  }
+
+  @include media-laptop {
+    max-width: 175px;
+    height: 125px;
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+  }
+
+  @include media-tablet-lg {
+    max-width: 145px;
+    height: 103px;
+    @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    @include font($size: 1rem, $height: 1rem, $weight: 400);
+    max-width: 145px;
+    height: 85px;
+  }
 }
 
 .destinations__list {
@@ -152,9 +390,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  // padding: 4px 12px 6px 0;
   text-align: left;
-  // border: 0;
   border-bottom: 0.5px solid transparent;
   border-image: repeating-linear-gradient(to right,
       $color-secondary 0 3px,
@@ -184,98 +420,97 @@
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
+
+    @include media-tablet {
+      transform: rotate(90deg);
+    }
+  }
+
+  @include media-laptop-xl {
+    @include font($size: 5rem, $height: 7.3rem, $weight: 400);
+
+    &.is-active::after {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  @include media-laptop-lg {
+    @include font($size: 4.5rem, $height: 6.6rem, $weight: 400);
+
+    &.is-active::after {
+      width: 14px;
+      height: 14px;
+    }
+  }
+
+  @include media-laptop {
+    @include font($size: 3.8rem, $height: 5.5rem, $weight: 400);
+
+    &.is-active::after {
+      width: 12px;
+      height: 12px;
+    }
+  }
+
+  @include media-tablet-lg {
+    @include font($size: 3.1rem, $height: 4.5rem, $weight: 400);
+
+    &.is-active::after {
+      width: 16px;
+      height: 16px;
+      margin-right: 4px;
+    }
+  }
+
+  @include media-tablet {
+    @include font($size: 2.7rem, $height: 2.7rem, $weight: 400);
+    padding: 12px 0;
   }
 }
 
-// @include media-laptop-lg {
-//   .destinations__layout {
-//     grid-template-columns: 1fr;
-//     gap: 30px;
-//   }
+.destinations__mobile-slider-block {
+  display: none;
 
-//   .destinations__directions {
-//     padding-top: 0;
-//   }
+  @include media-tablet {
+    display: flex;
+    flex-direction: column;
+    margin: 30px 0 50px;
+    // opacity: 0;
+    transform: translateX(100%);
+    transition: opacity 0.35s ease, transform 0.35s ease;
 
-//   .destinations__description {
-//     margin-bottom: 45px;
-//     max-width: 100%;
-//   }
+    &.is-visible {
+      // opacity: 1;
+      transform: translateX(0);
+    }
 
-//   .destinations__direction {
-//     @include font($size: 4rem, $height: 4.8rem, $weight: 400);
-//   }
-// }
+    .destinations__slider-wrapper {
+      width: 100%;
+      height: auto;
+    }
 
-// @include media-tablet-lg {
-//   .destinations {
-//     margin: 0 20px 70px;
-//   }
+    .destinations__controls {
+      margin: 22px auto 0;
+      gap: 10px;
+    }
+  }
 
-//   .destinations__visual {
-//     min-height: 620px;
-//   }
+  .slider-button {
+    width: 52px;
+    height: 52px;
+    background-color: rgba(65, 52, 33, 1);
 
-//   .destinations__panel {
-//     padding: 16px 20px 24px;
-//   }
+    img {
+      width: 16px;
+      height: 9px;
+    }
+  }
+}
 
-//   .destinations__slider-wrapper {
-//     margin-left: 20px;
-//     width: min(100%, 370px);
-//   }
-
-//   .destinations__controls {
-//     margin-left: 120px;
-//   }
-
-//   .destinations__direction {
-//     @include font($size: 3.3rem, $height: 4rem, $weight: 400);
-//   }
-// }
-
-// @include media-mobile {
-//   .destinations {
-//     margin: 0 12px 56px;
-//   }
-
-//   .destinations__visual {
-//     min-height: 540px;
-//   }
-
-//   .destinations__slider-wrapper {
-//     margin-left: 0;
-//     width: calc(100% - 24px);
-//   }
-
-//   .destinations__slide {
-//     gap: 10px;
-//     padding: 8px 8px 18px;
-//   }
-
-//   .destinations__slide-title {
-//     @include font($size: 1.8rem, $height: 2rem, $weight: 400);
-//   }
-
-//   .destinations__slide-text {
-//     @include font($size: 1.1rem, $height: 1.2rem, $weight: 400);
-//   }
-
-//   .destinations__controls {
-//     margin-left: 0;
-//   }
-
-//   .destinations__description {
-//     margin-bottom: 24px;
-//     @include font($size: 2rem, $height: 2.4rem, $weight: 400);
-//   }
-
-//   .destinations__direction {
-//     @include font($size: 2.9rem, $height: 3.6rem, $weight: 400);
-//   }
-
-//   .destinations__scale {
-//     height: 65%;
-//   }
-
-// }
+.slider-track-img {
+  position: absolute;
+  right: 2%;
+  bottom: 4%;
+  height: 75%;
+}

@@ -79,6 +79,42 @@
     }
   }
 
+  @include media-laptop-xl {
+    top: 28px;
+    left: 29px;
+    width: 33px;
+    height: 33px;
+    border-radius: 5px;
+
+    img {
+      width: 11px;
+    }
+  }
+
+  @include media-laptop-lg {
+    top: 26px;
+    left: 26px;
+    width: 29px;
+    height: 29px;
+    border-radius: 5px;
+
+    img {
+      width: 10px;
+    }
+  }
+
+  @include media-laptop {
+    top: 21px;
+    left: 22px;
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+
+    img {
+      width: 8px;
+    }
+  }
+
 
   @include media-tablet {
     top: 18px;
@@ -103,6 +139,24 @@
   top: 21px;
   left: 21px;
 
+  @include media-laptop-xl {
+    top: 18px;
+    left: 18px;
+    @include font($size: 1.75rem, $height: 2rem, $weight: 400);
+  }
+
+  @include media-laptop-lg {
+    top: 16px;
+    left: 16px;
+    @include font($size: 1.58rem, $height: 1.8rem, $weight: 400);
+  }
+
+  @include media-laptop {
+    top: 13px;
+    left: 13px;
+    @include font($size: 1.31rem, $height: 1.5rem, $weight: 400);
+  }
+
   @include media-tablet {
     display: inline-block;
 
@@ -116,15 +170,21 @@
   padding: 70px 160px 40px;
 
   @include media-laptop-xl {
-    grid-template-columns: repeat(2, minmax(0, 350px));
-    padding: 70px 130px 30px;
-    gap: 40px 120px;
+    grid-template-columns: repeat(2, minmax(0, 375px));
+    padding: 58px 133px 33px;
+    gap: 33px 125px;
+  }
+
+  @include media-laptop-lg {
+    grid-template-columns: repeat(2, minmax(0, 338px));
+    padding: 53px 120px 30px;
+    gap: 30px 113px;
   }
 
   @include media-laptop {
-    grid-template-columns: repeat(2, minmax(0, 250px));
-    // padding: 70px 24px 30px;
-    gap: 40px 80px;
+    grid-template-columns: repeat(2, minmax(0, 281px));
+    padding: 44px 100px 25px;
+    gap: 25px 94px;
   }
 
   @include media-tablet {
@@ -133,14 +193,6 @@
     padding: 160px 0;
     gap: 0;
   }
-
-
-
-  // @include media-mobile {
-  //   grid-template-columns: 1fr;
-  //   gap: 0;
-  //   margin-top: 0;
-  // }
 }
 
 .burger__list {
@@ -166,11 +218,17 @@
 
     @include media-laptop-xl {
       padding: 21px 0;
-      @include font($size: 2.6rem, $height: 2.6rem, $weight: 300);
+      @include font($size: 2.58rem, $height: 2.58rem, $weight: 300);
+    }
+
+    @include media-laptop-lg {
+      padding: 19px 0;
+      @include font($size: 2.33rem, $height: 2.33rem, $weight: 300);
     }
 
     @include media-laptop {
-      @include font($size: 2.1rem, $height: 2.1rem, $weight: 300);
+      padding: 16px 0;
+      @include font($size: 1.94rem, $height: 1.94rem, $weight: 300);
     }
 
     @include media-tablet {
@@ -203,22 +261,24 @@
   }
 
   @include media-laptop-xl {
-    margin-left: 130px;
-    width: 350px;
-    padding-top: 14px;
+    margin-left: 133px;
+    gap: 10px;
+    width: 375px;
+    padding-top: 15px;
 
     span {
-      @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+      @include font($size: 1.33rem, $height: 1.33rem, $weight: 400);
     }
 
     a {
-      @include font($size: 2.2rem, $height: 2.2rem, $weight: 500);
+      @include font($size: 1.83rem, $height: 1.83rem, $weight: 500);
     }
   }
 
-  @include media-laptop {
-    // margin-left: 24px;
-    width: 250px;
+  @include media-laptop-lg {
+    margin-left: 120px;
+    gap: 9px;
+    width: 338px;
     padding-top: 14px;
 
     span {
@@ -226,12 +286,28 @@
     }
 
     a {
-      @include font($size: 1.9rem, $height: 1.9rem, $weight: 500);
+      @include font($size: 1.65rem, $height: 1.65rem, $weight: 500);
+    }
+  }
+
+  @include media-laptop {
+    margin-left: 100px;
+    gap: 8px;
+    width: 281px;
+    padding-top: 11px;
+
+    span {
+      @include font($size: 1rem, $height: 1rem, $weight: 400);
+    }
+
+    a {
+      @include font($size: 1.38rem, $height: 1.38rem, $weight: 500);
     }
   }
 
   @include media-tablet {
     margin: 0 auto;
+    padding-top: 14px !important;
     width: 100%;
     padding: 0;
     text-align: center;
@@ -245,38 +321,24 @@
     }
   }
 
-  // @include media-tablet-lg {
-  //   width: 100%;
-  //   margin-top: 34px;
-
-  //   span {
-  //     @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
-  //   }
-
-  //   a {
-  //     @include font($size: 2.4rem, $height: 2.4rem, $weight: 500);
-  //   }
-  // }
-
-  // @include media-mobile {
-  //   margin-top: 12px;
-  //   align-items: center;
-  //   text-align: center;
-
-  //   span {
-  //     @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
-  //   }
-
-  //   a {
-  //     @include font($size: 2.8rem, $height: 2.8rem, $weight: 500);
-  //   }
-  // }
 }
 
 .burger__footer {
   display: flex;
   flex-direction: column;
   gap: 20px;
+
+  @include media-laptop-xl {
+    gap: 17px;
+  }
+
+  @include media-laptop-lg {
+    gap: 15px;
+  }
+
+  @include media-laptop {
+    gap: 13px;
+  }
 
   @include media-tablet {
     padding: 0px 15px 65px;
@@ -293,6 +355,18 @@
   width: 100%;
   pointer-events: none;
   padding: 0 30px 20px 40px;
+
+  @include media-laptop-xl {
+    padding: 0 25px 17px 33px;
+  }
+
+  @include media-laptop-lg {
+    padding: 0 23px 15px 30px;
+  }
+
+  @include media-laptop {
+    padding: 0 19px 13px 25px;
+  }
 
   @include media-tablet {
     padding: 0;

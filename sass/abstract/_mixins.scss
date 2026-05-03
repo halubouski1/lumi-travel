@@ -10,7 +10,12 @@
 @mixin columns($n, $minWidth: 150px) {
   display: grid;
   grid-template-columns: repeat($n, minmax($minWidth, 1fr));
-  gap: 20px
+  gap: 20px;
+
+  @include media-tablet-sm {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 
 @mixin media-desktop {

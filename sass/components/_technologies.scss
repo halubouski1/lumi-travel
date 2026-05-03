@@ -37,6 +37,15 @@
     .hero {
       border-radius: 10px;
     }
+
+    @include media-tablet {
+      padding: 0;
+      height: 850px;
+
+      .hero {
+        border-radius: 5px;
+      }
+    }
   }
 
   // @include media-tablet {
@@ -56,6 +65,13 @@
   width: 100%;
   height: 100%;
 
+  @include media-tablet {
+    top: -11px;
+    left: 0;
+    height: 102%;
+    object-fit: cover;
+
+  }
 }
 
 
@@ -81,6 +97,10 @@
 
   @include media-laptop {
     gap: 23px;
+  }
+
+  @include media-tablet {
+    padding: 100px 18px 60px;
   }
 
 
@@ -109,6 +129,10 @@
 
     p:nth-child(2) {
       @include font($size: 2.8rem, $height: 2.8rem, $weight: 100);
+    }
+
+    @include media-tablet {
+      display: none;
     }
   }
 
@@ -158,6 +182,11 @@
     background-color: rgba(0, 0, 0, 0.15);
     border-radius: 50%;
     filter: blur(130px);
+
+    @include media-tablet {
+      display: none;
+
+    }
   }
 
   @include media-tablet-lg {
@@ -165,6 +194,23 @@
     width: min(calc(100% - 40px), 520px);
   }
 
+  @include media-tablet {
+    position: static;
+    transform: translate(0);
+    width: 100%;
+
+  }
+
+  &-logo {
+    display: none;
+    @extend %font-esh;
+
+    @include media-tablet {
+      display: block;
+      @include font($size: 3.2rem, $height: 3.2rem, $weight: 100);
+      margin-top: 90px;
+    }
+  }
 
 }
 
@@ -186,6 +232,11 @@
     margin-bottom: 13px;
     @include font($size: 3.8rem, $height: 3.8rem, $weight: 400);
   }
+
+  @include media-tablet {
+    margin-bottom: 10px;
+    @include font($size: 3.7rem, $height: 3.7rem, $weight: 400);
+  }
 }
 
 .technologies__subtitle {
@@ -205,6 +256,11 @@
   @include media-laptop {
     margin-bottom: 15px;
     @include font($size: 1rem, $height: 1rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    margin-bottom: 30px;
+    @include font($size: 1.25rem, $height: 1.25rem, $weight: 400);
   }
 
 }
@@ -233,10 +289,31 @@
     width: min(100%, 256px);
     margin-bottom: 13px;
   }
+
+  @include media-tablet {
+    width: 100%;
+    // gap: 12px;
+    // margin-bottom: 30px;
+  }
 }
 
 .technologies__button {
   width: 100%;
+
+  @include media-tablet {
+    height: 52px;
+    padding-left: 30px;
+    @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+
+    div {
+      width: 42px;
+      height: 42px;
+    }
+
+    img {
+      width: 10px;
+    }
+  }
 
 }
 
@@ -257,6 +334,13 @@
 
   @include media-laptop {
     @include font($size: 0.75rem, $height: 1rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    @include font($size: 1.1rem, $height: 1.4rem, $weight: 400);
+    opacity: 0.5;
+    max-width: 300px;
+    text-align: center;
   }
 }
 
@@ -282,6 +366,10 @@
     padding: 0 31px 13px 13px;
   }
 
+  @include media-tablet {
+    padding: 0;
+    gap: 10px;
+  }
 }
 
 .technologies__info {
@@ -304,6 +392,10 @@
   @include media-laptop {
     gap: 45px;
     flex: 0 0 219px;
+  }
+
+  @include media-tablet-lg {
+    display: none;
   }
 
   // @include media-laptop {
@@ -406,6 +498,10 @@
   @include media-laptop {
     gap: 6px;
   }
+
+  @include media-tablet {
+    flex-direction: column;
+  }
 }
 
 .technologies__card {
@@ -428,6 +524,11 @@
   @include font($size: 3rem, $height: 3rem, $weight: 400);
   letter-spacing: -3%;
 
+  @media (max-width: 1700px) {
+    @include font($size: 2.6rem, $height: 2.6rem, $weight: 400);
+
+  }
+
   @include media-laptop-xl {
     max-width: 253px;
     padding: 27px 29px;
@@ -440,11 +541,38 @@
     @include font($size: 2.3rem, $height: 2.3rem, $weight: 400);
   }
 
+  @media (max-width: 1290px) {
+    padding: 20px 24px;
+    @include font($size: 2rem, $height: 2rem, $weight: 400);
+
+  }
+
 
   @include media-laptop {
     max-width: 189px;
     padding: 20px 22px;
     @include font($size: 1.9rem, $height: 1.9rem, $weight: 400);
+  }
+
+  @media (max-width: 1070px) {
+    padding: 16px 20px;
+    @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+  }
+
+  @media (max-width: 632px) {
+    padding: 10px 14px;
+    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+  }
+
+  @include media-tablet {
+    aspect-ratio: 325 / 55;
+    max-width: none;
+    max-height: 57px;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
+    @include font($size: 2rem, $height: 2rem, $weight: 400);
   }
 
   // @include media-laptop {

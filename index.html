@@ -84,15 +84,25 @@
       </video>
       <div class="hero__content">
         <p class="hero__title">DISCOVER THE WORLD</p>
-        <p class="hero__description">
-          We create personalized premium-class trips where every detail is thought out to perfection. Exclusive itineraries, the best hotels, and impeccable service around the world.
-        </p>
-      </div>
-      <div class="hero__side">
-        <img src="./assets/icons/scale.png" alt="" class="hero__scale">
-        <button class="hero__btn">
-          <img src="./assets/icons/scroll.svg" alt="">
-        </button>
+        <div class="hero__footer">
+
+          <p class="hero__description">
+            We create personalized premium-class trips where every detail is thought out to perfection. Exclusive itineraries, the best hotels, and impeccable service around the world.
+          <div class="hero__description-controls">
+            <img src="./assets/icons/hero-track.svg" alt="" class="hero__track">
+
+            <button class="hero__btn">
+              <img src="./assets/icons/thumb-scrol.svg" alt="">
+            </button>
+          </div>
+        </div>
+        <div class="hero__side">
+
+          <button class="hero__btn hero__btn-web">
+            <img src="./../assets/icons/scroll.svg" alt="">
+          </button>
+        </div>
+
       </div>
     </div>
 
@@ -224,19 +234,39 @@
         </video>
         <div class="hero__content">
           <div class="philosophy__label">
-            <p><img src="./assets/icons/star-dark.svg" alt="">True luxury is the profound</p>
-            <p>connection to the essence</p>
-            <p>of a destination.</p>
+            <div class="philosophy__label-web">
+
+              <p><img src="./assets/icons/star-dark.svg" alt="">True luxury is the profound</p>
+              <p>connection to the essence</p>
+              <p>of a destination.</p>
+            </div>
+            <div class="philosophy__label-mob">
+              <p><img src="./assets/icons/star-dark.svg" alt="">True luxury is the </p>
+              <p>profound connection to </p>
+              <p>the essence of a</p>
+              <p>destination.</p>
+            </div>
           </div>
           <div class="philosophy__content">
-            <img src="./assets/img/world-elepsis.webp" alt="">
+            <img src="./assets/img/world-elepsis-dot.webp" alt="">
             <div class="philosophy__info">
 
-              <div class="philosophy__title">
+              <div class="philosophy__title philosophy__title-web">
                 <p>We design journeys</p>
                 <p>where every detail serves a singular purpose:</p>
                 <p>to<img src="./assets/icons/arrow-curvy.svg" alt="" class="philosophy__arrow">silence the outside</p>
                 <p>world<img src="./assets/icons/globus-white.svg" alt="" class="philosophy__globus">and awaken<span>a personal resonance.</span></p>
+              </div>
+
+              <div class="philosophy__title philosophy__title-mob">
+                <p>We design journeys</p>
+                <p>where every detail </p>
+                <p> serves a singular</p>
+                <p>purpose:</p>
+                <p>to<img src="./assets/icons/arrow-curvy.svg" alt="" class="philosophy__arrow">silence the </p>
+                <p>outside</p>
+                <p>world<img src="./assets/icons/globus-white.svg" alt="" class="philosophy__globus">and awaken</p>
+                <p>a personal resonance.</p>
               </div>
 
               <button class="button">
@@ -253,77 +283,191 @@
 
 
 
-    <section class="destinations fade-in" id="destinations">
-      <div class="destinations__layout">
-        <div class="destinations__visual">
-          <img src="./assets/img/destinations-bg.webp" alt="Destination" class="destinations__background" />
 
-          <div class="destinations__panel">
-            <p class="destinations__caption">
-              <img src="./assets/icons/house.svg" alt="">
-              Rental of villas and chalets
-            </p>
 
-            <div class="destinations__slider-wrapper swiper" id="destinations-slider">
-              <div class="swiper-wrapper destinations__slider-track">
-                <div class="swiper-slide destinations__slide">
-                  <img src="./assets/img/insights1.webp" alt="Residence" class="destinations__slide-image" />
-                  <p class="destinations__slide-title">Handpicked residences for those who appreciate privacy and premium comfort</p>
-                  <p class="destinations__slide-text">This allows us to design the reality of your journey without compromise.</p>
-                </div>
-              </div>
-            </div>
+    <!-- Templates for slider -->
+    <div class="destinations__templates" hidden>
 
-            <div class="destinations__controls">
-              <button class="destinations__control destinations__control_prev" type="button" aria-label="Previous slide">
-                <img src="./assets/icons/right-arrow-prim.svg" alt="">
-              </button>
-              <button class="destinations__control destinations__control_next" type="button" aria-label="Next slide"><img src="./assets/icons/right-arrow-prim.svg" alt=""></button>
-            </div>
+      <!-- mobile slider template -->
+      <template class="destinations__mobile-slider-template">
+        <div class="destinations__mobile-slider-block">
+          <div class="destinations__slider-wrapper destinations__slider-wrapper--mobile swiper">
+            <div class="swiper-wrapper destinations__slider-track"></div>
           </div>
-
-          <div class="destinations__scale" aria-hidden="true">
-            <div class="destinations__scale-track">
-              <div class="destinations__scale-progress"></div>
-            </div>
+          <div class="destinations__controls">
+            <button class="slider-button slider-button_prev" type="button" aria-label="Previous slide">
+              <img src="./assets/icons/right-arrow.svg" alt="">
+            </button>
+            <button class="slider-button slider-button_next" type="button" aria-label="Next slide">
+              <img src="./assets/icons/right-arrow.svg" alt="">
+            </button>
           </div>
-          VISUAL
         </div>
+      </template>
 
-        <div class="destinations__directions">
-          <p class="destinations__description">[Handpicked residences for those who appreciate privacy and premium comfort ]</p>
-          <ul class="destinations__list">
-            <li>
-              <button class="destinations__direction is-active" type="button" data-direction="saint-tropez">Saint-Tropez</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="ramatuelle">Ramatuelle</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="gassin">Gassin</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="grimaud">Grimaud</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="la-croix-valmer">La Croix-Valmer</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="saint-jean-cap-ferrat">Saint-Jean-Cap-Ferrat</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="villefranche-sur-mer">Villefranche-sur-Mer</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="courchevel">Courchevel</button>
-            </li>
-            <li>
-              <button class="destinations__direction" type="button" data-direction="meribel">Meribel</button>
-            </li>
-          </ul>
+      <!-- slides template -->
+      <template class="destinations__slides-template" data-direction="saint-tropez">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Villas with complete privacy and seamless concierge support</p>
+          <p class="destinations__slide-text">Quiet addresses near the bay, selected for comfort and intimate atmosphere.</p>
         </div>
-      </div>
-    </section>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Sunrise terraces crafted for slow mornings and sea horizons</p>
+          <p class="destinations__slide-text">Every stay is composed around rhythm, light and effortless service.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Sophisticated hideaways balancing design and discretion</p>
+          <p class="destinations__slide-text">Spaces where every detail supports rest, elegance and privacy.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="ramatuelle">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Countryside retreats with direct access to secluded beaches</p>
+          <p class="destinations__slide-text">Private villas that blend local character with refined contemporary comfort.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Garden residences curated for long summer gatherings</p>
+          <p class="destinations__slide-text">A calm setting for slow living, curated dining and private moments.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/destinations-bg.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Minimalist sanctuaries surrounded by Mediterranean nature</p>
+          <p class="destinations__slide-text">Thoughtfully chosen homes where architecture follows landscape.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="gassin">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Hilltop homes with wide terraces and sunset viewpoints</p>
+          <p class="destinations__slide-text">A collection of properties selected for perspective and peace.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/destinations-bg.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Refined interiors inspired by contemporary Riviera aesthetics</p>
+          <p class="destinations__slide-text">Soft palettes, natural textures and discreet premium service.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Private compounds designed for families and close friends</p>
+          <p class="destinations__slide-text">Comfort-led layouts with elegant social spaces and quiet zones.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="grimaud">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/destinations-bg.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Waterfront residences paired with private mobility service</p>
+          <p class="destinations__slide-text">Stay close to the harbor while preserving comfort and tranquility.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Elegant villas where tradition meets modern functionality</p>
+          <p class="destinations__slide-text">Carefully restored addresses with elevated hospitality standards.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Family-ready homes with generous outdoor living zones</p>
+          <p class="destinations__slide-text">Designed for relaxed days and memorable evenings together.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="la-croix-valmer">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Sea-facing residences made for restorative coastal retreats</p>
+          <p class="destinations__slide-text">A quiet collection near nature trails and crystal-clear water.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Design-led villas with shaded patios and soft natural light</p>
+          <p class="destinations__slide-text">Premium comfort arranged around open air and calm movement.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Low-density hideaways emphasizing serenity and privacy</p>
+          <p class="destinations__slide-text">Ideal for a slower pace and meaningful, uninterrupted rest.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="saint-jean-cap-ferrat">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Legendary waterfront villas with curated concierge programs</p>
+          <p class="destinations__slide-text">A rare portfolio crafted for the most discerning travelers.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Architectural residences with private wellness experiences</p>
+          <p class="destinations__slide-text">Each stay combines sophistication, comfort and absolute discretion.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Garden estates balancing grandeur and personal tranquility</p>
+          <p class="destinations__slide-text">Large private grounds designed for seamless luxury living.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="villefranche-sur-mer">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Residence collection above the harbor with cinematic vistas</p>
+          <p class="destinations__slide-text">Ideal for cultural stays with intimate sea-facing comfort.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Contemporary homes connected to art and gastronomy routes</p>
+          <p class="destinations__slide-text">A refined base for discovering Riviera heritage with ease.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Quiet hillside villas with immediate access to the coast</p>
+          <p class="destinations__slide-text">Balanced itineraries between secluded rest and vibrant promenades.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="courchevel">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Slope-side chalets with private spa and ski concierge</p>
+          <p class="destinations__slide-text">Seamless mountain journeys designed around comfort and pace.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Contemporary alpine residences for family winter escapes</p>
+          <p class="destinations__slide-text">Warm materials, panoramic views and deeply personal service.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Prestige addresses in prime altitude locations</p>
+          <p class="destinations__slide-text">Exclusive homes combining sport, relaxation and privacy.</p>
+        </div>
+      </template>
+
+      <template class="destinations__slides-template" data-direction="meribel">
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld1.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Cosy chalets with modern comfort and private chef options</p>
+          <p class="destinations__slide-text">An ideal setting for tranquil mornings and active winter days.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld2.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Mountain residences with direct access to alpine routes</p>
+          <p class="destinations__slide-text">A curated selection focused on warmth, function and style.</p>
+        </div>
+        <div class="swiper-slide destinations__slide">
+          <img src="./assets/img/ourWorld3.webp" alt="Residence" class="destinations__slide-image" />
+          <p class="destinations__slide-title">Timber-and-stone homes designed for long seasonal stays</p>
+          <p class="destinations__slide-text">Thoughtful layouts where shared moments and privacy coexist.</p>
+        </div>
+      </template>
+    </div>
 
     <div class="technologies">
       <div class="hero  fade-in">
@@ -332,7 +476,7 @@
           <source src="./assets/video/home3m.mp4" type="video/mp4" media="(max-width: 999px)" />
         </video>
         <div class="technologies__content">
-          <img src="./assets/img/world-elepsis.webp" alt="" class="technologies__globus">
+          <img src="./assets/img/world-elepsis-dot.webp" alt="" class="technologies__globus">
           <div class="technologies__content">
             <div class="technologies__header">
               <p>TECHNOLOGIES USED IN PROJECTS</p>
@@ -352,6 +496,7 @@
                 </button>
               </form>
               <p class="technologies__policy">нажимая на кнопку, вы соглашаетесь с <a href="">политикой конфиденциальности</a></p>
+              <p class="technologies__body-logo">LUMI club</p>
             </div>
             <div class="technologies__footer">
               <div class="technologies__cards">
@@ -414,44 +559,47 @@
   <footer class="footer fade-in">
     <div class="footer__layout">
       <div class="footer__navigation">
-        <div class="footer__nav-section footer__s1">
-          <p class="footer__title">Navigation</p>
-          <div class="footer__links">
-            <a class="footer__link" href="">Main</a>
-            <a class="footer__link" href="">Team</a>
-            <a class="footer__link" href="">Investments</a>
-            <a class="footer__link" href="">Contacts</a>
-            <a class="footer__link" href="">Cases</a>
+        <div class="footer__column footer__column_left">
+          <div class="footer__nav-section footer__s1">
+            <p class="footer__title">Navigation</p>
+            <div class="footer__links">
+              <a class="footer__link" href="">Main</a>
+              <a class="footer__link" href="">Team</a>
+              <a class="footer__link" href="">Investments</a>
+              <a class="footer__link" href="">Contacts</a>
+              <a class="footer__link" href="">Cases</a>
+            </div>
+          </div>
+
+          <div class="footer__nav-section footer__s3">
+            <p class="footer__title">Investments</p>
+            <div class="footer__links">
+              <a class="footer__link" href="">What is it?</a>
+              <a class="footer__link" href="">What we offer</a>
+              <a class="footer__link" href="">Advantages of investments</a>
+              <a class="footer__link" href="">Investment models</a>
+            </div>
           </div>
         </div>
 
-        <div class="footer__nav-section footer__s2">
-          <p class="footer__title">About us</p>
-          <div class="footer__links">
+        <div class="footer__column footer__column_right">
+          <div class="footer__nav-section footer__s2">
+            <p class="footer__title">About us</p>
+            <div class="footer__links">
 
-            <a class="footer__link" href="">Team</a>
-            <a class="footer__link" href="">Vacancies</a>
+              <a class="footer__link" href="">Team</a>
+              <a class="footer__link" href="">Vacancies</a>
+            </div>
           </div>
-        </div>
 
-        <div class="footer__nav-section footer__s3">
+          <div class="footer__nav-section footer__s4">
 
-          <p class="footer__title">Investments</p>
-          <div class="footer__links">
-            <a class="footer__link" href="">What is it?</a>
-            <a class="footer__link" href="">What we offer</a>
-            <a class="footer__link" href="">Advantages of investments</a>
-            <a class="footer__link" href="">Investment models</a>
-          </div>
-        </div>
-
-        <div class="footer__nav-section footer__s4">
-
-          <p class="footer__title">Social networks</p>
-          <div class="footer__links">
-            <a class="footer__link" href="">Instagram</a>
-            <a class="footer__link" href="">Telegram</a>
-            <a class="footer__link" href="">WhatsApp</a>
+            <p class="footer__title">Social networks</p>
+            <div class="footer__links">
+              <a class="footer__link" href="">Instagram</a>
+              <a class="footer__link" href="">Telegram</a>
+              <a class="footer__link" href="">WhatsApp</a>
+            </div>
           </div>
         </div>
       </div>
@@ -484,6 +632,7 @@
   <script src="./libs/gsap/ScrollTrigger.min.js" defer></script>
   <script src="./js/destinations.js" defer></script>
   <script src="./script.js" defer></script>
+  <script src="./js/scrollButtons.js" defer></script>
   <script src="./js/burger.js" defer></script>
 </body>
 
