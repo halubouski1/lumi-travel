@@ -2,22 +2,22 @@
 
 .about {
     .hero__content {
-        padding: 0 0 20px 20px;
+        padding: 0 0 60px 20px;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
         width: 88%;
 
         @include media-laptop-xl {
-            padding: 0 0 17px 17px;
+            padding: 0 0 52px 17px;
         }
 
         @include media-laptop-lg {
-            padding: 0 0 15px 15px;
+            padding: 0 0 45px 15px;
         }
 
         @include media-laptop {
-            padding: 0 0 13px 13px;
+            padding: 0 0 40px 13px;
         }
 
         @include media-tablet {
