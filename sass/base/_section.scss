@@ -186,6 +186,10 @@
     @include media-laptop {
         gap: 4px;
     }
+
+    @include media-tablet-lg {
+        display: none;
+    }
 }
 
 .section__subtitle-logo {

@@ -4,42 +4,53 @@ if (clientsSection && window.Swiper) {
     const sliderElement = clientsSection.querySelector('#clients-slider');
 
     if (sliderElement) {
+        const nextButton = clientsSection.querySelector('.slider-button_next');
+        const prevButton = clientsSection.querySelector('.slider-button_prev');
+
         new Swiper(sliderElement, {
-            slidesPerView: 2.6,
-            spaceBetween: 24,
+            slidesPerView: 1.4,
+            spaceBetween: 10,
             speed: 500,
+            slidesPerGroup: 1,
             navigation: {
-                nextEl: '.slider-button_next',
-                prevEl: '.slider-button_prev',
+                nextEl: nextButton,
+                prevEl: prevButton,
             },
             allowTouchMove: true,
             simulateTouch: true,
             breakpoints: {
-                1601: {
-                    slidesPerView: 2.6,
-                    spaceBetween: 33,
+                360: {
+                    slidesPerView: 1.5,
+                    spaceBetween: 10,
                 },
-                1441: {
-                    slidesPerView: 2.6,
-                    spaceBetween: 28,
+                430: {
+                    slidesPerView: 1.5,
+                    spaceBetween: 10,
+                },
+                600: {
+                    slidesPerView: 2.2,
+                    spaceBetween: 10,
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 10,
+                },
+                992: {
+                    slidesPerView: 2.4,
+                    spaceBetween: 16,
                 },
                 1201: {
                     slidesPerView: 2.6,
                     spaceBetween: 24,
                 },
-
-                // 992: {
-                //     slidesPerView: 1.55,
-                //     spaceBetween: 16,
-                // },
-                // 768: {
-                //     slidesPerView: 1.3,
-                //     spaceBetween: 14,
-                // },
-                // 0: {
-                //     slidesPerView: 1.08,
-                //     spaceBetween: 10,
-                // },
+                1441: {
+                    slidesPerView: 2.6,
+                    spaceBetween: 28,
+                },
+                1601: {
+                    slidesPerView: 2.6,
+                    spaceBetween: 33,
+                },
             },
         });
     }
