@@ -1,18 +1,18 @@
 @use '../abstract/index' as *;
 
 .destinations {
-  margin: 0 30px 100px;
+  margin: 0 30px 100px 0;
 
   @include media-laptop-xl {
-    margin: 0 25px 83px;
+    margin: 0 25px 83px 0;
   }
 
   @include media-laptop-lg {
-    margin: 0 22px 75px;
+    margin: 0 22px 75px 0;
   }
 
   @include media-laptop {
-    margin: 0 19px 63px;
+    margin: 0 19px 63px 0;
   }
 
   @include media-tablet-lg {
@@ -141,13 +141,20 @@
     left: 23px;
     gap: 8px;
     @include font($size: 1.1rem, $height: 1.1rem, $weight: 500);
+
+    >span {
+      margin-bottom: 2px;
+    }
   }
 
   @include media-laptop {
+    // align-items: center;
     top: 19px;
     left: 19px;
     gap: 6px;
     @include font($size: 0.9rem, $height: 0.9rem, $weight: 500);
+
+
   }
 
   @include media-tablet-lg {
@@ -229,7 +236,11 @@
   object-fit: cover;
   border-radius: 5px;
 
-  @include media-tablet-lg {
+  @include media-laptop-xl {
+    border-radius: 4px;
+  }
+
+  @include media-laptop {
     border-radius: 3px;
   }
 }

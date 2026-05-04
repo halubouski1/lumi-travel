@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./../sass/style.css" />
+  <link rel="stylesheet" href="./../fonts/stylesheet.css" />
+  <link rel="stylesheet" href="./../libs/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css" />
+  <link rel="icon" href="./../assets/icons/favicon.png" />
+  <title>LUMI</title>
+  <script>
+    document.documentElement.style.setProperty('--fixed-vh', `${window.innerHeight}px`);
+  </script>
+</head>
+
+<body>
+  <!-- <div id="preloader">
+      <img src="./../assets/icons/logo.svg" alt="" />
+      <span class="loader"></span>
+    </div> -->
+
+  <!-- <div class="burger" id="main-burger-menu" aria-hidden="true">
+    <div class="burger__panel">
+      <button class="burger__cross" type="button" aria-label="Close menu">
+        <img src="./../assets/icons/cross.svg" alt="" />
+      </button>
+
+      <a href="./index.html" class="burger__logo">LUMI CLUB</a>
+
+
+
+
+      <nav class="burger__navigation" aria-label="Main menu">
+        <ul class="burger__list">
+          <li class="burger__item"><a href="./index.html">Main</a></li>
+          <li class="burger__item"><a href="./pages/about.html">About Lumi</a></li>
+          <li class="burger__item"><a href="#">Services</a></li>
+          <li class="burger__item"><a href="#concierge-destinations">Travel destinations</a></li>
+        </ul>
+        <ul class="burger__list">
+          <li class="burger__item"><a href="#">Concierge-service</a></li>
+          <li class="burger__item"><a href="./pages/news.html">News &amp; Insights</a></li>
+          <li class="burger__item"><a href="./pages/contacts.html">Contacts</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="burger__footer">
+        <div class="burger__contacts">
+          <span>e-mail</span>
+          <a href="mailto:Support@PneumaFit.com">Support@PneumaFit.com</a>
+        </div>
+        <img src="./../assets/footer-logo.png" alt="LUMI CLUB" class="burger__background" />
+      </div>
+    </div>
+  </div> -->
+
+  <!-- <header class="header">
+    <button class="burger-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-burger-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+
+    <p class="header__title">LUMI CLUB</p>
+
+    <button class="button button_sm header__button">
+      <p>Start Your Journey</p>
+      <div>
+        <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
+      </div>
+    </button>
+
+  </header> -->
+
+  <main>
+    <!-- <div class="hero fade-in">
+      <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto" autoplay>
+        <source src="./../assets/video/home-web.mp4" type="video/mp4" media="(min-width: 1000px)" />
+        <source src="./../assets/video/home-mob.mp4" type="video/mp4" media="(max-width: 999px)" />
+      </video>
+      <div class="hero__content">
+        <p class="hero__title">DISCOVER THE WORLD</p>
+        <div class="hero__footer">
+
+          <p class="hero__description">
+            We create personalized premium-class trips where every detail is thought out to perfection. Exclusive itineraries, the best hotels, and impeccable service around the world.
+          <div class="hero__description-controls">
+            <img src="./../assets/icons/hero-track.svg" alt="" class="hero__track">
+
+            <button class="hero__btn">
+              <img src="./../assets/icons/thumb-scrol.svg" alt="">
+            </button>
+          </div>
+        </div>
+        <div class="hero__side">
+
+          <button class="hero__btn hero__btn-web">
+            <img src="./../assets/icons/scroll.svg" alt="">
+          </button>
+        </div>
+
+      </div>
+    </div> -->
+
+
+
+
+
+
+
+    <section class="calendar fade-in" id="concierge-months">
+      <div class="calendar__tabs swiper" id="concierge-months-tabs" aria-label="Concierge months">
+        <div class="swiper-wrapper calendar__tab-list">
+          <button class="swiper-slide calendar__tab-item is-active" type="button" data-month="january"><span>January</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="february"><span>February</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="march"><span>March</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="april"><span>April</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="may"><span>May</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="june"><span>June</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="july"><span>July</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="august"><span>August</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="september"><span>September</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="october"><span>October</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="november"><span>November</span><span class="calendar__tab-count">[0]</span></button>
+          <button class="swiper-slide calendar__tab-item" type="button" data-month="december"><span>December</span><span class="calendar__tab-count">[0]</span></button>
+        </div>
+      </div>
+
+      <div class="calendar__content" id="concierge-months-content">
+        <div class="calendar__layout">
+
+          <div class="calendar__visual">
+            <img src="./../assets/img/destinations-bg.webp" alt="Destination" class="destinations__background" />
+
+            <p class="destinations__caption">
+              <img src="./../assets/icons/house.svg" alt="">
+              <span>
+
+                Rental of villas and chalets
+              </span>
+            </p>
+            <div class="calendar__panel">
+
+
+              <div class="calendar_slider swiper" id="concierge-months-slider">
+                <div class="swiper-wrapper calendar_slider-track">
+                  <!-- place for slides -->
+                </div>
+              </div>
+
+              <div class="calendar__controls">
+                <button class="slider-button slider-button_prev" type="button" aria-label="Previous month event"><img src="./../assets/icons/right-arrow-prim.svg" alt="" /></button>
+                <button class="slider-button slider-button_next" type="button" aria-label="Next month event"><img src="./../assets/icons/right-arrow-prim.svg" alt="" /></button>
+              </div>
+            </div>
+            <img src="./../assets/icons/slider-track.svg" alt="" class="calendar__track-img" />
+
+
+          </div>
+
+
+          <ul class="concierge-months__events" id="concierge-months-events"></ul>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="calendar__month-templates" hidden>
+      <template class="calendar__mobile-slider-template">
+        <div class="calendar__mobile-slider-block">
+          <div class="calendar_slider calendar_slider--mobile swiper">
+            <div class="swiper-wrapper calendar_slider-track"></div>
+          </div>
+          <div class="calendar__controls">
+            <button class="slider-button slider-button_prev" type="button" aria-label="Previous slide">
+              <img src="./../assets/icons/right-arrow.svg" alt="" />
+            </button>
+            <button class="slider-button slider-button_next" type="button" aria-label="Next slide">
+              <img src="./../assets/icons/right-arrow.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="january">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="January event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Christmas at Kew Winter Wonderland</p>
+              <p class="calendar__slide-text">Private festive evenings with curated dining and seasonal experiences.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="January event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Christmas at Kew Winter Wonderland</p>
+              <p class="calendar__slide-text">Exclusive evening access with curated seasonal route.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="January event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">World Economic Forum</p>
+              <p class="calendar__slide-text">Tailored accommodation and transport planning for executive agendas.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="January event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">World Economic Forum</p>
+              <p class="calendar__slide-text">Private program with concierge meeting logistics.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="January event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Paris Men’s Fashion Week</p>
+              <p class="calendar__slide-text">Front-row access, appointments and private fashion itineraries.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="January event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Paris Men’s Fashion Week</p>
+              <p class="calendar__slide-text">Backstage scheduling and private transfer support.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Christmas at Kew Winter Wonderland</span><time>01-04 JAN</time></li>
+            <li><span>World Economic Forum</span><time>01-18 JAN</time></li>
+            <li><span>Paris Men’s Fashion Week</span><time>01-23 JAN</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="february">
+        <!-- <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="February event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Art Genève</p>
+              <p class="calendar__slide-text">Seamless VIP access, gallery route planning and private logistics.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld3.webp" alt="February event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Art Genève</p>
+              <p class="calendar__slide-text">Private collector previews and evening programs.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld1.webp" alt="February event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Milan Fashion Week</p>
+              <p class="calendar__slide-text">Stylist appointments, showroom access and travel curation.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="February event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Milan Fashion Week</p>
+              <p class="calendar__slide-text">Front row logistics and post-show itinerary planning.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="February event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Courchevel Private Ski Program</p>
+              <p class="calendar__slide-text">Premium slopeside arrangements with concierge support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="February event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Courchevel Private Ski Program</p>
+              <p class="calendar__slide-text">Private wellness and chalet services after-ski.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Art Genève</span><time>02-06 FEB</time></li>
+            <li><span>Milan Fashion Week</span><time>02-19 FEB</time></li>
+            <li><span>Courchevel Private Ski Program</span><time>02-22 FEB</time></li>
+          </ul>
+        </div> -->
+      </template>
+
+      <template class="calendar__month-template" data-month="march">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld3.webp" alt="March event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Baselworld Private Program</p>
+              <p class="calendar__slide-text">Personalized watch fair schedules and invitation management.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="March event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Baselworld Private Program</p>
+              <p class="calendar__slide-text">Private presentations and executive lounge access.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="March event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Paris Design Week</p>
+              <p class="calendar__slide-text">Private studio visits and concierge-managed design tours.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld1.webp" alt="March event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Paris Design Week</p>
+              <p class="calendar__slide-text">Curated architecture route with private transport.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="March event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Geneva Motor Show</p>
+              <p class="calendar__slide-text">Private showroom access and test-drive scheduling.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="March event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Geneva Motor Show</p>
+              <p class="calendar__slide-text">VIP route with concierge-hosted hospitality.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Baselworld Private Program</span><time>03-03 MAR</time></li>
+            <li><span>Paris Design Week</span><time>03-11 MAR</time></li>
+            <li><span>Geneva Motor Show</span><time>03-08 MAR</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="april">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/destinations-bg.webp" alt="April event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Spring Riviera Openings</p>
+              <p class="calendar__slide-text">Private residence launches, restaurant previews and curated routes.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="April event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Spring Riviera Openings</p>
+              <p class="calendar__slide-text">Tailored opening-week logistics and transfers.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld1.webp" alt="April event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Rolex Monte Carlo Masters</p>
+              <p class="calendar__slide-text">Court-side experiences and tailored hospitality programs.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="April event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Rolex Monte Carlo Masters</p>
+              <p class="calendar__slide-text">Private box access and post-match concierge route.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld2.webp" alt="April event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Milan Design Week</p>
+              <p class="calendar__slide-text">Curated visits, appointments and city logistics.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="April event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Milan Design Week</p>
+              <p class="calendar__slide-text">After-hours access and private hosting support.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Spring Riviera Openings</span><time>04-07 APR</time></li>
+            <li><span>Rolex Monte Carlo Masters</span><time>04-14 APR</time></li>
+            <li><span>Milan Design Week</span><time>04-21 APR</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="may">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="May event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Cannes Film Festival</p>
+              <p class="calendar__slide-text">Red carpet hospitality, yacht support and private transfers.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="May event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Cannes Film Festival</p>
+              <p class="calendar__slide-text">Private screenings and afterparty itinerary support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="May event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Monaco Grand Prix Week</p>
+              <p class="calendar__slide-text">Trackside suites and curated social calendar management.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="May event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Monaco Grand Prix Week</p>
+              <p class="calendar__slide-text">Paddock club support and private transfer routing.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="May event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Chelsea Flower Show</p>
+              <p class="calendar__slide-text">VIP entry windows and curated city route.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="May event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Chelsea Flower Show</p>
+              <p class="calendar__slide-text">Private dining and schedule management.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Cannes Film Festival</span><time>05-14 MAY</time></li>
+            <li><span>Monaco Grand Prix Week</span><time>05-26 MAY</time></li>
+            <li><span>Chelsea Flower Show</span><time>05-20 MAY</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="june">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="June event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Royal Ascot</p>
+              <p class="calendar__slide-text">Private hospitality suites and tailored wardrobe coordination.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="June event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Royal Ascot</p>
+              <p class="calendar__slide-text">Private transfers and race day hosting.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="June event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Art Basel</p>
+              <p class="calendar__slide-text">Collector preview logistics and event routing.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="June event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Art Basel</p>
+              <p class="calendar__slide-text">Private dinners and curated VIP access.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="June event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Le Mans 24 Hours</p>
+              <p class="calendar__slide-text">Track access and premium hospitality planning.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="June event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Le Mans 24 Hours</p>
+              <p class="calendar__slide-text">Private transport and race weekend support.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Royal Ascot</span><time>06-18 JUN</time></li>
+            <li><span>Art Basel</span><time>06-13 JUN</time></li>
+            <li><span>Le Mans 24 Hours</span><time>06-15 JUN</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="july">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld3.webp" alt="July event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Wimbledon Finals Program</p>
+              <p class="calendar__slide-text">Premier court seats and private club access coordination.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="July event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Wimbledon Finals Program</p>
+              <p class="calendar__slide-text">Post-match route and private hospitality support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="July event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Henley Royal Regatta</p>
+              <p class="calendar__slide-text">Private river itinerary and day-long hosting.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="July event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Henley Royal Regatta</p>
+              <p class="calendar__slide-text">VIP transport and premium lounge access.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="July event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Goodwood Festival of Speed</p>
+              <p class="calendar__slide-text">Trackside experiences and guest support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld2.webp" alt="July event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Goodwood Festival of Speed</p>
+              <p class="calendar__slide-text">Private event flow with concierge management.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Wimbledon Finals Program</span><time>07-14 JUL</time></li>
+            <li><span>Henley Royal Regatta</span><time>07-07 JUL</time></li>
+            <li><span>Goodwood Festival of Speed</span><time>07-11 JUL</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="august">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="August event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Sardinia Yacht Week</p>
+              <p class="calendar__slide-text">Harbor access, captain support and coastal experiences.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="August event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Sardinia Yacht Week</p>
+              <p class="calendar__slide-text">Private marina flow and hospitality support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="August event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Ibiza Closing Prelude</p>
+              <p class="calendar__slide-text">Curated music calendar and transport planning.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="August event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Ibiza Closing Prelude</p>
+              <p class="calendar__slide-text">Private table access and island itinerary.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="August event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Salzburg Festival Finale</p>
+              <p class="calendar__slide-text">Premium concert seating and route support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="August event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Salzburg Festival Finale</p>
+              <p class="calendar__slide-text">Private hospitality and transfer planning.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Sardinia Yacht Week</span><time>08-12 AUG</time></li>
+            <li><span>Ibiza Closing Prelude</span><time>08-23 AUG</time></li>
+            <li><span>Salzburg Festival Finale</span><time>08-29 AUG</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="september">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="September event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Venice Film Festival</p>
+              <p class="calendar__slide-text">Private lagoon logistics and premium screening access.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="September event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Venice Film Festival</p>
+              <p class="calendar__slide-text">Evening premieres and transfer support.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="September event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Monaco Yacht Show</p>
+              <p class="calendar__slide-text">Broker introductions and curated onboard itineraries.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld1.webp" alt="September event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Monaco Yacht Show</p>
+              <p class="calendar__slide-text">Private marina schedule and guest hosting.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld2.webp" alt="September event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Milan Fashion Week</p>
+              <p class="calendar__slide-text">Runway entries and showroom visits.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="September event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Milan Fashion Week</p>
+              <p class="calendar__slide-text">Private fittings and city logistics.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Venice Film Festival</span><time>09-05 SEP</time></li>
+            <li><span>Monaco Yacht Show</span><time>09-25 SEP</time></li>
+            <li><span>Milan Fashion Week</span><time>09-20 SEP</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="october">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld2.webp" alt="October event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Frieze London</p>
+              <p class="calendar__slide-text">Collector previews, logistics and private gallery dinners.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="October event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Frieze London</p>
+              <p class="calendar__slide-text">VIP collector route and private access.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="October event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Paris Art Week</p>
+              <p class="calendar__slide-text">Curated galleries and city routing.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="October event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Paris Art Week</p>
+              <p class="calendar__slide-text">Private dinner bookings and transfers.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="October event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Oktoberfest Closing</p>
+              <p class="calendar__slide-text">Final weekend hospitality and logistics.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld3.webp" alt="October event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Oktoberfest Closing</p>
+              <p class="calendar__slide-text">Private table support and route planning.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Frieze London</span><time>10-11 OCT</time></li>
+            <li><span>Paris Art Week</span><time>10-17 OCT</time></li>
+            <li><span>Oktoberfest Closing</span><time>10-06 OCT</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="november">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld3.webp" alt="November event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Dubai Design Week</p>
+              <p class="calendar__slide-text">VIP passes, accommodation and private schedule planning.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld1.webp" alt="November event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Dubai Design Week</p>
+              <p class="calendar__slide-text">Private venue route and hosted program.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="November event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Abu Dhabi Grand Prix</p>
+              <p class="calendar__slide-text">Paddock access and race-week itinerary.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld3.webp" alt="November event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Abu Dhabi Grand Prix</p>
+              <p class="calendar__slide-text">Hospitality suite management and transfers.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="November event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Geneva Luxury Preview</p>
+              <p class="calendar__slide-text">Private collection previews and routing.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld2.webp" alt="November event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Geneva Luxury Preview</p>
+              <p class="calendar__slide-text">Hosted itinerary with concierge support.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>Dubai Design Week</span><time>11-08 NOV</time></li>
+            <li><span>Abu Dhabi Grand Prix</span><time>11-24 NOV</time></li>
+            <li><span>Geneva Luxury Preview</span><time>11-16 NOV</time></li>
+          </ul>
+        </div>
+      </template>
+
+      <template class="calendar__month-template" data-month="december">
+        <div class="concierge-months__layout">
+          <div class="calendar_slider swiper">
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/destinations-bg.webp" alt="December event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">St. Moritz Festive Program</p>
+              <p class="calendar__slide-text">Mountain residences, ski concierge and holiday curation.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="0"><img src="./../assets/img/ourWorld3.webp" alt="December event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">St. Moritz Festive Program</p>
+              <p class="calendar__slide-text">Private holiday schedule and concierge planning.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld1.webp" alt="December event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">New Year Riviera Collection</p>
+              <p class="calendar__slide-text">Exclusive celebrations with private staffing and transfers.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="1"><img src="./../assets/img/ourWorld2.webp" alt="December event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">New Year Riviera Collection</p>
+              <p class="calendar__slide-text">Personalized gala route and evening logistics.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld2.webp" alt="December event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Art Basel Miami Week</p>
+              <p class="calendar__slide-text">VIP access and private hospitality planning.</p>
+            </article>
+            <article class="swiper-slide calendar__slide" data-event-index="2"><img src="./../assets/img/ourWorld1.webp" alt="December event" class="calendar__slide-image" />
+              <p class="calendar__slide-title">Art Basel Miami Week</p>
+              <p class="calendar__slide-text">Curated events with transfer support.</p>
+            </article>
+          </div>
+          <ul class="concierge-months__events">
+            <li><span>St. Moritz Festive Program</span><time>12-22 DEC</time></li>
+            <li><span>New Year Riviera Collection</span><time>12-31 DEC</time></li>
+            <li><span>Art Basel Miami Week</span><time>12-05 DEC</time></li>
+          </ul>
+        </div>
+      </template>
+    </div>
+
+
+  </main>
+
+  <footer class="footer fade-in">
+    <div class="footer__layout">
+      <div class="footer__navigation">
+        <div class="footer__column footer__column_left">
+          <div class="footer__nav-section footer__s1">
+            <p class="footer__title">Navigation</p>
+            <div class="footer__links">
+              <a class="footer__link" href="">Main</a>
+              <a class="footer__link" href="">Team</a>
+              <a class="footer__link" href="">Investments</a>
+              <a class="footer__link" href="">Contacts</a>
+              <a class="footer__link" href="">Cases</a>
+            </div>
+          </div>
+
+          <div class="footer__nav-section footer__s3">
+            <p class="footer__title">Investments</p>
+            <div class="footer__links">
+              <a class="footer__link" href="">What is it?</a>
+              <a class="footer__link" href="">What we offer</a>
+              <a class="footer__link" href="">Advantages of investments</a>
+              <a class="footer__link" href="">Investment models</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__column footer__column_right">
+          <div class="footer__nav-section footer__s2">
+            <p class="footer__title">About us</p>
+            <div class="footer__links">
+
+              <a class="footer__link" href="">Team</a>
+              <a class="footer__link" href="">Vacancies</a>
+            </div>
+          </div>
+
+          <div class="footer__nav-section footer__s4">
+
+            <p class="footer__title">Social networks</p>
+            <div class="footer__links">
+              <a class="footer__link" href="">Instagram</a>
+              <a class="footer__link" href="">Telegram</a>
+              <a class="footer__link" href="">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__contact-us">
+        <div class="footer__controls">
+          <button class="footer__btn">
+            <img src="./../assets/icons/right-arrow.svg" alt="">
+          </button>
+          <div class="footer__email">
+            <span>e-mail</span>
+            <span>Support@PneumaFit.com</span>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>Privacy Policy</p>
+          <p>LUMI club. All rights reserved</p>
+          <p>Ⓒ 2026</p>
+        </div>
+      </div>
+    </div>
+
+
+  </footer>
+  <img src="./../assets/footer-logo.png" alt="" class="footer__background" />
+
+  <script src="./../libs/swiper/swiper-bundle.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="./../libs/gsap/gsap.min.js" defer></script>
+  <script src="./../libs/gsap/ScrollTrigger.min.js" defer></script>
+  <script src="./../js/concierge.js" defer></script>
+  <script src="./../script.js" defer></script>
+  <script src="./../js/scrollButtons.js" defer></script>
+  <script src="./../js/burger.js" defer></script>
+</body>
+
+</html>
