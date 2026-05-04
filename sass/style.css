@@ -625,8 +625,8 @@ body {
 @media (max-width: 1600px) {
   .burger-button {
     gap: 3px;
-    width: 33px;
-    height: 33px;
+    width: 31px;
+    height: 31px;
     border-radius: 3px;
   }
 }
@@ -2044,20 +2044,20 @@ body {
 }
 @media (max-width: 1600px) {
   .header {
-    font-size: 2.8rem;
+    font-size: 2.6rem;
     font-style: normal;
     font-weight: 100;
-    line-height: 2.8rem;
+    line-height: 2.6rem;
     padding: 28px;
     gap: 17px;
   }
 }
 @media (max-width: 1440px) {
   .header {
-    font-size: 2.6rem;
+    font-size: 2.4rem;
     font-style: normal;
     font-weight: 100;
-    line-height: 2.6rem;
+    line-height: 2.4rem;
     padding: 26px;
     gap: 15px;
   }
@@ -2629,10 +2629,10 @@ body {
 }
 @media (max-width: 1600px) {
   .hero__title {
-    font-size: 13.3rem;
+    font-size: 12.9rem;
     font-style: normal;
     font-weight: 400;
-    line-height: 13.3rem;
+    line-height: 12.9rem;
   }
 }
 @media (max-width: 1440px) {
@@ -2692,10 +2692,10 @@ body {
 @media (max-width: 1600px) {
   .hero__description {
     width: 360px;
-    font-size: 1.3rem;
+    font-size: 1.2rem;
     font-style: normal;
     font-weight: 500;
-    line-height: 2rem;
+    line-height: 1.8rem;
   }
 }
 @media (max-width: 1440px) {
@@ -2816,11 +2816,11 @@ body {
 }
 @media (max-width: 1600px) {
   .hero__btn {
-    width: 75px;
-    height: 75px;
+    width: 72px;
+    height: 72px;
   }
   .hero__btn img {
-    width: 17px;
+    width: 16px;
   }
 }
 @media (max-width: 1440px) {
@@ -2883,6 +2883,16 @@ body {
   .card {
     aspect-ratio: 329/440;
   }
+}
+.card::before {
+  position: absolute;
+  content: "";
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 28%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+  filter: blur(200px);
 }
 
 .card__image {
