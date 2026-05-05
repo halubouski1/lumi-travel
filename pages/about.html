@@ -34,8 +34,8 @@
 
       <nav class="burger__navigation" aria-label="Main menu">
         <ul class="burger__list">
-          <li class="burger__item"><a href="./index.html">Main</a></li>
-          <li class="burger__item"><a href="#">About Lumi</a></li>
+          <li class="burger__item"><a href="./../index.html">Main</a></li>
+          <li class="burger__item"><a href="./about.html">About Lumi</a></li>
           <li class="burger__item"><a href="#">Services</a></li>
           <li class="burger__item"><a href="#destinations">Travel destinations</a></li>
         </ul>
@@ -83,13 +83,14 @@
         <source src="./../assets/video/about1m.mp4" type="video/mp4" media="(max-width: 999px)" />
       </video>
       <div class="hero__content">
+        <img src="./../assets/icons/scale.png" alt="" class="hero__scale-mobile">
         <p class="hero__description">
           Travel and lifestyle, thought out to
           the detail
         </p>
         <img src="./../assets/icons/aboutLumi.svg" alt="" class="hero__footer">
       </div>
-      <div class="hero__side">
+      <div class="hero__side hero__side-web">
         <img src="./../assets/icons/scale.png" alt="" class="hero__scale">
         <button class="hero__btn">
           <img src="./../assets/icons/scroll.svg" alt="">
@@ -335,6 +336,12 @@
                   </div>
                   <p class="about-technologies__description">We guarantee confidentiality at every stage, from the initial contact to all aspects of travel and lifestyle requests.</p>
                 </div>
+                <button class="button about-technologies__btn-mob">
+                  <p>Start Your Journey</p>
+                  <div>
+                    <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
+                  </div>
+                </button>
                 <div class="technologies__info">
 
                   <div class="technologies__description">
@@ -417,7 +424,7 @@
       <div class="footer__contact-us">
         <div class="footer__controls">
           <button class="footer__btn">
-            <img src="./assets/icons/right-arrow.svg" alt="">
+            <img src="./../assets/icons/right-arrow.svg" alt="">
           </button>
           <div class="footer__email">
             <span>e-mail</span>
@@ -444,7 +451,8 @@
   <script src="./../js/about.js" defer></script>
   <script src="./../js/destinations.js" defer></script>
   <script src="./../script.js" defer></script>
-  <script src="./js/burger.js" defer></script>
+  <script src="./../js/scrollButtons.js" defer></script>
+  <script src="./../js/burger.js" defer></script>
 </body>
 
 </html>

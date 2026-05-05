@@ -73,7 +73,7 @@
   @include font($size: 16rem, $height: 16rem, $weight: 400);
 
   @include media-laptop-xl {
-    @include font($size: 13.3rem, $height: 13.3rem, $weight: 400);
+    @include font($size: 12.9rem, $height: 12.9rem, $weight: 400);
   }
 
   @include media-laptop-lg {
@@ -109,7 +109,7 @@
 
   @include media-laptop-xl {
     width: 360px;
-    @include font($size: 1.3rem, $height: 2rem, $weight: 500);
+    @include font($size: 1.2rem, $height: 1.8rem, $weight: 500);
   }
 
   @include media-laptop-lg {
@@ -231,11 +231,11 @@
   }
 
   @include media-laptop-xl {
-    width: 75px;
-    height: 75px;
+    width: 72px;
+    height: 72px;
 
     img {
-      width: 17px;
+      width: 16px;
     }
   }
 

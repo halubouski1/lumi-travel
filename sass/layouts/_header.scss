@@ -13,13 +13,13 @@
   @include font($size: 3.4rem, $weight: 100);
 
   @include media-laptop-xl {
-    @include font($size: 2.8rem, $weight: 100);
+    @include font($size: 2.6rem, $weight: 100);
     padding: 28px;
     gap: 17px;
   }
 
   @include media-laptop-lg {
-    @include font($size: 2.6rem, $weight: 100);
+    @include font($size: 2.4rem, $weight: 100);
     padding: 26px;
     gap: 15px;
   }
