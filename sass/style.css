@@ -421,11 +421,11 @@ p {
      border-image: repeating-linear-gradient(to right, #413421 0 3px, transparent 3px 6px) 1;
 }
 
-body {
+.not-found__error, body {
   font-family: "HelveticaNeueCyr", Arial, sans-serif;
 }
 
-.about .network__feature-text, .destinations__direction, .technologies__description p:nth-child(1), .philosophy__label, .card__label > div span:nth-child(1), .card__footer-title, .hero__title {
+.not-found__code span, .about .network__feature-text, .destinations__direction, .technologies__description p:nth-child(1), .philosophy__label, .card__label > div span:nth-child(1), .card__footer-title, .hero__title {
   font-family: "Forum", "HelveticaNeueCyr", Arial, sans-serif;
 }
 
@@ -605,7 +605,6 @@ body {
 }
 
 .burger-button {
-  background-color: #ffffff;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -645,6 +644,12 @@ body {
     height: 25px;
     border-radius: 3px;
   }
+}
+.burger-button_dark {
+  background-color: #413421;
+}
+.burger-button_dark span {
+  background: #F4EFE8;
 }
 
 .button {
@@ -2092,6 +2097,9 @@ body {
 }
 .header__title_black {
   color: #000000;
+}
+.header__title_dark {
+  color: #413421;
 }
 
 .header__button {
@@ -6918,5 +6926,377 @@ body {
   }
   .about .about-technologies .technologies__description p {
     padding-right: 30px;
+  }
+}
+
+.not-found {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 110px 70px 80px 96px;
+}
+@media (max-width: 1700px) {
+  .not-found {
+    padding: 100px 62px 72px 86px;
+  }
+}
+@media (max-width: 1600px) {
+  .not-found {
+    padding: 94px 58px 68px 80px;
+  }
+}
+@media (max-width: 1440px) {
+  .not-found {
+    padding: 84px 52px 60px 72px;
+  }
+}
+@media (max-width: 1200px) {
+  .not-found {
+    padding: 70px 44px 50px 60px;
+  }
+}
+@media (max-width: 992px) {
+  .not-found {
+    padding: 58px 36px 42px 50px;
+  }
+}
+@media (max-width: 600px) {
+  .not-found {
+    padding: 58px 15px 40px 22px;
+    align-items: center;
+  }
+}
+.not-found__grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas: "code    title" "desc    action";
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .not-found__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "code" "title" "desc" "action";
+  }
+}
+@media (max-width: 600px) {
+  .not-found__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "code" "title" "desc" "action";
+  }
+}
+.not-found__globe {
+  position: absolute;
+  top: 160px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 160px);
+  z-index: 0;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top center;
+     object-position: top center;
+}
+@media (max-width: 1700px) {
+  .not-found__globe {
+    top: 140px;
+    height: calc(100% - 140px);
+  }
+}
+@media (max-width: 1600px) {
+  .not-found__globe {
+    top: 100px;
+    height: calc(100% - 100px);
+  }
+}
+@media (max-width: 1440px) {
+  .not-found__globe {
+    top: 80px;
+    height: calc(100% - 80px);
+  }
+}
+@media (max-width: 1200px) {
+  .not-found__globe {
+    top: 80px;
+    height: calc(100% - 80px);
+  }
+}
+@media (max-width: 600px) {
+  .not-found__globe {
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: top center;
+       object-position: top center;
+    height: calc(100% - 80px);
+  }
+}
+.not-found__code {
+  grid-area: code;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 690px;
+}
+@media (max-width: 1700px) {
+  .not-found__code {
+    width: 610px;
+  }
+}
+@media (max-width: 1600px) {
+  .not-found__code {
+    width: 574px;
+  }
+}
+@media (max-width: 1440px) {
+  .not-found__code {
+    width: 518px;
+  }
+}
+@media (max-width: 1200px) {
+  .not-found__code {
+    width: 431px;
+  }
+}
+@media (max-width: 992px) {
+  .not-found__code {
+    width: 356px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__code {
+    width: 280px;
+  }
+}
+@media (max-width: 600px) {
+  .not-found__code {
+    width: 254px;
+  }
+}
+.not-found__code span {
+  font-size: 500px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #413421;
+  letter-spacing: -0.03em;
+  position: relative;
+}
+@media (max-width: 1700px) {
+  .not-found__code span {
+    font-size: 443px;
+  }
+}
+@media (max-width: 1600px) {
+  .not-found__code span {
+    font-size: 416px;
+  }
+}
+@media (max-width: 1440px) {
+  .not-found__code span {
+    font-size: 375px;
+  }
+}
+@media (max-width: 1200px) {
+  .not-found__code span {
+    font-size: 312px;
+  }
+}
+@media (max-width: 992px) {
+  .not-found__code span {
+    font-size: 258px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__code span {
+    font-size: 220px;
+  }
+}
+@media (max-width: 600px) {
+  .not-found__code span {
+    font-size: 200px;
+  }
+}
+.not-found__error {
+  font-weight: 400;
+  font-size: 100px;
+  letter-spacing: -0.03em;
+  text-align: right;
+  color: #413421;
+  margin-top: -60px;
+  align-self: flex-end;
+}
+@media (max-width: 1700px) {
+  .not-found__error {
+    font-size: 89px;
+    margin-top: -54px;
+  }
+}
+@media (max-width: 1600px) {
+  .not-found__error {
+    font-size: 83px;
+    margin-top: -50px;
+  }
+}
+@media (max-width: 1440px) {
+  .not-found__error {
+    font-size: 75px;
+    margin-top: -45px;
+  }
+}
+@media (max-width: 1200px) {
+  .not-found__error {
+    font-size: 62px;
+    margin-top: -38px;
+  }
+}
+@media (max-width: 992px) {
+  .not-found__error {
+    font-size: 52px;
+    margin-top: -32px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__error {
+    font-size: 44px;
+    margin-top: -27px;
+  }
+}
+@media (max-width: 600px) {
+  .not-found__error {
+    font-size: 30px;
+  }
+}
+.not-found__title {
+  grid-area: title;
+  position: relative;
+  z-index: 1;
+  font-weight: 400;
+  font-size: 100px;
+  line-height: 92%;
+  letter-spacing: -0.03em;
+  text-align: right;
+  color: #413421;
+  align-self: center;
+  padding-bottom: 30px;
+  margin: 0;
+}
+@media (max-width: 1700px) {
+  .not-found__title {
+    font-size: 89px;
+    padding-bottom: 27px;
+  }
+}
+@media (max-width: 1600px) {
+  .not-found__title {
+    font-size: 83px;
+    padding-bottom: 25px;
+  }
+}
+@media (max-width: 1440px) {
+  .not-found__title {
+    font-size: 75px;
+    padding-bottom: 22px;
+  }
+}
+@media (max-width: 1200px) {
+  .not-found__title {
+    font-size: 62px;
+    padding-bottom: 18px;
+  }
+}
+@media (max-width: 992px) {
+  .not-found__title {
+    font-size: 52px;
+    padding-bottom: 15px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__title {
+    font-size: 48px;
+    line-height: 110%;
+    color: #2e2c2c;
+    margin-top: 120px;
+    padding-bottom: 0;
+  }
+}
+@media (max-width: 600px) {
+  .not-found__title {
+    font-size: 45px;
+    line-height: 116%;
+    color: #2e2c2c;
+    margin-top: 25%;
+    padding-bottom: 0;
+  }
+}
+.not-found__description {
+  grid-area: desc;
+  position: relative;
+  z-index: 1;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 135%;
+  color: #413421;
+  align-self: end;
+  margin-left: 12px;
+  max-width: 110px;
+}
+@media (max-width: 1600px) {
+  .not-found__description {
+    font-size: 14px;
+    max-width: 95px;
+  }
+}
+@media (max-width: 992px) {
+  .not-found__description {
+    font-size: 12px;
+    max-width: 85px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__description {
+    font-size: 12px;
+    max-width: 100%;
+    margin-left: 0;
+    margin-top: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .not-found__description {
+    display: none;
+  }
+}
+.not-found__action {
+  grid-area: action;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+@media (max-width: 600px) {
+  .not-found__action {
+    max-width: 100%;
+    justify-content: center;
+    margin-top: 70px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__action {
+    justify-content: flex-start;
+    margin-top: 50px;
+  }
+}
+@media (max-width: 768px) {
+  .not-found__action button {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .not-found__action button {
+    width: 100%;
   }
 }/*# sourceMappingURL=style.css.map */
