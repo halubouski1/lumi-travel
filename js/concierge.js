@@ -51,11 +51,20 @@ if (conciergeMonthsSection && window.Swiper) {
                 freeMode: true,
                 allowTouchMove: true,
             });
+
+            const activeIndex = monthButtons.findIndex((button) => button.classList.contains('is-active'));
+            if (activeIndex >= 0) {
+                monthTabsSlider.slideTo(activeIndex, 0, false);
+            }
         }
 
         if (!shouldSlider && monthTabsSlider) {
             monthTabsSlider.destroy(true, true);
             monthTabsSlider = null;
+        }
+
+        if (monthTabsSlider) {
+            monthTabsSlider.update();
         }
     };
 
@@ -288,7 +297,8 @@ if (conciergeMonthsSection && window.Swiper) {
         renderMonth(monthKey);
 
         if (monthTabsSlider && Number.isInteger(index)) {
-            monthTabsSlider.slideTo(index);
+            monthTabsSlider.update();
+            monthTabsSlider.slideTo(index, 300, false);
         }
     };
 
@@ -307,6 +317,7 @@ if (conciergeMonthsSection && window.Swiper) {
     }
 
     initTabsSliderIfNeeded();
+    window.addEventListener('load', initTabsSliderIfNeeded);
     window.addEventListener('resize', initTabsSliderIfNeeded);
     tabletMediaQuery.addEventListener('change', () => {
         const activeMonthButton =

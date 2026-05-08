@@ -1,604 +1,852 @@
 @use '../abstract/index' as *;
 
-.calendar {
-  margin: 100px 30px 100px 0;
+.concierge {
 
-  @include media-laptop-xl {
-    margin: 83px 25px 83px 0;
+  .hero {
+    &__globus {
+      position: absolute;
+      top: 100px;
+      width: 100%;
+      height: 120%;
+      z-index: 0;
+
+      @include media-laptop-xl {
+        top: 83px;
+        height: 115%;
+      }
+
+      @include media-laptop-lg {
+        top: 75px;
+        height: 110%;
+      }
+
+      @include media-laptop {
+        top: 63px;
+        height: 105%;
+      }
+
+      @include media-mobile {
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;
+        width: 300%;
+      }
+    }
+
+    &__content {
+      padding: 0 65px;
+      justify-content: center;
+      gap: 30px;
+
+      @include media-laptop-xl {
+        padding: 0 54px;
+        gap: 25px;
+      }
+
+      @include media-laptop-lg {
+        padding: 0 49px;
+        gap: 22px;
+      }
+
+      @include media-laptop {
+        padding: 0 41px;
+        gap: 19px;
+      }
+
+      @include media-mobile {
+        padding-top: 160px;
+        justify-content: flex-start;
+      }
+    }
+
+    &__title {
+      position: static;
+      transform: translateX(0);
+
+    }
+
+    &__description {
+      margin: 0;
+      width: 473px;
+
+      @include media-laptop-xl {
+        width: 355px;
+      }
+
+      @include media-laptop {
+        width: 298px;
+      }
+
+      @include media-mobile {
+        display: none;
+      }
+    }
+
+
+    &__content-btn {
+      position: absolute;
+      left: 65px;
+      bottom: 45px;
+      z-index: 4;
+      width: 316px;
+
+      @include media-laptop-xl {
+        left: 54px;
+        bottom: 38px;
+        width: 262px;
+      }
+
+      @include media-laptop-lg {
+        left: 49px;
+        bottom: 34px;
+        width: 237px;
+      }
+
+      @include media-laptop {
+        left: 41px;
+        bottom: 28px;
+        width: 199px;
+      }
+
+      @include media-mobile {
+        width: calc(100% - 82px);
+        bottom: 50px;
+      }
+    }
+
+    &__side {
+      z-index: 5;
+
+      @include media-tablet {
+        display: none;
+      }
+    }
+
+    &__slide-scale {
+      height: 254px;
+
+      @include media-laptop-xl {
+        height: 210px;
+      }
+
+      @include media-laptop-lg {
+        height: 190px;
+      }
+
+      @include media-laptop {
+        height: 160px;
+      }
+    }
   }
 
-  @include media-laptop-lg {
-    margin: 75px 22px 75px 0;
+  .calendar {
+    margin: 100px 30px 100px 0;
+
+    @include media-tablet {
+      overflow-x: hidden;
+    }
+
+    @include media-laptop-xl {
+      margin: 83px 25px 83px 0;
+    }
+
+    @include media-laptop-lg {
+      margin: 75px 22px 75px 0;
+    }
+
+    @include media-laptop {
+      margin: 63px 19px 63px 0;
+    }
+
+    @include media-tablet-lg {
+      margin: 90px 18px 90px;
+    }
+
+    &__tabs {
+      overflow: hidden;
+      margin-left: 45px !important;
+
+      @include media-laptop-xl {
+        margin-left: 38px !important;
+      }
+
+      @include media-laptop-lg {
+        margin-left: 34px !important;
+      }
+
+      @include media-laptop {
+        margin-left: 28px !important;
+      }
+
+      @include media-tablet-lg {
+        margin-left: 0 !important;
+      }
+    }
+
+    &__tab-list {
+      display: flex;
+      align-items: flex-end;
+      gap: 25px;
+
+      @include media-laptop-xl {
+        gap: 21px;
+      }
+
+      @include media-laptop-lg {
+        gap: 19px;
+      }
+
+      @include media-laptop {
+        gap: 16px;
+      }
+
+      @include media-tablet-lg {
+        gap: 18px;
+      }
+    }
+
+    &__tabs.swiper-initialized &__tab-list {
+      gap: 0;
+    }
+
+    &__tab-item {
+      padding: 0;
+      margin-bottom: 12px;
+      width: auto !important;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      background: transparent;
+      color: rgba(173, 173, 172, 1);
+      @include font($size: 2.1rem, $height: 2.1rem, $weight: 400);
+
+      @include media-laptop-xl {
+        margin-bottom: 10px;
+        gap: 17px;
+        @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
+      }
+
+      @include media-laptop-lg {
+        margin-bottom: 9px;
+        gap: 4px;
+        @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+      }
+
+
+      &.is-active {
+        margin-bottom: 0;
+        color: rgba(65, 52, 33, 1);
+        @include font($size: 6rem, $height: 6rem, $weight: 400);
+
+        @include media-laptop-xl {
+          @include font($size: 5rem, $height: 5rem, $weight: 400);
+        }
+
+        @include media-laptop-lg {
+          @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
+        }
+
+        @include media-laptop {
+          @include font($size: 3.8rem, $height: 3.8rem, $weight: 400);
+        }
+
+        @include media-tablet-lg {
+          @include font($size: 3.5rem, $height: 3.5rem, $weight: 400);
+        }
+      }
+
+      .calendar__tab-count {
+        display: none;
+        @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+        margin: 0 0 auto 15px;
+
+        @include media-laptop-xl {
+          margin: 0 0 auto 13px;
+          @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+        }
+
+        @include media-laptop-lg {
+          margin: 0 0 auto 11px;
+          @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+        }
+
+        @include media-laptop {
+          margin: 0 0 auto 9px;
+          @include font($size: 1rem, $height: 1rem, $weight: 400);
+        }
+
+        @include media-tablet-lg {
+          margin: 1px 0 auto 4px;
+          @include font($size: 0.9rem, $height: 0.9rem, $weight: 400);
+        }
+      }
+
+      &.is-active .calendar__tab-count {
+        vertical-align: top;
+        display: inline-block;
+      }
+    }
   }
 
-  @include media-laptop {
-    margin: 63px 19px 63px 0;
+
+
+
+
+
+  .calendar__content {
+    margin-top: 60px;
+
+    @include media-laptop-xl {
+      margin-top: 50px;
+    }
+
+    @include media-laptop-lg {
+      margin-top: 45px;
+    }
+
+    @include media-laptop {
+      margin-top: 40px;
+    }
+
+    @include media-tablet-lg {
+      margin-top: 18px;
+      padding-top: 50px;
+      border-top: 0.5px solid transparent;
+      border-image: repeating-linear-gradient(to right,
+          rgba(65, 52, 33, 0.7) 0 3px,
+          transparent 3px 6px) 1;
+    }
   }
 
-  @include media-tablet-lg {
-    margin: 90px 18px 90px;
-  }
-
-  &__tabs {
-    overflow: hidden;
-  }
-
-  &__tab-list {
-    display: flex;
-    align-items: flex-end;
-    gap: 25px;
-  }
-
-  &__tab-item {
-    padding: 0;
-    margin-bottom: 12px;
-    width: auto !important;
-    display: flex;
-    align-items: flex-start;
+  .calendar__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 1fr);
     gap: 20px;
-    background: transparent;
-    color: rgba(173, 173, 172, 1);
+
+    @include media-laptop-xl {
+      grid-template-columns: minmax(0, 1.15fr) minmax(300px, 1fr);
+      gap: 17px;
+    }
+
+    @include media-laptop-lg {
+      grid-template-columns: minmax(0, 1.15fr) minmax(270px, 1fr);
+      gap: 15px;
+    }
+
+    @include media-laptop {
+      grid-template-columns: minmax(0, 1.15fr) minmax(200px, 1fr);
+      gap: 13px;
+    }
+
+    @include media-tablet-lg {
+      grid-template-columns: minmax(0, 1.15fr) minmax(186px, 1fr);
+      gap: 10px;
+    }
+
+    @include media-tablet {
+      grid-template-columns: 100%;
+      gap: 0;
+    }
+  }
+
+  .calendar__visual {
+    position: relative;
+    height: 100%;
+    min-height: 950px;
+    //todo add minheight
+    border-radius: 5px;
+    overflow: hidden;
+
+    @include media-tablet-lg {
+      border-radius: 3px;
+    }
+
+    >img:first-child {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @include media-laptop-xl {
+      min-height: 760px;
+    }
+
+    @include media-laptop-lg {
+      min-height: 680px;
+    }
+
+    @include media-laptop {
+      min-height: 600px;
+    }
+
+    @include media-tablet-lg {
+      min-height: 500px;
+    }
+
+    @include media-tablet {
+      display: none;
+    }
+  }
+
+  .calendar__panel {
+    position: absolute;
+    // inset: 0;
+    top: calc(50% + 62px);
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 16px 34px 30px;
+
+
+    @include media-laptop-xl {
+      padding: 13px 28px 25px;
+      top: calc(50% + 52px);
+    }
+
+    @include media-laptop-lg {
+      padding: 12px 26px 23px;
+      top: calc(50% + 47px);
+    }
+
+    @include media-laptop {
+      padding: 10px 21px 19px;
+      top: calc(50% + 39px);
+    }
+
+    @include media-tablet-lg {
+      padding: 8px 18px 16px;
+      top: calc(50% + 32px);
+    }
+
+
+  }
+
+  .calendar_slider {
+    width: 600px;
+    height: 600px;
+
+    @include media-laptop-xl {
+      width: 500px;
+      height: 500px;
+    }
+
+    @include media-laptop-lg {
+      width: 450px;
+      height: 450px;
+    }
+
+    @include media-laptop {
+      width: 375px;
+      height: 375px;
+    }
+
+    @include media-tablet-lg {
+      width: 310px;
+      height: 310px;
+    }
+  }
+
+  .calendar_slider[hidden] {
+    display: none !important;
+  }
+
+  .calendar__slide {
+    display: flex !important;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: $color-white;
+    color: $color-text-primary;
+
+    @include media-laptop-xl {
+      gap: 17px;
+      padding: 17px;
+      border-radius: 4px;
+    }
+
+    @include media-laptop-lg {
+      gap: 15px;
+      padding: 15px;
+      border-radius: 4px;
+    }
+
+    @include media-laptop {
+      gap: 13px;
+      padding: 13px;
+      border-radius: 3px;
+    }
+
+    @include media-tablet-lg {
+      gap: 10px;
+      padding: 10px;
+      border-radius: 3px;
+    }
+
+    @include media-tablet {
+      gap: 20px;
+      padding: 10px;
+      aspect-ratio: 1/1;
+    }
+  }
+
+  .calendar__slide-date {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    padding: 10px 16px;
+    border-radius: 5px;
+    background: white;
+    color: rgba(65, 52, 33, 1);
+    @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+
+    @include media-laptop-xl {
+      top: 35px;
+      right: 35px;
+      padding: 8px 14px;
+      border-radius: 4px;
+      @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+    }
+
+    @include media-laptop-lg {
+      top: 30px;
+      right: 30px;
+      padding: 7px 12px;
+      border-radius: 3px;
+      @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+    }
+
+    @include media-laptop {
+      top: 25px;
+      right: 25px;
+      padding: 6px 10px;
+      border-radius: 3px;
+      @include font($size: 1rem, $height: 1rem, $weight: 400);
+    }
+  }
+
+  .calendar__slide-image {
+    width: 100%;
+    aspect-ratio: 559 / 367;
+    object-fit: cover;
+    border-radius: 5px;
+
+    @include media-laptop-xl {
+      border-radius: 4px;
+    }
+
+    @include media-laptop {
+      border-radius: 3px;
+    }
+  }
+
+  .calendar__slide-title {
+    max-width: 80%;
     @include font($size: 2.1rem, $height: 2.1rem, $weight: 400);
 
-    &.is-active {
-      margin-bottom: 0;
-      color: rgba(65, 52, 33, 1);
-      @include font($size: 6rem, $height: 6rem, $weight: 400);
+    @include media-laptop-xl {
+      @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
     }
 
-    .calendar__tab-count {
-      display: none;
+    @include media-laptop-lg {
       @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
-      margin: 0 0 auto 15px;
-    }
-
-    &.is-active .calendar__tab-count {
-      vertical-align: top;
-      display: inline-block;
     }
 
     @include media-laptop {
       @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
     }
+
+    @include media-tablet-lg {
+      @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+    }
+
+    @include media-tablet {
+      @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+      max-width: 82%;
+    }
+
+
   }
 
-}
-
-
-
-
-
-.calendar__content {
-  margin-top: 28px;
-}
-
-.calendar__layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(360px, 1fr);
-  gap: 20px;
-
-  @include media-laptop-xl {
-    grid-template-columns: minmax(0, 1.15fr) minmax(300px, 1fr);
-    gap: 17px;
-  }
-
-  @include media-laptop-lg {
-    grid-template-columns: minmax(0, 1.15fr) minmax(270px, 1fr);
-    gap: 15px;
-  }
-
-  @include media-laptop {
-    grid-template-columns: minmax(0, 1.15fr) minmax(200px, 1fr);
-    gap: 13px;
-  }
-
-  @include media-tablet-lg {
-    grid-template-columns: minmax(0, 1.15fr) minmax(186px, 1fr);
-    gap: 10px;
-  }
-
-  @include media-tablet {
-    grid-template-columns: 100%;
-    gap: 0;
-  }
-}
-
-.calendar__visual {
-  position: relative;
-  height: 100%;
-  min-height: 950px;
-  //todo add minheight
-  border-radius: 5px;
-  overflow: hidden;
-
-  @include media-tablet-lg {
-    border-radius: 3px;
-  }
-
-  >img:first-child {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  @include media-laptop-xl {
-    min-height: 760px;
-  }
-
-  @include media-laptop-lg {
-    min-height: 680px;
-  }
-
-  @include media-laptop {
-    min-height: 600px;
-  }
-
-  @include media-tablet-lg {
-    min-height: 500px;
-  }
-
-  @include media-tablet {
-    display: none;
-  }
-}
-
-.calendar__panel {
-  position: absolute;
-  // inset: 0;
-  top: calc(50% + 62px);
-  left: 50%;
-  transform: translate(-50%, -50%);
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  padding: 16px 34px 30px;
-
-
-  @include media-laptop-xl {
-    padding: 13px 28px 25px;
-    top: calc(50% + 52px);
-  }
-
-  @include media-laptop-lg {
-    padding: 12px 26px 23px;
-    top: calc(50% + 47px);
-  }
-
-  @include media-laptop {
-    padding: 10px 21px 19px;
-    top: calc(50% + 39px);
-  }
-
-  @include media-tablet-lg {
-    padding: 8px 18px 16px;
-    top: calc(50% + 32px);
-  }
-
-
-}
-
-.calendar_slider {
-  width: 600px;
-  height: 600px;
-
-  @include media-laptop-xl {
-    width: 500px;
-    height: 500px;
-  }
-
-  @include media-laptop-lg {
-    width: 450px;
-    height: 450px;
-  }
-
-  @include media-laptop {
-    width: 375px;
-    height: 375px;
-  }
-
-  @include media-tablet-lg {
-    width: 310px;
-    height: 310px;
-  }
-}
-
-.calendar_slider[hidden] {
-  display: none !important;
-}
-
-.calendar__slide {
-  display: flex !important;
-  flex-direction: column;
-  gap: 20px;
-  padding: 20px;
-  border-radius: 5px;
-  background-color: $color-white;
-  color: $color-text-primary;
-
-  @include media-laptop-xl {
-    gap: 17px;
-    padding: 17px;
-    border-radius: 4px;
-  }
-
-  @include media-laptop-lg {
-    gap: 15px;
-    padding: 15px;
-    border-radius: 4px;
-  }
-
-  @include media-laptop {
-    gap: 13px;
-    padding: 13px;
-    border-radius: 3px;
-  }
-
-  @include media-tablet-lg {
-    gap: 10px;
-    padding: 10px;
-    border-radius: 3px;
-  }
-
-  @include media-tablet {
-    gap: 20px;
-    padding: 10px;
-    aspect-ratio: 1/1;
-  }
-}
-
-.calendar__slide-date {
-  position: absolute;
-  top: 40px;
-  right: 40px;
-  padding: 10px 16px;
-  border-radius: 5px;
-  background: white;
-  color: rgba(65, 52, 33, 1);
-  @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
-
-  @include media-laptop-xl {
-    top: 35px;
-    right: 35px;
-    padding: 8px 14px;
-    border-radius: 4px;
-    @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
-  }
-
-  @include media-laptop-lg {
-    top: 30px;
-    right: 30px;
-    padding: 7px 12px;
-    border-radius: 3px;
-    @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
-  }
-
-  @include media-laptop {
-    top: 25px;
-    right: 25px;
-    padding: 6px 10px;
-    border-radius: 3px;
-    @include font($size: 1rem, $height: 1rem, $weight: 400);
-  }
-}
-
-.calendar__slide-image {
-  width: 100%;
-  aspect-ratio: 559 / 367;
-  object-fit: cover;
-  border-radius: 5px;
-
-  @include media-laptop-xl {
-    border-radius: 4px;
-  }
-
-  @include media-laptop {
-    border-radius: 3px;
-  }
-}
-
-.calendar__slide-title {
-  max-width: 80%;
-  @include font($size: 2.1rem, $height: 2.1rem, $weight: 400);
-
-  @include media-laptop-xl {
-    @include font($size: 1.8rem, $height: 1.8rem, $weight: 400);
-  }
-
-  @include media-laptop-lg {
+  .calendar__slide-text {
+    max-width: 75%;
     @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+
+    @include media-laptop-xl {
+      @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+    }
+
+    @include media-laptop-lg {
+      @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+    }
+
+    @include media-laptop {
+      @include font($size: 1rem, $height: 1rem, $weight: 400);
+    }
+
+    @include media-tablet-lg {
+      @include font($size: 0.8rem, $height: 0.8rem, $weight: 400);
+    }
+
+    @include media-tablet {
+      @include font($size: 1rem, $height: 1rem, $weight: 400);
+    }
   }
 
-  @include media-laptop {
-    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
-  }
-
-  @include media-tablet-lg {
-    @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
-  }
-
-  @include media-tablet {
-    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
-    max-width: 82%;
-  }
-
-
-}
-
-.calendar__slide-text {
-  max-width: 75%;
-  @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
-
-  @include media-laptop-xl {
-    @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
-  }
-
-  @include media-laptop-lg {
-    @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
-  }
-
-  @include media-laptop {
-    @include font($size: 1rem, $height: 1rem, $weight: 400);
-  }
-
-  @include media-tablet-lg {
-    @include font($size: 0.8rem, $height: 0.8rem, $weight: 400);
-  }
-
-  @include media-tablet {
-    @include font($size: 1rem, $height: 1rem, $weight: 400);
-  }
-}
-
-.calendar__controls {
-  margin: 20px auto 0;
-  display: flex;
-  gap: 10px;
-
-  @include media-laptop-xl {
-    margin: 17px auto 0;
-    gap: 8px;
-  }
-
-  @include media-laptop-lg {
-    margin: 15px auto 0;
-    gap: 8px;
-  }
-
-  @include media-laptop {
-    margin: 13px auto 0;
-    gap: 6px;
-  }
-
-  @include media-tablet-lg {
-    margin: 10px auto 0;
-    gap: 5px;
-  }
-
-  @include media-tablet {
-    margin: 12px auto 0;
-    gap: 10px;
-  }
-
-}
-
-.calendar__controls[hidden] {
-  display: none !important;
-}
-
-.calendar__mobile-slider-block {
-  display: none;
-
-  @include media-tablet {
+  .calendar__controls {
+    margin: 20px auto 0;
     display: flex;
-    flex-direction: column;
-    width: 100%;
-    min-width: 0;
-    margin: 24px 0 40px;
-    transform: translateX(100%);
-    transition: transform 0.35s ease;
+    gap: 10px;
 
-    &.is-visible {
-      transform: translateX(0);
+    @include media-laptop-xl {
+      margin: 17px auto 0;
+      gap: 8px;
     }
 
-    .calendar_slider {
-      width: 100%;
-      height: auto;
-      min-width: 0;
+    @include media-laptop-lg {
+      margin: 15px auto 0;
+      gap: 8px;
     }
 
-    .calendar__controls {
-      margin: 22px auto 0;
+    @include media-laptop {
+      margin: 13px auto 0;
+      gap: 6px;
+    }
+
+    @include media-tablet-lg {
+      margin: 10px auto 0;
+      gap: 5px;
+    }
+
+    @include media-tablet {
+      margin: 12px auto 0;
       gap: 10px;
     }
+
   }
 
-  .slider-button {
-    width: 52px;
-    height: 52px;
-    background-color: rgba(65, 52, 33, 1);
+  .calendar__controls[hidden] {
+    display: none !important;
+  }
 
-    img {
-      width: 16px;
-      height: 9px;
+  .calendar__mobile-slider-block {
+    display: none;
+
+    @include media-tablet {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      min-width: 0;
+      margin: 24px 0 40px;
+      transform: translateX(100%);
+      transition: transform 0.35s ease;
+
+      &.is-visible {
+        transform: translateX(0);
+      }
+
+      .calendar_slider {
+        width: 100%;
+        height: auto;
+        min-width: 0;
+      }
+
+      .calendar__controls {
+        margin: 22px auto 0;
+        gap: 10px;
+      }
+    }
+
+    .slider-button {
+      width: 52px;
+      height: 52px;
+      background-color: rgba(65, 52, 33, 1);
+
+      img {
+        width: 16px;
+        height: 9px;
+      }
     }
   }
-}
 
-//right part
+  //right part
 
-.concierge-months__events {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+  .concierge-months__events {
+    list-style: none;
+    margin: 0;
+    padding: 0;
 
-  li {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding-right: 80px;
-    border-bottom: 0.5px solid transparent;
-    border-image: repeating-linear-gradient(to right,
-        rgba(65, 52, 33, 0.7) 0 3px,
-        transparent 3px 6px) 1;
-    color: $color-text-primary;
-    @include font($size: 3.5rem, $height: 6.6rem, $weight: 400);
-    @extend %font-forum;
-    cursor: pointer;
+    li {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-right: 80px;
+      border-bottom: 0.5px solid transparent;
+      border-image: repeating-linear-gradient(to right,
+          rgba(65, 52, 33, 0.7) 0 3px,
+          transparent 3px 6px) 1;
+      color: $color-text-primary;
+      @include font($size: 3.5rem, $height: 6.6rem, $weight: 400);
+      @extend %font-forum;
+      cursor: pointer;
 
-    span {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    time {
-      flex-shrink: 0;
-      color: rgba(173, 173, 172, 1);
-      @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
-    }
-
-    &.is-active {
-      font-weight: 500;
-      border-bottom-width: 2px;
-      pointer-events: none;
-
-      &::after {
-        position: absolute;
-        right: 10px;
-        content: '';
-        width: 18px;
-        height: 18px;
-        background-image: url('./../../assets/icons/right-arrow-prim.svg');
-        background-repeat: no-repeat;
-        background-position: center;
-        background-size: contain;
-        transform: rotate(-45deg);
+      span {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
       }
 
       time {
         flex-shrink: 0;
-        color: $color-text-primary;
-      }
-    }
-
-    @include media-laptop-xl {
-      padding-right: 65px;
-      @include font($size: 2.8rem, $height: 5.5rem, $weight: 400);
-
-      &.is-active::after {
-        width: 16px;
-        height: 16px;
-      }
-
-      time {
-        @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
-      }
-    }
-
-    @include media-laptop-lg {
-      padding-right: 55px;
-      @include font($size: 2.6rem, $height: 5.2rem, $weight: 400);
-
-      &.is-active::after {
-        width: 15px;
-        height: 15px;
-      }
-
-      time {
-        @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
-      }
-    }
-
-    @include media-laptop {
-      padding-right: 45px;
-      @include font($size: 2.2rem, $height: 4.6rem, $weight: 400);
-
-      &.is-active::after {
-        width: 13px;
-        height: 13px;
-      }
-
-      time {
-        @include font($size: 1rem, $height: 1rem, $weight: 400);
-      }
-    }
-
-    &:hover {
-      opacity: 0.8;
-    }
-
-    @include media-tablet-lg {
-      padding-right: 35px;
-      @include font($size: 1.9rem, $height: 4rem, $weight: 400);
-
-      &.is-active::after {
-        width: 11px;
-        height: 11px;
-      }
-
-      time {
-        @include font($size: 0.9rem, $height: 0.9rem, $weight: 400);
-      }
-    }
-
-    @include media-tablet {
-      min-height: 58px;
-      padding-right: 0;
-      padding: 8px 0 10px;
-      @include font($size: 2.6rem, $height: 2.6rem, $weight: 400);
-
-      span {
-        display: inline-block;
-        white-space: normal;
-        overflow: visible;
-        text-overflow: initial;
-        margin-top: auto;
-
-      }
-
-      time {
-        @include font($size: 0.9rem, $height: 0.9rem, $weight: 400);
-        margin-bottom: auto;
+        color: rgba(173, 173, 172, 1);
+        @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
       }
 
       &.is-active {
-        flex-direction: column-reverse;
-        align-items: flex-start;
+        font-weight: 500;
+        border-bottom-width: 2px;
+        pointer-events: none;
 
         &::after {
-          transform: rotate(90deg);
-          width: 17px;
-          height: 12px;
-          bottom: 18px;
-          right: 5px;
+          position: absolute;
+          right: 10px;
+          content: '';
+          width: 18px;
+          height: 18px;
+          background-image: url('./../../assets/icons/right-arrow-prim.svg');
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: contain;
+          transform: rotate(-45deg);
+        }
+
+        time {
+          flex-shrink: 0;
+          color: $color-text-primary;
+        }
+      }
+
+      @include media-laptop-xl {
+        padding-right: 65px;
+        @include font($size: 2.8rem, $height: 5.5rem, $weight: 400);
+
+        &.is-active::after {
+          width: 16px;
+          height: 16px;
+        }
+
+        time {
+          @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+        }
+      }
+
+      @include media-laptop-lg {
+        padding-right: 55px;
+        @include font($size: 2.6rem, $height: 5.2rem, $weight: 400);
+
+        &.is-active::after {
+          width: 15px;
+          height: 15px;
+        }
+
+        time {
+          @include font($size: 1.1rem, $height: 1.1rem, $weight: 400);
+        }
+      }
+
+      @include media-laptop {
+        padding-right: 45px;
+        @include font($size: 2.2rem, $height: 4.6rem, $weight: 400);
+
+        &.is-active::after {
+          width: 13px;
+          height: 13px;
+        }
+
+        time {
+          @include font($size: 1rem, $height: 1rem, $weight: 400);
+        }
+      }
+
+      &:hover {
+        opacity: 0.8;
+      }
+
+      @include media-tablet-lg {
+        padding-right: 35px;
+        @include font($size: 1.9rem, $height: 4rem, $weight: 400);
+
+        &.is-active::after {
+          width: 11px;
+          height: 11px;
+        }
+
+        time {
+          @include font($size: 0.9rem, $height: 0.9rem, $weight: 400);
+        }
+      }
+
+      @include media-tablet {
+        min-height: 58px;
+        padding-right: 0;
+        padding: 8px 0 10px;
+        @include font($size: 2.6rem, $height: 2.6rem, $weight: 400);
+
+        span {
+          display: inline-block;
+          white-space: normal;
+          overflow: visible;
+          text-overflow: initial;
+          margin-top: auto;
+
+        }
+
+        time {
+          @include font($size: 0.9rem, $height: 0.9rem, $weight: 400);
+          margin-bottom: auto;
+        }
+
+        &.is-active {
+          flex-direction: column-reverse;
+          align-items: flex-start;
+
+          &::after {
+            transform: rotate(90deg);
+            width: 17px;
+            height: 12px;
+            bottom: 18px;
+            right: 5px;
+          }
+
+        }
+
+        span {
+          max-width: 95%;
         }
 
       }
 
-      span {
-        max-width: 95%;
+      &:hover {
+        opacity: 0.8;
       }
-
     }
 
-    &:hover {
-      opacity: 0.8;
-    }
+
   }
 
-
-}
-
-.calendar__track-img {
-  position: absolute;
-  right: 2%;
-  bottom: 4%;
-  height: 92%;
+  .calendar__track-img {
+    position: absolute;
+    right: 2%;
+    bottom: 4%;
+    height: 92%;
+  }
 }
