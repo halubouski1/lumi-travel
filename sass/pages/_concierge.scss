@@ -34,6 +34,13 @@
       }
     }
 
+    &__video-block {
+      @include media-tablet-lg {
+        height: 110%;
+        bottom: -5%;
+      }
+    }
+
     &__content {
       padding: 0 65px;
       justify-content: center;
