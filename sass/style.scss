@@ -29,6 +29,7 @@
 @use 'components/ourWorlds'; //
 @use 'components/philosophy'; //
 @use 'components/technologies'; //
+@use 'components/destinations';
 @use 'components/destinations'; //
 @use 'components/partnership'; //
 @use 'components/catalog-cards-section';
@@ -36,4 +37,5 @@
 
 //pages
 @use 'pages/about';
+@use 'pages/notFound';
 @use 'pages/concierge';

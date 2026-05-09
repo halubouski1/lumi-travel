@@ -2,7 +2,6 @@
 
 
 .burger-button {
-  background-color: $color-white;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -39,6 +38,14 @@
     width: 25px;
     height: 25px;
     border-radius: 3px;
+  }
+
+  &_dark {
+    background-color: $color-secondary;
+
+    span {
+      background: $color-primary;
+    }
   }
 }
 

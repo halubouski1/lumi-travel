@@ -421,7 +421,7 @@ p {
      border-image: repeating-linear-gradient(to right, #413421 0 3px, transparent 3px 6px) 1;
 }
 
-body {
+.not-found__error, body {
   font-family: "HelveticaNeueCyr", Arial, sans-serif;
 }
 
@@ -605,7 +605,6 @@ body {
 }
 
 .burger-button {
-  background-color: #ffffff;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -645,6 +644,12 @@ body {
     height: 25px;
     border-radius: 3px;
   }
+}
+.burger-button_dark {
+  background-color: #413421;
+}
+.burger-button_dark span {
+  background: #F4EFE8;
 }
 
 .button {
@@ -2097,6 +2102,9 @@ body {
 }
 .header__title_black {
   color: #000000;
+}
+.header__title_dark {
+  color: #413421;
 }
 
 .header__button {
