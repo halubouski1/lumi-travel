@@ -16,7 +16,7 @@
   z-index: 30;
   pointer-events: none;
   @extend %transition;
-  transform: translateY(-100%);
+  transform: translateY(-120%);
 
   &.active {
     pointer-events: auto;
