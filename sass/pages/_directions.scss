@@ -1,0 +1,446 @@
+@use '../abstract/index' as *;
+
+.directions {
+    .hero__content {
+        display: flex;
+        gap: 50px;
+        padding: 70px 45px;
+        justify-content: flex-end;
+
+        @include media-laptop-xl {
+            gap: 42px;
+            padding: 60px 38px;
+        }
+
+        @include media-laptop-lg {
+            gap: 38px;
+            padding: 53px 34px;
+        }
+
+        @include media-laptop {
+            gap: 31px;
+            padding: 44px 28px;
+        }
+
+        @include media-tablet-lg {
+            padding: 170px 15px 0;
+            gap: 20px;
+            justify-content: flex-start;
+        }
+
+        @include media-mobile {
+            align-items: flex-start;
+        }
+    }
+
+    .hero__title {
+        position: static;
+        transform: translate(0);
+        text-wrap: wrap;
+        @include font($size: 10rem, $height: 10rem, $weight: 400);
+        @extend %font-prim;
+        max-width: 1600px;
+
+        @include media-laptop-xl {
+            @include font($size: 8.3rem, $height: 8.3rem, $weight: 400);
+            max-width: 1330px;
+        }
+
+        @include media-laptop-lg {
+            @include font($size: 7.5rem, $height: 7.5rem, $weight: 400);
+            max-width: 1200px;
+        }
+
+        @include media-laptop {
+            @include font($size: 6.2rem, $height: 6.2rem, $weight: 400);
+            max-width: 1000px;
+        }
+
+        @include media-tablet-lg {
+            @include font($size: 4.2rem, $height: 4.2rem, $weight: 400);
+            max-width: 80%;
+        }
+
+        @include media-mobile {
+            text-align: start;
+            width: 100%;
+            max-width: 350px;
+        }
+    }
+
+    .hero__description {
+        margin: 0;
+        right: auto;
+
+        @include media-tablet-lg {
+            width: 80%;
+            max-width: 80%;
+        }
+
+        @include media-mobile {
+            @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+            text-align: start;
+            width: 100%;
+            max-width: 290px;
+        }
+    }
+
+    .hero__side {
+        @include media-tablet-sm {
+            right: 50%;
+            transform: translateX(50%);
+            height: calc(100% - 450px);
+            overflow: hidden;
+
+            img {
+                overflow: visible;
+                height: 800px;
+                width: 20px;
+            }
+        }
+    }
+
+    .section {
+        &__title {
+            max-width: 1005px;
+
+            @include media-laptop-xl {
+                max-width: 838px;
+            }
+
+            @include media-laptop-lg {
+                max-width: 754px;
+            }
+
+            @include media-laptop {
+                max-width: 634px;
+            }
+
+            @include media-tablet-sm {
+                max-width: 350px;
+                @include font($size: 3.6rem, $height: 3.7rem, $weight: 400);
+            }
+        }
+
+    }
+
+    &__cards {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(230px, 1fr));
+
+        @include media-laptop-xl {
+            grid-template-columns: repeat(4, minmax(192px, 1fr));
+        }
+
+        @include media-laptop-lg {
+            grid-template-columns: repeat(4, minmax(173px, 1fr));
+        }
+
+        @include media-laptop {
+            grid-template-columns: repeat(4, minmax(144px, 1fr));
+        }
+
+        @include media-tablet-lg {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__card {
+        position: relative;
+        aspect-ratio: 480 / 884;
+        overflow: hidden;
+
+        @include media-tablet-lg {
+            aspect-ratio: 360 / 268;
+        }
+
+        &-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+
+            &_mob {
+                display: none;
+            }
+
+            @include media-tablet-lg {
+                &_web {
+                    display: none;
+                }
+
+                &_mob {
+                    display: block;
+                }
+            }
+        }
+
+        &-content {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            padding: 22px 30px 70px;
+            z-index: 1;
+            overflow: hidden;
+
+            @include media-laptop-xl {
+                padding: 18px 25px 58px;
+            }
+
+            @include media-laptop-lg {
+                padding: 17px 23px 53px;
+            }
+
+            @include media-laptop {
+                padding: 14px 19px 44px;
+            }
+
+            @include media-tablet-lg {
+                padding: 15px 15px 26px;
+            }
+
+            &::before {
+                position: absolute;
+                z-index: -1;
+                content: '';
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 28%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+
+                filter: blur(200px);
+            }
+
+            &::after {
+                position: absolute;
+                z-index: 0;
+                content: '';
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 55%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+
+                filter: blur(200px);
+                opacity: 0;
+                @extend %transition;
+
+                @include media-tablet-lg {
+                    opacity: 1;
+                    height: 35%;
+                }
+            }
+        }
+
+        &-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            color: rgba(255, 255, 255, 0.25);
+            @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+
+            @include media-laptop-xl {
+                gap: 13px;
+                @include font($size: 1.3rem, $height: 1.3rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+                gap: 12px;
+                @include font($size: 1.2rem, $height: 1.2rem, $weight: 400);
+            }
+
+            @include media-laptop {
+                gap: 10px;
+                @include font($size: 1rem, $height: 1rem, $weight: 400);
+            }
+
+            >div {
+                flex-grow: 1;
+                height: 1px;
+                margin-bottom: 2px;
+                background-color: rgba(255, 255, 255, 0.3);
+            }
+        }
+
+        &-title {
+            margin-top: 25px;
+            @include font($size: 4rem, $height: 4rem, $weight: 400);
+            @extend %font-forum;
+            color: rgba(244, 239, 232, 1);
+            text-align: center;
+            z-index: 1;
+
+            @include media-laptop-xl {
+                margin-top: 21px;
+                @include font($size: 3.3rem, $height: 3.3rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+                margin-top: 19px;
+                @include font($size: 3rem, $height: 3rem, $weight: 400);
+            }
+
+            @include media-laptop {
+                margin-top: 16px;
+                @include font($size: 2.5rem, $height: 2.5rem, $weight: 400);
+            }
+
+            @include media-tablet-lg {
+                margin-top: 16px;
+                @include font($size: 3.7rem, $height: 3.7rem, $weight: 400);
+                text-align: start;
+            }
+        }
+
+
+
+        &-description {
+            @include font($size: 1.6rem, $height: 2.4rem, $weight: 400);
+            color: rgba(244, 239, 232, 1);
+            text-align: center;
+            max-width: 340px;
+            margin: 25px auto 0;
+            opacity: 0;
+            z-index: 1;
+            @extend %transition;
+
+            @include media-laptop-xl {
+                @include font($size: 1.3rem, $height: 2rem, $weight: 400);
+                max-width: 283px;
+                margin-top: 21px;
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 1.2rem, $height: 1.8rem, $weight: 400);
+                max-width: 255px;
+                margin-top: 19px;
+            }
+
+            @include media-laptop {
+                @include font($size: 1rem, $height: 1.5rem, $weight: 400);
+                max-width: 213px;
+                margin-top: 16px;
+            }
+
+            @include media-tablet-lg {
+                display: none;
+            }
+        }
+
+        &-btn {
+            width: 316px;
+            height: 64px;
+            padding-left: 25px;
+            @include font($size: 1.6rem, $height: 1.6rem, $weight: 500);
+            margin: auto auto 0;
+            opacity: 0;
+            @extend %transition;
+            z-index: 1;
+
+            @include media-laptop-xl {
+                width: 263px;
+                height: 53px;
+                padding-left: 21px;
+                @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
+            }
+
+            @include media-laptop-lg {
+                width: 237px;
+                height: 48px;
+                padding-left: 19px;
+                @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
+            }
+
+            @include media-laptop {
+                width: 198px;
+                height: 40px;
+                padding-left: 16px;
+                @include font($size: 1rem, $height: 1rem, $weight: 500);
+            }
+
+            @include media-tablet-lg {
+                display: none;
+            }
+
+            &-mob {
+                display: none;
+                gap: 10px;
+                @include font($size: 1.6rem, $height: 1.6rem, $weight: 500);
+                margin-top: auto;
+                background-color: transparent;
+                color: white;
+                z-index: 1;
+
+                img {
+                    width: 13px;
+                    transform: rotate(-45deg);
+                }
+
+                @include media-tablet-lg {
+                    display: flex;
+                }
+            }
+
+            div {
+                width: 56px;
+                height: 56px;
+
+                @include media-laptop-xl {
+                    width: 47px;
+                    height: 47px;
+                }
+
+                @include media-laptop-lg {
+                    width: 42px;
+                    height: 42px;
+                }
+
+                @include media-laptop {
+                    width: 35px;
+                    height: 35px;
+                }
+            }
+
+            img {
+                width: 14px;
+
+                @include media-laptop-xl {
+                    width: 12px;
+                }
+
+                @include media-laptop-lg {
+                    width: 11px;
+                }
+
+                @include media-laptop {
+                    width: 9px;
+                }
+            }
+
+            @include media-tablet-lg {
+                display: none;
+            }
+        }
+
+        &:hover {
+            .directions__card-description {
+                opacity: 1;
+            }
+
+            .directions__card-btn {
+                opacity: 1;
+            }
+
+            .directions__card-content::after {
+                opacity: 1;
+            }
+
+
+        }
+
+
+    }
+
+}

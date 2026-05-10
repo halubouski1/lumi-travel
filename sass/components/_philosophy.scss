@@ -21,7 +21,7 @@
     }
 
     @include media-tablet-sm {
-      max-width: 364px;
+      max-width: 350px;
       @include font($size: 3.6rem, $height: 3.7rem, $weight: 400);
     }
   }
