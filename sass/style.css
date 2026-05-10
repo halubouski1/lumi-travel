@@ -9830,6 +9830,7 @@ body {
   position: relative;
   aspect-ratio: 480/884;
   overflow: hidden;
+  cursor: pointer;
 }
 @media (max-width: 992px) {
   .directions__card {
