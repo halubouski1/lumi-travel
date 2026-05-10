@@ -567,7 +567,8 @@
   @include media-tablet {
     aspect-ratio: 325 / 55;
     max-width: none;
-    max-height: 57px;
+    width: 100%;
+    max-height: 60px;
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
