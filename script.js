@@ -1,19 +1,42 @@
 // preloader
 
-document.body.style.overflow = 'hidden';
-const loader = () => {
-  document.body.style.overflow = '';
-  const preloader = document.getElementById('preloader');
+const preloader = document.getElementById('preloader');
+const preloaderStartTime = performance.now();
+const minPreloaderTime = 1200;
+const maxPreloaderTime = 2500;
+
+let preloaderHideTimeoutId;
+let preloaderMaxTimeoutId;
+
+if (preloader) {
+  document.body.style.overflow = 'hidden';
+}
+
+const hidePreloader = () => {
   if (!preloader) return;
-  const fadeout = setInterval(() => {
-    const opacity = getComputedStyle(preloader).opacity;
-    opacity > 0
-      ? (preloader.style.opacity = opacity - 0.1)
-      : (clearInterval(fadeout), preloader.remove());
-  }, 15);
+  if (preloader.classList.contains('is-hidden')) return;
+
+  clearTimeout(preloaderHideTimeoutId);
+  clearTimeout(preloaderMaxTimeoutId);
+
+  preloader.classList.add('is-hidden');
+  document.body.style.overflow = '';
+  setTimeout(() => preloader.remove(), 650);
 };
 
-setTimeout(() => loader(), 2000);
+if (preloader) {
+  preloaderMaxTimeoutId = setTimeout(hidePreloader, maxPreloaderTime);
+}
+
+window.addEventListener(
+  'load',
+  () => {
+    const elapsed = performance.now() - preloaderStartTime;
+    const delay = Math.max(0, minPreloaderTime - elapsed);
+    preloaderHideTimeoutId = setTimeout(hidePreloader, delay);
+  },
+  { once: true },
+);
 
 if (window.scrollY > 0) {
   window.scrollTo(0, 0); // Сбросить прокрутку в начало при загрузке
