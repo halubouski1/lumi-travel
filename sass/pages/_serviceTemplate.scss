@@ -208,24 +208,24 @@
     &__cards-layout {
         display: flex;
         flex-direction: column;
-        gap: 20px;
+        gap: 50px;
         margin: 0 28px;
 
         @include media-laptop-xl {
-            margin: 0 26px;
+            margin: 0 42px;
         }
 
         @include media-laptop-lg {
-            margin: 0 24px;
+            margin: 0 37px;
         }
 
         @include media-laptop {
-            margin: 0 18px;
+            margin: 0 30px;
         }
 
         @include media-tablet-sm {
             margin: 0 15px;
-            gap: 10px;
+            gap: 32px;
         }
 
         .card1 {
