@@ -24,6 +24,7 @@
   position: relative;
   flex-shrink: 0;
   transition: border-color 0.2s ease;
+
 }
 
 .radio-button__custom::after {
@@ -39,7 +40,7 @@
   transition: transform 0.2s ease;
 }
 
-.radio-button input[type='radio']:checked + .radio-button__custom::after {
+.radio-button input[type='radio']:checked+.radio-button__custom::after {
   transform: translate(-50%, -50%) scale(1);
 }
 
@@ -63,6 +64,7 @@
 .radio-button__price {
   margin-left: auto;
   @include font($size: 1.6rem, $height: 1.6rem, $weight: 400);
+
   @include media-mobile {
     display: none;
   }
@@ -108,11 +110,13 @@
     .radio-button__price {
       margin-left: auto;
       @include font($size: 1.5rem, $height: 1.5rem, $weight: 400);
+
       @include media-mobile {
         display: flex;
       }
     }
   }
+
   @include media-laptop {
     // changed just title
     gap: 13px;
@@ -153,6 +157,7 @@
     .radio-button__price {
       margin-left: auto;
       @include font($size: 1.5rem, $height: 1.5rem, $weight: 400);
+
       @include media-mobile {
         display: flex;
       }

@@ -1,0 +1,1242 @@
+@use '../abstract/index' as *;
+
+
+// ─── Page wrapper ─────────────────────────────────────────────────────────────
+
+.article {
+    padding-top: 110px;
+
+    @media (max-width: 1700px) {
+        padding-top: 100px;
+    }
+
+    @include media-laptop-xl {
+        padding-top: 94px;
+    }
+
+    @include media-laptop-lg {
+        padding-top: 84px;
+    }
+
+    @include media-laptop {
+        padding-top: 70px;
+    }
+
+    @include media-tablet-lg {
+        padding-top: 58px;
+    }
+
+    @include media-tablet {
+        padding-top: 50px;
+    }
+
+    @include media-tablet-sm {
+        padding-top: 130px;
+    }
+
+    // Give bottom sections extra breathing room on mobile
+    .section_mb {
+        @include media-tablet-sm {
+            margin-bottom: 100px;
+        }
+    }
+}
+
+
+// ─── Meta bar (tags + date) ───────────────────────────────────────────────────
+
+.article__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 114px 32px 0;
+
+    @media (max-width: 1700px) {
+        padding: 101px 28px 0;
+    }
+
+    @include media-laptop-xl {
+        padding: 95px 26px 0;
+    }
+
+    @include media-laptop-lg {
+        padding: 85px 24px 0;
+    }
+
+    @include media-laptop {
+        padding: 71px 20px 0;
+    }
+
+    @include media-tablet-lg {
+        padding: 59px 16px 0;
+    }
+
+    @include media-tablet {
+        padding: 50px 14px 0;
+    }
+
+    @include media-tablet-sm {
+        display: none;
+    }
+
+    // hidden on mobile — shown in hero instead
+}
+
+// Tag list
+.article__tags {
+    display: flex;
+    gap: 10px;
+
+    @include media-tablet-lg {
+        gap: 8px;
+    }
+
+    @include media-tablet {
+        gap: 6px;
+    }
+}
+
+// Individual tag pill
+.article__tag {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 116px;
+    height: 38px;
+    padding: 13px 14px;
+    border: 1px solid rgba(65, 52, 33, 0.05);
+    border-radius: 5px;
+    backdrop-filter: blur(25px);
+    background: rgba(65, 52, 33, 0.05);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 114%;
+    letter-spacing: -0.03em;
+    color: $color-secondary;
+
+    @media (max-width: 1700px) {
+        width: 108px;
+        height: 35px;
+        font-size: 13px;
+        padding: 11px 12px;
+    }
+
+    @include media-laptop-xl {
+        width: 102px;
+        height: 33px;
+        font-size: 12px;
+        padding: 10px 11px;
+        gap: 8px;
+    }
+
+    @include media-laptop-lg {
+        width: 97px;
+        height: 32px;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    @include media-laptop {
+        width: 88px;
+        height: 30px;
+        font-size: 11px;
+        padding: 9px;
+        gap: 7px;
+    }
+
+    @include media-tablet-lg {
+        width: 80px;
+        height: 28px;
+        font-size: 10px;
+        padding: 8px;
+        gap: 6px;
+    }
+
+    @include media-tablet {
+        width: 76px;
+        height: 26px;
+        font-size: 10px;
+        padding: 7px;
+        gap: 5px;
+    }
+}
+
+.article__tag-dot {
+    flex-shrink: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: $color-secondary;
+
+    @include media-laptop-lg {
+        width: 10px;
+        height: 10px;
+    }
+
+    @include media-laptop {
+        width: 10px;
+        height: 10px;
+    }
+
+    @include media-tablet-lg {
+        width: 8px;
+        height: 8px;
+    }
+
+    @include media-tablet {
+        width: 7px;
+        height: 7px;
+    }
+}
+
+// Publication date
+.article__date {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: -0.03em;
+    color: $color-text-secondary;
+
+    @media (max-width: 1700px) {
+        font-size: 15px;
+    }
+
+    @include media-laptop-xl {
+        font-size: 14px;
+    }
+
+    @include media-laptop-lg {
+        font-size: 13px;
+    }
+
+    @include media-laptop {
+        font-size: 12px;
+    }
+
+    @include media-tablet-lg {
+        font-size: 11px;
+    }
+
+    @include media-tablet {
+        font-size: 11px;
+    }
+}
+
+
+// ─── Hero block (title + subtitle) ───────────────────────────────────────────
+
+.article__hero {
+    padding: 52px 32px 0;
+
+    @media (max-width: 1700px) {
+        padding: 46px 28px 0;
+    }
+
+    @include media-laptop-xl {
+        padding: 43px 26px 0;
+    }
+
+    @include media-laptop-lg {
+        padding: 39px 24px 0;
+    }
+
+    @include media-laptop {
+        padding: 32px 20px 0;
+    }
+
+    @include media-tablet-lg {
+        padding: 26px 16px 0;
+    }
+
+    @include media-tablet {
+        padding: 22px 14px 0;
+    }
+
+    @include media-tablet-sm {
+        padding: 18px 12px 0;
+    }
+}
+
+.article__title {
+    @extend %font-forum;
+    margin: 0;
+    font-weight: 400;
+    font-size: 120px;
+    line-height: 133%;
+    letter-spacing: -0.03em;
+    color: $color-secondary;
+
+    @media (max-width: 1700px) {
+        font-size: 106px;
+    }
+
+    @include media-laptop-xl {
+        font-size: 100px;
+    }
+
+    @include media-laptop-lg {
+        font-size: 90px;
+    }
+
+    @include media-laptop {
+        font-size: 75px;
+    }
+
+    @include media-tablet-lg {
+        font-size: 62px;
+    }
+
+    @include media-tablet {
+        font-size: 52px;
+    }
+
+    @include media-tablet-sm {
+        max-width: 250px;
+        font-size: 55px;
+        line-height: 113%;
+    }
+}
+
+.article__subtitle {
+    max-width: 50ch;
+    margin-top: 35px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: $color-text-primary;
+
+    @media (max-width: 1700px) {
+        font-size: 13px;
+        margin-top: 30px;
+    }
+
+    @include media-laptop-xl {
+        font-size: 13px;
+        margin-top: 28px;
+    }
+
+    @include media-laptop-lg {
+        font-size: 12px;
+        margin-top: 26px;
+    }
+
+    @include media-laptop {
+        font-size: 11px;
+        margin-top: 22px;
+    }
+
+    @include media-tablet-lg {
+        font-size: 10px;
+        margin-top: 18px;
+    }
+
+    @include media-tablet {
+        font-size: 10px;
+        margin-top: 14px;
+    }
+
+    @include media-tablet-sm {
+        max-width: 42ch;
+        margin-top: 20px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 154%;
+        letter-spacing: -0.03em;
+        color: $color-secondary;
+    }
+}
+
+
+// ─── Hero image ───────────────────────────────────────────────────────────────
+
+.article__image-wrap {
+    position: relative;
+    margin-top: 100px;
+    width: 100%;
+    padding: 0 28px;
+    border-radius: 5px;
+    overflow: hidden;
+
+    @media (max-width: 1700px) {
+        margin-top: 88px;
+        padding: 0 24px;
+    }
+
+    @include media-laptop-xl {
+        margin-top: 83px;
+        padding: 0 22px;
+    }
+
+    @include media-laptop-lg {
+        margin-top: 75px;
+        padding: 0 20px;
+    }
+
+    @include media-laptop {
+        margin-top: 62px;
+        padding: 0 16px;
+    }
+
+    @include media-tablet-lg {
+        margin-top: 52px;
+        padding: 0 14px;
+    }
+
+    @include media-tablet {
+        margin-top: 40px;
+        padding: 0 12px;
+    }
+
+    @include media-tablet-sm {
+        margin-top: 100px;
+        padding: 0;
+        height: 345px;
+        border-radius: 0;
+    }
+
+    // Bottom fade overlay — creates depth under image
+    &::before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 28px;
+        width: calc(100% - 56px);
+        height: 50%;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+
+        @media (max-width: 1700px) {
+            left: 24px;
+            width: calc(100% - 48px);
+        }
+
+        @include media-laptop-xl {
+            left: 22px;
+            width: calc(100% - 44px);
+        }
+
+        @include media-laptop-lg {
+            left: 20px;
+            width: calc(100% - 40px);
+        }
+
+        @include media-laptop {
+            left: 16px;
+            width: calc(100% - 32px);
+        }
+
+        @include media-tablet-lg {
+            left: 14px;
+            width: calc(100% - 28px);
+        }
+
+        @include media-tablet {
+            left: 12px;
+            width: calc(100% - 24px);
+        }
+
+        @include media-tablet-sm {
+            left: 10px;
+            width: 100%;
+        }
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 5px;
+        object-fit: cover;
+        object-position: center;
+
+        @include media-tablet-sm {
+            border-radius: 0;
+            object-position: left;
+        }
+    }
+}
+
+
+// ─── Section: Our Worlds ──────────────────────────────────────────────────────
+
+.section__header_article {
+    @include media-tablet-sm {
+        margin: 0 15px;
+    }
+}
+
+// Two-column grid: label column + content column
+.section_article {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+    @include media-tablet {
+        grid-template-columns: 1fr;
+    }
+
+    // Title block sits in right column
+    .section__title-block_center {
+        grid-column: 2;
+        grid-row: 1;
+
+        @include media-tablet {
+            grid-column: 1;
+        }
+    }
+
+    // Image sits below title, still in right column
+    .article__our-worlds-image-wrap {
+        position: relative;
+        grid-column: 2;
+        grid-row: 2;
+
+        @include media-tablet {
+            grid-column: 1;
+        }
+
+        @include media-tablet-sm {
+            margin-left: -15px;
+            width: calc(100% + 30px);
+            height: 345px;
+        }
+
+        // Bottom fade overlay
+        &::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+        }
+    }
+}
+
+.section__title-block_center {
+    display: flex;
+    flex-direction: column;
+    max-width: 620px;
+    margin-top: -40px;
+    gap: 20px;
+
+    @media (max-width: 1700px) {
+        max-width: 620px;
+        margin-top: -36px;
+        gap: 18px;
+    }
+
+    @include media-laptop-xl {
+        max-width: 516px;
+        margin-top: -34px;
+        gap: 17px;
+    }
+
+    @include media-laptop-lg {
+        max-width: 470px;
+        margin-top: -30px;
+        gap: 15px;
+    }
+
+    @include media-laptop {
+        max-width: 440px;
+        margin-top: -25px;
+        gap: 13px;
+    }
+
+    @include media-tablet-lg {
+        max-width: 400px;
+        margin-top: -20px;
+        gap: 11px;
+    }
+
+    @include media-tablet {
+        max-width: 100%;
+        margin-top: -16px;
+        gap: 10px;
+    }
+
+    @include media-tablet-sm {
+        max-width: 100%;
+        margin-top: 0;
+        gap: 30px;
+    }
+}
+
+.article__our-worlds-subtitle {
+    max-width: 586px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: -0.03em;
+    color: $color-secondary;
+    text-align: left;
+
+    @media (max-width: 1700px) {
+        max-width: 544px;
+        font-size: 15px;
+    }
+
+    @include media-laptop-xl {
+        max-width: 506px;
+        font-size: 14px;
+    }
+
+    @include media-laptop-lg {
+        max-width: 470px;
+        font-size: 13px;
+    }
+
+    @include media-laptop {
+        max-width: 440px;
+        font-size: 12px;
+    }
+
+    @include media-tablet-lg {
+        max-width: 400px;
+        font-size: 11px;
+    }
+
+    @include media-tablet {
+        max-width: 330px;
+        font-size: 11px;
+    }
+
+    @include media-tablet-sm {
+        font-size: 14px;
+        line-height: 236%;
+    }
+}
+
+// Section image (inside Our Worlds)
+.article__section-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1217 / 577;
+    margin-top: 48px;
+    border-radius: 5px;
+    object-fit: cover;
+
+    @media (max-width: 1700px) {
+        margin-top: 42px;
+    }
+
+    @include media-laptop-xl {
+        margin-top: 40px;
+    }
+
+    @include media-laptop-lg {
+        margin-top: 36px;
+    }
+
+    @include media-laptop {
+        margin-top: 30px;
+    }
+
+    @include media-tablet-lg {
+        margin-top: 25px;
+    }
+
+    @include media-tablet {
+        margin-top: 20px;
+    }
+
+    @include media-tablet-sm {
+        margin-top: 0;
+        border-radius: 0;
+        height: 100%;
+    }
+}
+
+
+// ─── Section: Our Philosophy ──────────────────────────────────────────────────
+
+.our-philosophy {
+    .section__header {
+        @include media-tablet-sm {
+            margin: 0 15px;
+        }
+    }
+}
+
+// Column-oriented title block (used in Philosophy)
+.section__title-block_column {
+    flex-direction: column;
+    width: 1042px;
+    margin-left: 0;
+    margin-bottom: 0;
+    gap: 10px;
+
+    @include media-laptop-xl {
+        width: 868px;
+        gap: 8px;
+    }
+
+    @include media-laptop-lg {
+        width: 781px;
+        gap: 8px;
+    }
+
+    @include media-laptop {
+        width: 651px;
+        gap: 7px;
+    }
+
+    @include media-tablet-lg {
+        width: 537px;
+        gap: 6px;
+    }
+
+    @include media-tablet {
+        width: 100%;
+        gap: 5px;
+    }
+
+    @include media-tablet-sm {
+        width: 100%;
+        gap: 4px;
+    }
+}
+
+// Indented article section (offset to align with right column grid)
+.article__section {
+    margin-left: 314px;
+    width: 1042px;
+
+    @media (max-width: 1700px) {
+        margin-left: 278px;
+        width: 935px;
+    }
+
+    @include media-laptop-xl {
+        margin-left: 261px;
+        width: 885px;
+    }
+
+    @include media-laptop-lg {
+        margin-left: 235px;
+        width: 781px;
+    }
+
+    @include media-laptop {
+        margin-left: 196px;
+        width: 675px;
+    }
+
+    @include media-tablet-lg {
+        margin-left: 162px;
+        width: 537px;
+    }
+
+    @include media-tablet {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    @include media-tablet-sm {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+// Section title with max-width constraint
+.section__title_article {
+    max-width: 1042px;
+
+
+    @include media-laptop-xl {
+        max-width: 868px;
+    }
+
+    @include media-laptop-lg {
+        max-width: 781px;
+    }
+
+    @include media-laptop {
+        max-width: 651px;
+    }
+
+    @include media-tablet-lg {
+        max-width: 537px;
+    }
+
+    @include media-tablet {
+        max-width: 324px;
+    }
+
+    span {
+        @include media-tablet-sm {
+            font-weight: 400;
+            font-size: 35px;
+            line-height: 100%;
+            letter-spacing: -0.03em;
+            color: $color-secondary;
+        }
+    }
+
+
+}
+
+.other-articles {
+    .section__title_article {
+        .secondary {
+            @include media-tablet-sm {
+                color: $color-text-secondary;
+            }
+        }
+    }
+}
+
+// ─── Article body text ────────────────────────────────────────────────────────
+
+.article__text {
+    margin-top: 50px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 190%;
+    letter-spacing: -0.03em;
+    color: $color-secondary;
+
+    @media (max-width: 1700px) {
+        font-size: 18px;
+        margin-top: 44px;
+        max-width: 950px;
+    }
+
+    @include media-laptop-xl {
+        font-size: 17px;
+        margin-top: 42px;
+    }
+
+    @include media-laptop-lg {
+        font-size: 15px;
+        margin-top: 37px;
+    }
+
+    @include media-laptop {
+        font-size: 13px;
+        margin-top: 31px;
+    }
+
+    @include media-tablet-lg {
+        font-size: 12px;
+        margin-top: 26px;
+        line-height: 180%;
+    }
+
+    @include media-tablet {
+        font-size: 12px;
+        margin-top: 20px;
+        line-height: 170%;
+    }
+
+    @include media-tablet-sm {
+        margin-top: 30px;
+        font-size: 14px;
+        line-height: 236%;
+    }
+
+    // Narrower variant — used for secondary text blocks
+    &_small {
+        max-width: 993px;
+
+        @media (max-width: 1700px) {
+            max-width: 878px;
+        }
+
+        @include media-laptop-xl {
+            max-width: 827px;
+        }
+
+        @include media-laptop-lg {
+            max-width: 745px;
+        }
+
+        @include media-laptop {
+            max-width: 620px;
+        }
+
+        @include media-tablet-lg {
+            max-width: 511px;
+        }
+
+        @include media-tablet {
+            max-width: 100%;
+        }
+
+        @include media-tablet-sm {
+            max-width: 100%;
+        }
+    }
+}
+
+// Inline images within body text
+.article__img {
+    width: 100%;
+    margin-top: 50px;
+    border-radius: 20px;
+
+    @media (max-width: 1700px) {
+        margin-top: 44px;
+        border-radius: 18px;
+    }
+
+    @include media-laptop-xl {
+        margin-top: 42px;
+        border-radius: 16px;
+    }
+
+    @include media-laptop-lg {
+        margin-top: 37px;
+        border-radius: 14px;
+    }
+
+    @include media-laptop {
+        margin-top: 31px;
+        border-radius: 12px;
+    }
+
+    @include media-tablet-lg {
+        margin-top: 26px;
+        border-radius: 10px;
+    }
+
+    @include media-tablet {
+        margin-top: 20px;
+        border-radius: 8px;
+    }
+
+    @include media-tablet-sm {
+        height: 330px;
+        margin-top: 16px;
+        border-radius: 6px;
+        object-fit: cover;
+    }
+}
+
+// Horizontal margin wrapper for body content
+.article__body {
+    margin: 0 30px;
+
+    @media (max-width: 1700px) {
+        margin: 0 26px;
+    }
+
+    @include media-laptop-xl {
+        margin: 0 25px;
+    }
+
+    @include media-laptop-lg {
+        margin: 0 22px;
+    }
+
+    @include media-laptop {
+        margin: 0 18px;
+    }
+
+    @include media-tablet-lg {
+        margin: 0 15px;
+    }
+
+    @include media-tablet {
+        margin: 0 12px;
+    }
+
+    @include media-tablet-sm {
+        margin: 0 10px;
+    }
+}
+
+
+// ─── Article cards ────────────────────────────────────────────────────────────
+
+// Single-column override for cards grid on small screens
+.our-worlds__cards {
+    @include media-tablet-sm {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+}
+
+// User info block (avatar + name/role) inside card header
+.card__user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+    padding-right: 12px;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+
+    @media (max-width: 1700px) {
+        gap: 18px;
+        padding-right: 11px;
+    }
+
+    @media (max-width: 1440px) {
+        gap: 16px;
+        padding-right: 10px;
+    }
+
+    @media (max-width: 1200px) {
+        gap: 14px;
+        padding-right: 9px;
+    }
+
+    @media (max-width: 998px) {
+        gap: 12px;
+        padding-right: 8px;
+    }
+
+    @media (max-width: 768px) {
+        gap: 9px;
+        padding-right: 6px;
+    }
+
+    @media (max-width: 600px) {
+        gap: 10px;
+        padding-right: 5px;
+    }
+}
+
+.card__user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.card__user-name {
+    @include font($size: 1.6rem, $height: 106%, $weight: 400);
+    letter-spacing: -0.03em;
+
+    @media (max-width: 1700px) {
+        @include font($size: 1.45rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 1440px) {
+        @include font($size: 1.3rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 1200px) {
+        @include font($size: 1.15rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 998px) {
+        @include font($size: 1.0rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 768px) {
+        @include font($size: 0.85rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 600px) {
+        @include font($size: 1.3rem, $height: 100%, $weight: 400);
+        letter-spacing: -0.03em;
+    }
+}
+
+.card__user-role {
+    @include font($size: 1.6rem, $height: 106%, $weight: 400);
+    color: rgba(255, 255, 255, 0.5);
+
+    @media (max-width: 1700px) {
+        @include font($size: 1.45rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 1440px) {
+        @include font($size: 1.3rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 1200px) {
+        @include font($size: 1.15rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 998px) {
+        @include font($size: 1.0rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 768px) {
+        @include font($size: 0.85rem, $height: 106%, $weight: 400);
+    }
+
+    @media (max-width: 600px) {
+        @include font($size: 1.3rem, $height: 100%, $weight: 400);
+        letter-spacing: -0.03em;
+    }
+}
+
+.card__avatar {
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+
+    @media (max-width: 1700px) {
+        width: 63px;
+    }
+
+    @media (max-width: 1600px) {
+        width: 60px;
+    }
+
+    @media (max-width: 1440px) {
+        width: 56px;
+    }
+
+    @media (max-width: 1300px) {
+        width: 48px;
+    }
+
+    @media (max-width: 1200px) {
+        width: 44px;
+    }
+
+    @media (max-width: 1100px) {
+        width: 38px;
+    }
+
+    @media (max-width: 998px) {
+        width: 34px;
+    }
+
+    @media (max-width: 800px) {
+        width: 30px;
+    }
+
+    @media (max-width: 768px) {
+        width: 28px;
+    }
+
+    @media (max-width: 600px) {
+        width: 35px;
+    }
+}
+
+// Article card component
+.article__card {
+
+    // Bring card content above pseudo overlays
+    .card__content {
+        z-index: 1;
+    }
+
+    .card__footer {
+        padding-bottom: 60px;
+
+        @media (max-width: 1700px) {
+            padding-bottom: 53px;
+        }
+
+        @media (max-width: 1440px) {
+            padding-bottom: 47px;
+        }
+
+        @media (max-width: 1200px) {
+            padding-bottom: 42px;
+        }
+
+        @media (max-width: 998px) {
+            padding-bottom: 37px;
+        }
+
+        @media (max-width: 768px) {
+            padding-bottom: 28px;
+        }
+
+        @media (max-width: 600px) {
+            padding-bottom: 20px;
+        }
+    }
+
+    .card__footer-title {
+        @extend %font-prim;
+        font-weight: 400;
+        font-size: 30px;
+        line-height: 167%;
+        letter-spacing: -0.03em;
+        color: $color-primary;
+
+        @media (max-width: 1700px) {
+            font-size: 27px;
+        }
+
+        @media (max-width: 1440px) {
+            font-size: 24px;
+        }
+
+        @media (max-width: 1200px) {
+            font-size: 21px;
+        }
+
+        @media (max-width: 998px) {
+            font-size: 18px;
+        }
+
+        @media (max-width: 768px) {
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            font-size: 25px;
+            line-height: 108%;
+        }
+    }
+
+    .card__footer-description {
+        max-width: 457px;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: -0.03em;
+        color: $color-primary;
+
+        @media (max-width: 1700px) {
+            max-width: 404px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 1600px) {
+            max-width: 370px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 1440px) {
+            max-width: 340px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 1200px) {
+            max-width: 285px;
+            font-size: 10px;
+        }
+
+        @media (max-width: 768px) {
+            max-width: 100%;
+            font-size: 9px;
+        }
+
+        @include media-tablet-sm {
+            max-width: 298px;
+            font-size: 13px;
+            line-height: 154%;
+        }
+    }
+
+    // Top vignette (subtle radial dark glow from top)
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        filter: blur(64px);
+        background: radial-gradient(54.62% 100% at 50% 0%, rgba(0, 0, 0, 0) 48.7%, rgba(0, 0, 0, 0.3) 100%);
+        transform: rotate(180deg);
+    }
+
+    // Bottom scrim — ensures text legibility over image
+    &::before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 50%;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 21.33%, rgba(0, 0, 0, 0.5) 76.69%);
+    }
+}

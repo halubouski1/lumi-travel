@@ -29,7 +29,7 @@
 @use 'components/ourWorlds'; //
 @use 'components/philosophy'; //
 @use 'components/technologies'; //
-@use 'components/destinations'; //
+@use 'components/destinations';
 @use 'components/partnership'; //
 @use 'components/catalog-cards-section';
 @use 'components/burger';
@@ -42,3 +42,5 @@
 @use 'pages/directions';
 @use 'pages/serviceTemplate';
 @use 'pages/directionTemplate';
+;
+@use 'pages/article';
