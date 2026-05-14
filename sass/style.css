@@ -6274,36 +6274,6 @@ body {
   top: 21px;
   left: 21px;
 }
-@media (max-width: 1600px) {
-  .burger__logo {
-    top: 18px;
-    left: 18px;
-    font-size: 1.75rem;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 2rem;
-  }
-}
-@media (max-width: 1440px) {
-  .burger__logo {
-    top: 16px;
-    left: 16px;
-    font-size: 1.58rem;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 1.8rem;
-  }
-}
-@media (max-width: 1200px) {
-  .burger__logo {
-    top: 13px;
-    left: 13px;
-    font-size: 1.31rem;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 1.5rem;
-  }
-}
 @media (max-width: 768px) {
   .burger__logo {
     display: inline-block;

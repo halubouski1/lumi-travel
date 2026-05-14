@@ -139,23 +139,6 @@
   top: 21px;
   left: 21px;
 
-  @include media-laptop-xl {
-    top: 18px;
-    left: 18px;
-    @include font($size: 1.75rem, $height: 2rem, $weight: 400);
-  }
-
-  @include media-laptop-lg {
-    top: 16px;
-    left: 16px;
-    @include font($size: 1.58rem, $height: 1.8rem, $weight: 400);
-  }
-
-  @include media-laptop {
-    top: 13px;
-    left: 13px;
-    @include font($size: 1.31rem, $height: 1.5rem, $weight: 400);
-  }
 
   @include media-tablet {
     display: inline-block;
