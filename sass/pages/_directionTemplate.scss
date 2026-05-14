@@ -1,0 +1,1026 @@
+@use '../abstract/index' as *;
+
+.direction-template {
+    .hero__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        padding-top: 110px;
+
+        .button {
+            margin-top: 70px;
+        }
+
+        @include media-laptop-xl {
+            padding-top: 91px;
+
+            .button {
+                margin-top: 58px;
+            }
+        }
+
+        @include media-laptop-lg {
+            padding-top: 84px;
+
+            .button {
+                margin-top: 52px;
+            }
+        }
+
+        @include media-laptop {
+            padding-top: 68px;
+
+            .button {
+                margin-top: 44px;
+            }
+        }
+
+        @include media-tablet {
+            padding: 155px 20px 50px;
+            justify-content: flex-start;
+
+            .button {
+                margin-top: 22px;
+            }
+        }
+
+        .hero__content-scale {
+            display: none;
+
+            @include media-tablet {
+                display: flex;
+                flex-grow: 1;
+                margin-top: 40px;
+                overflow: hidden;
+                align-items: flex-end;
+            }
+
+
+        }
+    }
+
+    .hero__video-block {
+        @include media-tablet-lg {
+            height: 110%;
+            bottom: -5%;
+        }
+    }
+
+    .hero__title {
+        position: static;
+        transform: translate(0);
+        max-width: 100%;
+
+        @media (max-width: 388px) {
+            @include font($size: 5.5rem, $height: 5.7rem, $weight: 400);
+        }
+    }
+
+    .hero__description {
+        margin: 0;
+        margin-top: 25px;
+        max-width: 432px;
+        text-align: center;
+
+        @include media-laptop-xl {
+            max-width: 340px;
+            margin-top: 20px;
+        }
+
+        @include media-laptop-lg {
+            max-width: 320px;
+            margin-top: 18px;
+        }
+
+        @include media-laptop {
+            max-width: 300px;
+            margin-top: 15px;
+        }
+
+        @include media-tablet {
+            max-width: 328px;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 388px) {
+            @include font($size: 1.3rem, $height: 1.5rem, $weight: 400);
+            max-width: 274px;
+        }
+    }
+
+
+
+    .hero__side {
+        @include media-tablet {
+            display: none;
+        }
+    }
+
+    .worlds {
+
+
+        .section {
+            &__title {
+                max-width: 664px;
+
+                @include media-laptop-xl {
+                    max-width: 480px;
+                }
+
+                @include media-laptop-lg {
+                    max-width: 490px
+                }
+
+                @include media-laptop {
+                    max-width: 390px
+                }
+
+                @include media-tablet-sm {
+                    max-width: 360px
+                }
+
+                @media (max-width: 384px) {
+                    @include font($size: 3.55rem, $height: 3.55rem, $weight: 400);
+                    max-width: 334px;
+                }
+            }
+
+            &__subtitle {
+                margin-top: 0;
+            }
+
+            &__subtitle-logo {
+                @include font($size: 3.4rem, $height: 3.9rem, $weight: 500);
+                color: $color-secondary;
+                @extend %font-esh;
+
+                @include media-laptop-xl {
+                    @include font($size: 3.1rem, $height: 3.5rem, $weight: 500);
+                }
+
+                @include media-laptop-lg {
+                    @include font($size: 2.7rem, $height: 3.2rem, $weight: 500);
+                }
+
+                @include media-laptop {
+                    @include font($size: 2.2rem, $height: 2.8rem, $weight: 500);
+                }
+            }
+
+
+        }
+    }
+
+    .why {
+        display: flex;
+        align-items: stretch;
+        width: calc(100% - 100px);
+        max-width: 1658px;
+        margin: 0 0 0 50px;
+        padding: 0;
+        padding-bottom: 100px;
+
+        @include media-laptop-xl {
+            width: calc(100% - 80px);
+            margin-left: 40px;
+            padding-bottom: 80px;
+            max-width: 1380px;
+        }
+
+        @include media-laptop-xl {
+            width: calc(100% - 80px);
+            margin-left: 40px;
+            padding-bottom: 80px;
+            max-width: 1380px;
+        }
+
+        @include media-laptop-lg {
+            width: calc(100% - 64px);
+            margin-left: 32px;
+            padding-bottom: 70px;
+            max-width: 1242px;
+        }
+
+        @include media-laptop {
+            width: calc(100% - 48px);
+            margin-left: 24px;
+            padding-bottom: 60px;
+            max-width: 1036px;
+        }
+
+        @include media-tablet-lg {
+            margin: 0 20px;
+            padding-bottom: 0px;
+            flex-direction: column;
+            width: auto;
+            gap: 34px;
+        }
+
+
+
+        &__card {
+            flex: 1 1 0;
+            display: flex;
+            justify-content: flex-start;
+            padding: 0;
+            min-width: 0;
+
+
+            &:not(:last-child) {
+                border-right: 0.5px solid transparent;
+                border-image: repeating-linear-gradient(to bottom,
+                        $color-secondary 0 3px,
+                        transparent 3px 6px) 1;
+            }
+
+            @include media-tablet-lg {
+                padding-bottom: 20px;
+                border-right: none !important;
+                border-bottom: 0.5px solid transparent !important;
+                border-image: repeating-linear-gradient(to right,
+                        $color-secondary 0 3px,
+                        transparent 3px 6px) 1 !important;
+
+            }
+
+            &-title {
+                @include font($size: 4rem, $height: 4rem, $weight: 400);
+                @extend %font-forum;
+                max-width: 330px;
+
+                @include media-laptop-xl {
+                    @include font($size: 3.3rem, $height: 3.3rem, $weight: 400);
+                    max-width: 290px;
+                }
+
+                @include media-laptop-lg {
+                    @include font($size: 3rem, $height: 3rem, $weight: 400);
+                    max-width: 250px;
+                }
+
+                @include media-laptop {
+                    @include font($size: 2.5rem, $height: 2.5rem, $weight: 400);
+                    max-width: 220px;
+                }
+
+                @include media-tablet-lg {
+                    @include font($size: 2.7rem, $height: 2.9rem, $weight: 400);
+                    max-width: 240px;
+                }
+
+
+            }
+
+            &-description {
+                @include font($size: 1.6rem, $height: 2.4rem, $weight: 500);
+                margin-top: 26px;
+
+                @include media-laptop-xl {
+                    @include font($size: 1.33rem, $height: 2rem, $weight: 500);
+                    margin-top: 20px;
+                }
+
+                @include media-laptop-lg {
+                    @include font($size: 1.2rem, $height: 1.8rem, $weight: 500);
+                    margin-top: 16px;
+                }
+
+                @include media-laptop {
+                    @include font($size: 1rem, $height: 1.5rem, $weight: 500);
+                    margin-top: 14px;
+                }
+
+                @include media-tablet-lg {
+                    @include font($size: 1.4rem, $height: 2.1rem, $weight: 500);
+                    margin-top: 20px;
+                }
+
+
+            }
+
+            &-content {
+                aspect-ratio: 439 / 494;
+                width: 439px;
+                max-width: 439px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                min-width: 0;
+
+
+
+                @include media-laptop-xl {
+                    width: 366px;
+                    max-width: 366px;
+                }
+
+                @include media-laptop-lg {
+                    width: 330px;
+                    max-width: 330px;
+                }
+
+                @include media-laptop {
+                    width: 274px;
+                    max-width: 274px;
+                }
+
+
+
+                @include media-tablet-lg {
+                    aspect-ratio: auto;
+                }
+
+                @include media-tablet-sm {
+                    max-width: none;
+                    width: 100%;
+                }
+
+                img {
+                    width: 20px;
+
+                    @include media-laptop-xl {
+                        width: 17px;
+                    }
+
+                    @include media-laptop-lg {
+                        width: 15px;
+                    }
+
+                    @include media-laptop {
+                        width: 13px;
+                    }
+
+                    @include media-tablet-lg {
+                        width: 20px;
+                        margin-bottom: 74px;
+                        margin-left: 4px;
+                    }
+
+                }
+            }
+
+
+
+            &1 {
+                flex: 1 1 524px;
+                justify-content: flex-start;
+
+                @include media-tablet-lg {
+                    flex: 0 1 auto;
+                }
+            }
+
+            &2 {
+                justify-content: center;
+                flex: 1 1 610px;
+
+                @include media-tablet-lg {
+                    flex: 0 1 auto;
+                    justify-content: flex-start;
+                }
+            }
+
+            &3 {
+                justify-content: flex-end;
+                flex: 1 1 524px;
+
+                @include media-tablet-lg {
+                    flex: 0 1 auto;
+                    justify-content: flex-start;
+                }
+
+                .why__card-title {
+                    max-width: 214px;
+
+                    @include media-laptop-xl {
+                        max-width: 180px;
+                    }
+
+                    @include media-laptop-lg {
+                        max-width: 162px;
+                    }
+
+                    @include media-laptop {
+                        max-width: 134px;
+                    }
+
+                    @include media-tablet-lg {
+                        max-width: 180px;
+                    }
+                }
+
+            }
+
+
+
+        }
+    }
+
+    .hotels {
+        width: 100%;
+        height: 1250px;
+        position: relative;
+
+        @include media-laptop-xl {
+            height: 1040px;
+        }
+
+        @include media-laptop-lg {
+            height: 937px;
+        }
+
+        @include media-laptop {
+            height: 780px;
+        }
+
+        @include media-tablet-lg {
+            height: 1000px;
+        }
+
+        @media (max-width: 370px) {
+            height: 980px;
+        }
+
+
+        &__bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        &__content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            padding: 70px 95px;
+            box-sizing: border-box;
+            color: white;
+
+            @include media-laptop-xl {
+                padding: 60px 80px;
+            }
+
+            @include media-laptop-lg {
+                padding: 52px 70px;
+            }
+
+            @include media-laptop {
+                padding: 44px 60px;
+            }
+
+            @include media-tablet-lg {
+                padding: 40px 20px 75px;
+            }
+
+
+        }
+
+        &__label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            @include font($size: 1.5rem, $height: 1.5rem, $weight: 500);
+            margin-bottom: 65px;
+
+            &-image {
+                opacity: 0.5;
+                width: 20px;
+                height: 20px;
+            }
+
+            span {
+                padding-top: 3px;
+                opacity: 0.5;
+            }
+
+            @include media-laptop-xl {
+                @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+                margin-bottom: 54px;
+
+                &-image {
+                    width: 18px;
+                    height: 18px;
+                }
+
+                @include media-laptop-lg {
+                    @include font($size: 1.3rem, $height: 1.3rem, $weight: 500);
+                    margin-bottom: 49px;
+
+                    &-image {
+                        width: 16px;
+                        height: 16px;
+                    }
+
+                    span {
+                        padding-top: 2px;
+                    }
+                }
+
+                @include media-laptop {
+                    @include font($size: 1.2rem, $height: 1.2rem, $weight: 500);
+                    margin-bottom: 40px;
+
+                    &-image {
+                        width: 14px;
+                        height: 14px;
+                    }
+
+
+                }
+
+                @include media-tablet-lg {
+                    margin-bottom: 50px;
+                }
+            }
+        }
+
+        &__title {
+
+            @include font($size: 6rem, $height: 6rem, $weight: 400);
+            margin-bottom: 27px;
+
+
+
+            @include media-laptop-xl {
+
+                @include font($size: 5rem, $height: 5rem, $weight: 400);
+            }
+
+            @include media-laptop-lg {
+
+                @include font($size: 4.5rem, $height: 4.5rem, $weight: 400);
+            }
+
+            @include media-laptop {
+
+                @include font($size: 3.9rem, $height: 3.9rem, $weight: 400);
+            }
+
+            @include media-tablet-lg {
+                @include font($size: 3.8rem, $height: 3.8rem, $weight: 400);
+                max-width: 250px;
+                text-align: center;
+                margin-bottom: 24px;
+            }
+        }
+
+        &__subtitle {
+            @include font($size: 1.6rem, $height: 2.4rem, $weight: 400);
+
+
+            @include media-laptop-xl {
+                @include font($size: 1.3rem, $height: 2rem, $weight: 400);
+
+            }
+
+            @include media-laptop-lg {
+                @include font($size: 1.2rem, $height: 1.8rem, $weight: 400);
+
+            }
+
+            @include media-laptop {
+                @include font($size: 1rem, $height: 1.5rem, $weight: 400);
+
+            }
+
+            @include media-tablet-lg {
+                @include font($size: 1.4rem, $height: 1.4rem, $weight: 400);
+                margin-bottom: 50px;
+
+            }
+        }
+
+        .slider {
+            width: 100%;
+            max-width: 100%;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+
+            @include media-laptop-xl {
+                gap: 24px;
+            }
+
+            @include media-laptop-lg {
+                gap: 22px;
+            }
+
+            @include media-laptop {
+                gap: 18px;
+            }
+
+            @include media-tablet-lg {
+                max-width: 370px;
+                flex-direction: column-reverse;
+                gap: 30px;
+            }
+
+            &__layout {
+                width: 100%;
+                overflow: hidden;
+            }
+
+            &__controls {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-end;
+                gap: 24px;
+
+                @include media-tablet-lg {
+                    justify-content: center;
+                }
+            }
+
+            &__pagination {
+                position: relative;
+                // flex: 1 1 auto;
+                max-width: 250px;
+                height: 6px;
+                border-radius: 999px;
+                overflow: hidden;
+                background-color: rgba($color-white, 0.2);
+
+                @include media-laptop-xl {
+                    max-width: 208px;
+                    height: 5px;
+                }
+
+                @include media-laptop-lg {
+                    max-width: 188px;
+                }
+
+                @include media-laptop {
+                    max-width: 156px;
+                    height: 4px;
+                }
+
+                @include media-tablet-lg {
+                    display: none;
+                }
+
+                .swiper-pagination-progressbar-fill {
+                    background-color: rgba($color-white, 0.8);
+                    border-radius: 999px;
+                }
+            }
+
+            &__buttons {
+                display: flex;
+                gap: 10px;
+                flex-shrink: 0;
+
+                @include media-tablet-lg {
+                    .slider-button {
+
+                        width: 50px;
+                        height: 50px;
+
+                        img {
+                            width: 11px;
+                            height: 11px;
+                        }
+                    }
+
+
+                }
+            }
+
+            &__slide {
+                display: flex;
+                flex-direction: column;
+                background-color: #fff;
+                border-radius: 5px;
+                width: 562px;
+                height: 750px;
+                padding: 20px 18px 40px;
+                color: $color-text-primary;
+
+                @include media-laptop-xl {
+                    width: 470px;
+                    height: 625px;
+                    padding: 17px 15px 34px;
+                }
+
+                @include media-laptop-lg {
+                    width: 420px;
+                    height: 560px;
+                    padding: 15px 14px 30px;
+                }
+
+                @include media-laptop {
+                    width: 350px;
+                    height: 470px;
+                    padding: 13px 11px 26px;
+                }
+
+                @include media-tablet-lg {
+                    padding: 10px 10px 40px;
+                    aspect-ratio: 320 / 541;
+                    height: 100%;
+                }
+
+                &-label {
+                    padding: 11px 13px;
+                    color: rgba(173, 173, 172, 1);
+                    background-color: #fff;
+                    border-radius: 5px;
+                    @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+                    position: absolute;
+                    top: 34px;
+                    right: 30px;
+
+                    @include media-laptop-xl {
+                        padding: 9px 11px;
+                        top: 31px;
+                        right: 27px;
+                        @include font($size: 1.16rem, $height: 1.16rem, $weight: 500);
+                    }
+
+                    @include media-laptop-lg {
+                        padding: 8px 10px;
+                        top: 29px;
+                        right: 26px;
+                        @include font($size: 1.05rem, $height: 1.05rem, $weight: 500);
+                    }
+
+                    @include media-laptop {
+                        padding: 7px 8px;
+                        top: 26px;
+                        right: 23px;
+                        @include font($size: 0.875rem, $height: 0.875rem, $weight: 500);
+                    }
+
+                    @include media-tablet-lg {
+                        padding: 8px 10px;
+                        top: 15px;
+                        right: 16px;
+                        @include font($size: 0.95rem, $height: 0.95rem, $weight: 500);
+                    }
+                }
+
+
+
+                &-img {
+                    width: 100%;
+                    border-radius: 5px;
+
+                    @include media-laptop-xl {
+                        // max-height: 250px;
+                    }
+                }
+
+                &-title {
+                    @include font($size: 4rem, $height: 4rem, $weight: 400);
+                    @extend %font-forum;
+                    margin-top: 30px;
+
+                    @include media-laptop-xl {
+                        @include font($size: 3.3rem, $height: 3.3rem, $weight: 400);
+                        margin-top: 25px;
+                    }
+
+                    @include media-laptop-lg {
+                        @include font($size: 3rem, $height: 3rem, $weight: 400);
+                        margin-top: 22px;
+                    }
+
+                    @include media-laptop {
+                        @include font($size: 2.5rem, $height: 2.5rem, $weight: 400);
+                        margin-top: 19px;
+                    }
+
+                    @include media-tablet-lg {
+                        @include font($size: 2.7rem, $height: 2.7rem, $weight: 400);
+                        margin-top: 20px;
+                        max-width: 240px;
+                    }
+                }
+
+                &-description {
+                    @include font($size: 1.4rem, $height: 2rem, $weight: 400);
+                    margin-top: 20px;
+                    max-width: 90%;
+
+                    @include media-laptop-xl {
+                        @include font($size: 1.16rem, $height: 1.6rem, $weight: 400);
+                        margin-top: 17px;
+                    }
+
+                    @include media-laptop-lg {
+                        @include font($size: 1.05rem, $height: 1.5rem, $weight: 400);
+                        margin-top: 15px;
+                    }
+
+                    @include media-laptop {
+                        @include font($size: 0.875rem, $height: 1.25rem, $weight: 400);
+                        margin-top: 13px;
+                    }
+
+                    @include media-tablet-lg {
+                        @include font($size: 1.4rem, $height: 2.1rem, $weight: 400);
+                        margin-top: 20px;
+                        max-width: none;
+                    }
+                }
+
+                &-button {
+                    color: white;
+                    background-color: $color-secondary;
+                    width: 100%;
+                    margin-top: auto;
+                    height: 67px;
+                    @include font($size: 1.8rem, $height: 1.8rem, $weight: 500);
+
+                    div {
+                        background-color: white;
+                        width: 54px;
+                        height: 54px;
+                    }
+
+                    img {
+                        width: 14px;
+                    }
+
+                    @include media-laptop-xl {
+                        height: 56px;
+                        @include font($size: 1.5rem, $height: 1.5rem, $weight: 500);
+
+                        div {
+                            width: 45px;
+                            height: 45px;
+                        }
+
+                        img {
+                            width: 12px;
+                        }
+                    }
+
+                    @include media-laptop-lg {
+                        height: 50px;
+                        @include font($size: 1.4rem, $height: 1.4rem, $weight: 500);
+
+                        div {
+                            width: 41px;
+                            height: 41px;
+                        }
+
+                        img {
+                            width: 11px;
+                        }
+                    }
+
+                    @include media-laptop {
+                        height: 42px;
+                        @include font($size: 1.1rem, $height: 1.1rem, $weight: 500);
+
+                        div {
+                            width: 34px;
+                            height: 34px;
+                        }
+
+                        img {
+                            width: 9px;
+                        }
+                    }
+
+                    @include media-tablet-lg {
+                        margin-top: auto;
+                        height: 50px;
+                        @include font($size: 1.4rem, $height: 2.1rem, $weight: 500);
+
+                        div {
+                            width: 41px;
+                            height: 41px;
+                        }
+
+                        img {
+                            width: 11px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .experience {
+        .section {
+            &__title {
+                max-width: 600px;
+
+                @include media-laptop-xl {
+                    max-width: 490px;
+                }
+
+                @include media-laptop-lg {
+                    max-width: 390px
+                }
+
+                @include media-laptop {
+                    max-width: 360px
+                }
+
+                @include media-tablet-sm {
+                    max-width: 360px
+                }
+
+                @media (max-width: 384px) {
+                    @include font($size: 3.55rem, $height: 3.55rem, $weight: 400);
+                    max-width: 350px;
+                }
+            }
+
+            &__subtitle-logo {
+                @include font($size: 3.5rem, $height: 3.9rem, $weight: 500);
+                color: $color-secondary;
+                @extend %font-esh;
+
+                @include media-laptop-xl {
+                    @include font($size: 3.1rem, $height: 3.5rem, $weight: 500);
+                }
+
+                @include media-laptop-lg {
+                    @include font($size: 2.62rem, $height: 3.2rem, $weight: 500);
+                }
+
+                @include media-laptop {
+                    @include font($size: 2.2rem, $height: 2.8rem, $weight: 500);
+                }
+            }
+
+            &__subtitle-text {
+                color: $color-text-primary;
+                @include font($size: 1.6rem, $height: 2.4rem, $weight: 400);
+
+                @include media-laptop-xl {
+                    @include font($size: 1.4rem, $height: 2.1rem, $weight: 400);
+                }
+
+                @include media-laptop-lg {
+                    @include font($size: 1.2rem, $height: 1.8rem, $weight: 400);
+                }
+
+                @include media-laptop {
+                    @include font($size: 1rem, $height: 1.5rem, $weight: 400);
+                }
+            }
+        }
+
+        .card {
+
+            &__footer {
+                padding: 0 20px 60px;
+
+                @include media-laptop-xl {
+                    padding: 0 17px 50px;
+                }
+
+                @include media-laptop-lg {
+                    padding: 0 15px 45px;
+                }
+
+                @include media-laptop {
+                    padding: 0 12px 37px;
+                }
+
+                @include media-tablet-lg {
+                    padding: 0 10px 20px;
+                }
+
+                &-description {
+                    max-width: 457px;
+
+                    @include media-laptop-xl {
+                        max-width: 370px;
+                    }
+
+                    @include media-laptop-lg {
+                        max-width: 342px;
+                    }
+
+                    @include media-laptop {
+                        max-width: 290px;
+                    }
+
+                    @include media-tablet-lg {
+                        max-width: none;
+                    }
+                }
+            }
+        }
+    }
+
+
+
+
+
+}
