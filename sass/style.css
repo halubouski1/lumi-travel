@@ -425,7 +425,7 @@ p {
   font-family: "HelveticaNeueCyr", Arial, sans-serif;
 }
 
-.article__title, .direction-template .why__card-title, .direction-template .hotels .slider__slide-title, .directions__card-title, .concierge .concierge-months__events li, .not-found__code span, .about .network__feature-text, .partnership__usp-title, .destinations__direction, .technologies__description p:nth-child(1), .philosophy__label, .card__label > div span:nth-child(1), .card__footer-title, .hero__title {
+.article__title, .direction-template .why__card-title, .direction-template .hotels .slider__slide-title, .directions__card-title, .concierge .concierge-months__events li, .not-found__code span, .about .network__feature-text, .partnership__usp-title, .destinations__direction, .technologies__description p:nth-child(1), .philosophy__label, .card__label > div span:nth-child(1), .card__footer-title, .hero__title, #preloader p {
   font-family: "Forum", "HelveticaNeueCyr", Arial, sans-serif;
 }
 
@@ -1278,52 +1278,30 @@ body {
   height: 100vh;
   height: 100dvh;
   opacity: 1;
-  visibility: visible;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
   background-color: #F4EFE8;
   overflow: hidden;
   cursor: progress;
+  display: flex;
   flex-direction: column;
-  gap: 12px;
-}
-
-#preloader::before {
-  content: "";
-  position: absolute;
-  width: min(70vw, 420px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(65, 52, 33, 0.14) 0%, rgba(65, 52, 33, 0) 72%);
-  filter: blur(8px);
-}
-
-#preloader.is-hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
+  gap: 20px;
 }
 
 .loader {
   position: relative;
-  width: 170px;
-  height: 170px;
+  width: 150px;
+  height: 150px;
 }
 
-#preloader img {
+#preloader p {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 52px;
-  z-index: 3;
-}
-
-.loader__orbit {
-  position: absolute;
-  inset: 22%;
-  border-radius: 50%;
-  border: 1px dashed rgba(65, 52, 33, 0.35);
-  animation: rotate-reverse 6s linear infinite;
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2.5rem;
+  color: #413421;
 }
 
 .loader:before,
@@ -1332,45 +1310,12 @@ body {
   border-radius: 50%;
   position: absolute;
   inset: 0;
-  box-shadow: 0 0 16px 2px rgba(65, 52, 33, 0.14) inset;
+  box-shadow: 0 0 10px 2px rgba(188, 188, 188, 0.3) inset;
 }
 
 .loader:after {
-  inset: 5%;
-  box-shadow: 0 0 0 1px rgba(65, 52, 33, 0.14) inset;
-  border: 2px solid transparent;
-  border-top-color: rgba(65, 52, 33, 0.55);
-  border-right-color: rgba(65, 52, 33, 0.55);
-  animation: rotate 1.8s linear infinite;
-}
-
-.loader::before {
-  background: conic-gradient(from 90deg, rgba(65, 52, 33, 0.04), rgba(65, 52, 33, 0.42), rgba(65, 52, 33, 0.04));
-  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 0);
-  mask: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 0);
-  animation: rotate 2.6s linear infinite;
-}
-
-.preloader__title,
-.preloader__subtitle {
-  margin: 0;
-  position: relative;
-  z-index: 2;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #413421;
-}
-
-.preloader__title {
-  font-family: "Lato", sans-serif;
-  font-size: 1.4rem;
-  font-weight: 700;
-}
-
-.preloader__subtitle {
-  font-family: "Lato", sans-serif;
-  font-size: 1.1rem;
-  opacity: 0.65;
+  box-shadow: 0 2px 0 #413421 inset;
+  animation: rotate 2s linear infinite;
 }
 
 @keyframes rotate {
@@ -1379,14 +1324,6 @@ body {
   }
   100% {
     transform: rotate(360deg);
-  }
-}
-@keyframes rotate-reverse {
-  0% {
-    transform: rotate(360deg);
-  }
-  100% {
-    transform: rotate(0deg);
   }
 }
 .filters {
