@@ -10,6 +10,7 @@ if (clientsSection && window.Swiper) {
         new Swiper(sliderElement, {
             slidesPerView: 1.4,
             spaceBetween: 10,
+            slidesOffsetAfter: 18,
             speed: 500,
             slidesPerGroup: 1,
             navigation: {
@@ -42,14 +43,17 @@ if (clientsSection && window.Swiper) {
                 1201: {
                     slidesPerView: 2.6,
                     spaceBetween: 24,
+                    slidesOffsetAfter: 24,
                 },
                 1441: {
                     slidesPerView: 2.6,
                     spaceBetween: 28,
+                    slidesOffsetAfter: 25,
                 },
                 1601: {
                     slidesPerView: 2.6,
                     spaceBetween: 33,
+                    slidesOffsetAfter: 30,
                 },
             },
         });

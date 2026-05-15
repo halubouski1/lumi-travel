@@ -41,6 +41,12 @@
         @extend %font-prim;
         max-width: 1600px;
 
+        @media (max-width: 1800px) {
+            @include font($size: 9.4rem, $height: 9.4rem, $weight: 400);
+            max-width: 1500px;
+
+        }
+
         @include media-laptop-xl {
             @include font($size: 8.3rem, $height: 8.3rem, $weight: 400);
             max-width: 1330px;
@@ -51,12 +57,18 @@
             max-width: 1200px;
         }
 
+        @media (max-width: 1300px) {
+            @include font($size: 6.8rem, $height: 6.8rem, $weight: 400);
+            max-width: 1080px;
+        }
+
         @include media-laptop {
             @include font($size: 6.2rem, $height: 6.2rem, $weight: 400);
             max-width: 1000px;
         }
 
-        @include media-tablet-lg {
+
+        @media (max-width: 1030px) {
             @include font($size: 4.2rem, $height: 4.2rem, $weight: 400);
             max-width: 80%;
         }

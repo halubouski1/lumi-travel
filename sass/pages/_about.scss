@@ -686,6 +686,24 @@
                 max-height: 100vh;
             }
 
+            &::after {
+                position: absolute;
+                content: '';
+                top: 17%;
+                right: 3.5%;
+                width: 64%;
+                max-width: 1600px;
+                aspect-ratio: 1236 / 730;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+
+                filter: blur(200px);
+
+                @include media-tablet-lg {
+                    content: none;
+                }
+
+            }
+
         }
 
         &__bg {
@@ -703,6 +721,8 @@
             @include media-tablet-lg {
                 display: none;
             }
+
+
         }
 
         &__content {

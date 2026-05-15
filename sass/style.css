@@ -624,8 +624,8 @@ body {
 @media (max-width: 1600px) {
   .burger-button {
     gap: 3px;
-    width: 31px;
-    height: 31px;
+    width: 32px;
+    height: 32px;
     border-radius: 3px;
   }
 }
@@ -640,8 +640,8 @@ body {
 @media (max-width: 1200px) {
   .burger-button {
     gap: 2px;
-    width: 25px;
-    height: 25px;
+    width: 26px;
+    height: 26px;
     border-radius: 3px;
   }
 }
@@ -2978,7 +2978,7 @@ body {
   width: 100%;
   height: 28%;
   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
-  filter: blur(200px);
+  filter: blur(100px);
 }
 
 .card__image {
@@ -7220,6 +7220,22 @@ body {
     max-height: 100vh;
   }
 }
+.about .partners.hero::after {
+  position: absolute;
+  content: "";
+  top: 17%;
+  right: 3.5%;
+  width: 64%;
+  max-width: 1600px;
+  aspect-ratio: 1236/730;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.5) 100%);
+  filter: blur(200px);
+}
+@media (max-width: 992px) {
+  .about .partners.hero::after {
+    content: none;
+  }
+}
 .about .partners__bg {
   position: absolute;
   z-index: 2;
@@ -9769,6 +9785,15 @@ body {
   line-height: 10rem;
   max-width: 1600px;
 }
+@media (max-width: 1800px) {
+  .directions .hero__title {
+    font-size: 9.4rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 9.4rem;
+    max-width: 1500px;
+  }
+}
 @media (max-width: 1600px) {
   .directions .hero__title {
     font-size: 8.3rem;
@@ -9787,6 +9812,15 @@ body {
     max-width: 1200px;
   }
 }
+@media (max-width: 1300px) {
+  .directions .hero__title {
+    font-size: 6.8rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 6.8rem;
+    max-width: 1080px;
+  }
+}
 @media (max-width: 1200px) {
   .directions .hero__title {
     font-size: 6.2rem;
@@ -9796,7 +9830,7 @@ body {
     max-width: 1000px;
   }
 }
-@media (max-width: 992px) {
+@media (max-width: 1030px) {
   .directions .hero__title {
     font-size: 4.2rem;
     font-style: normal;
