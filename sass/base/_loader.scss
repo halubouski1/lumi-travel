@@ -1,3 +1,5 @@
+@use '../abstract/index' as *;
+
 #preloader {
   position: fixed;
   top: 0;
@@ -12,7 +14,7 @@
   opacity: 1;
   visibility: visible;
   transition: opacity 0.6s ease, visibility 0.6s ease;
-  background-color: #000;
+  background-color: $color-primary;
   overflow: hidden;
   cursor: progress;
   flex-direction: column;
@@ -25,7 +27,7 @@
   width: min(70vw, 420px);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(1, 76, 252, 0.22) 0%, rgba(1, 76, 252, 0) 70%);
+  background: radial-gradient(circle, rgba($color-secondary, 0.14) 0%, rgba($color-secondary, 0) 72%);
   filter: blur(8px);
 }
 
@@ -54,7 +56,7 @@
   position: absolute;
   inset: 22%;
   border-radius: 50%;
-  border: 1px dashed rgba(255, 255, 255, 0.45);
+  border: 1px dashed rgba($color-secondary, 0.35);
   animation: rotate-reverse 6s linear infinite;
 }
 
@@ -64,20 +66,20 @@
   border-radius: 50%;
   position: absolute;
   inset: 0;
-  box-shadow: 0 0 16px 2px rgba(188, 188, 188, 0.3) inset;
+  box-shadow: 0 0 16px 2px rgba($color-secondary, 0.14) inset;
 }
 
 .loader:after {
   inset: 5%;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+  box-shadow: 0 0 0 1px rgba($color-secondary, 0.14) inset;
   border: 2px solid transparent;
-  border-top-color: #014cfc;
-  border-right-color: #014cfc;
+  border-top-color: rgba($color-secondary, 0.55);
+  border-right-color: rgba($color-secondary, 0.55);
   animation: rotate 1.8s linear infinite;
 }
 
 .loader::before {
-  background: conic-gradient(from 90deg, rgba(255, 255, 255, 0.04), rgba(1, 76, 252, 0.7), rgba(255, 255, 255, 0.04));
+  background: conic-gradient(from 90deg, rgba($color-secondary, 0.04), rgba($color-secondary, 0.42), rgba($color-secondary, 0.04));
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 0);
   mask: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 0);
   animation: rotate 2.6s linear infinite;
@@ -90,7 +92,7 @@
   z-index: 2;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #fff;
+  color: $color-secondary;
 }
 
 .preloader__title {
@@ -102,7 +104,7 @@
 .preloader__subtitle {
   font-family: 'Lato', sans-serif;
   font-size: 1.1rem;
-  opacity: 0.75;
+  opacity: 0.65;
 }
 
 @keyframes rotate {
