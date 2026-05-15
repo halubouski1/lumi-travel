@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./../sass/style.css" />
+    <link rel="stylesheet" href="./../fonts/stylesheet.css" />
+    <link rel="stylesheet" href="./../libs/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css" />
+    <link rel="icon" href="./../assets/icons/favicon.png" />
+    <title>LUMI</title>
+    <script>
+        document.documentElement.style.setProperty('--fixed-vh', `${window.innerHeight}px`);
+    </script>
+</head>
+
+<body>
+    <div id="preloader" aria-hidden="true">
+        <p>LUMI CLUB</p>
+        <span class="loader"></span>
+    </div>
+
+    <div class="burger" id="main-burger-menu" aria-hidden="true">
+        <div class="burger__panel">
+            <button class="burger__cross" type="button" aria-label="Close menu">
+                <img src="./../assets/icons/cross.svg" alt="" />
+            </button>
+
+            <a href="./index.html" class="burger__logo">LUMI CLUB</a>
+
+
+
+
+            <nav class="burger__navigation" aria-label="Main menu">
+                <ul class="burger__list">
+                    <li class="burger__item"><a href="./index.html">Main</a></li>
+                    <li class="burger__item"><a href="./pages/about.html">About Lumi</a></li>
+                    <li class="burger__item"><a href="#">Services</a></li>
+                    <li class="burger__item"><a href="#concierge-destinations">Travel destinations</a></li>
+                </ul>
+                <ul class="burger__list">
+                    <li class="burger__item"><a href="#">Concierge-service</a></li>
+                    <li class="burger__item"><a href="./pages/news.html">News &amp; Insights</a></li>
+                    <li class="burger__item"><a href="./pages/contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
+
+
+            <div class="burger__footer">
+                <div class="burger__contacts">
+                    <span>e-mail</span>
+                    <a href="mailto:Support@PneumaFit.com">Support@PneumaFit.com</a>
+                </div>
+                <img src="./../assets/footer-logo.png" alt="LUMI CLUB" class="burger__background" />
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <button class="burger-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+
+        <p class="header__title">LUMI CLUB</p>
+
+        <button class="button button_sm header__button">
+            <p>Start Your Journey</p>
+            <div>
+                <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
+            </div>
+        </button>
+
+    </header>
+
+    <main>
+        <div class="service-template">
+            <div class="hero fade-in">
+                <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto" autoplay>
+                    <source src="./../assets/video/contacts1-web.mp4" type="video/mp4" media="(min-width: 1000px)" />
+                    <source src="./../assets/video/contacts1-mob.mp4" type="video/mp4" media="(max-width: 999px)" />
+                </video>
+                <div class="hero__content">
+                    <p class="hero__title">LUXURY TRAVEL</p>
+                    <p class="hero__description">
+                        Customized routes tailored to your preferences. No templates — only a unique experience
+                        available to
+                        a select few
+                    </p>
+                    <div class="hero__content-scale">
+
+                        <img src="./../assets/icons/scale.png" alt="">
+                    </div>
+                    <button class="button">
+                        <p>Request a quote</p>
+                        <div>
+                            <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
+                        </div>
+                    </button>
+
+
+                </div>
+
+
+                <div class="hero__side">
+                    <img src="./../assets/icons/scale.png" alt="" class="hero__scale">
+
+                    <button class="hero__btn hero__btn-web" type="button">
+                        <img src="./../assets/icons/scroll.svg" alt="">
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section philosophy">
+            <div class="section__header">
+
+                <p class="section__label">
+                    <img src="./../assets/icons/planet.svg" alt="" class="section__label-image">
+                    <span>Our Philosophy</span>
+                </p>
+                <div class="section__title-block">
+
+                    <p class="section__title">
+                        <span>Savor the world’s finest flavors </span>
+                        <span class="secondary">through exclusive kitchen access</span>
+                    </p>
+                </div>
+            </div>
+            <div class="hero philosophy__hero fade-in">
+                <video class="hero__video-block" muted="" loop="" playsinline="" preload="auto" autoplay="">
+                    <source src="./../assets/video/contacts2-web.mp4" type="video/mp4" media="(min-width: 1000px)" />
+                    <source src="./../assets/video/contacts2-mob.mp4" type="video/mp4" media="(max-width: 999px)" />
+                </video>
+                <div class="hero__content">
+                    <div class="philosophy__label">
+                        <div class="philosophy__label-web">
+
+                            <p><img src="./../assets/icons/star-dark.svg" alt="">True luxury is the profound</p>
+                            <p>connection to the essence</p>
+                            <p>of a destination.</p>
+                        </div>
+                        <div class="philosophy__label-mob">
+                            <p><img src="./../assets/icons/star-dark.svg" alt="">True luxury is the </p>
+                            <p>profound connection to </p>
+                            <p>the essence of a</p>
+                            <p>destination.</p>
+                        </div>
+                    </div>
+                    <div class="philosophy__content">
+                        <img src="./../assets/img/world-elepsis-dot.webp" alt="">
+                        <div class="philosophy__info">
+
+                            <div class="philosophy__title philosophy__title-web">
+                                <p>We design journeys</p>
+                                <p>where every detail serves a singular purpose:</p>
+                                <p>to<img src="./../assets/icons/arrow-curvy.svg" alt="" class="philosophy__arrow">silence
+                                    the outside</p>
+                                <p>world<img src="./../assets/icons/globus-white.svg" alt="" class="philosophy__globus">and
+                                    awaken<span>a personal resonance.</span></p>
+                            </div>
+
+                            <div class="philosophy__title philosophy__title-mob">
+                                <p>We design journeys</p>
+                                <p>where every detail </p>
+                                <p> serves a singular</p>
+                                <p>purpose:</p>
+                                <p>to<img src="./../assets/icons/arrow-curvy.svg" alt="" class="philosophy__arrow">silence
+                                    the </p>
+                                <p>outside</p>
+                                <p>world<img src="./../assets/icons/globus-white.svg" alt="" class="philosophy__globus">and
+                                    awaken</p>
+                                <p>a personal resonance.</p>
+                            </div>
+
+                            <button class="button">
+                                <p>Start Your Journey</p>
+                                <div>
+                                    <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+
+        <section class="partnership-booking">
+            <div class="partnership-container">
+                <div class="booking-content">
+                    <p class="section-label">
+                        <img src="./../assets/icons/dots-pyramid-dark.svg" alt="" class="section-label-image">
+                        <span>Partnership</span>
+                    </p>
+
+                    <h2 class="booking-title">
+                        Fill out the form below so we can <br>
+                        <span class="secondary">find the best travel options for you</span>
+                    </h2>
+
+                    <p class="booking-subtitle">Our team will get in touch with you within 24 hours to begin crafting
+                        your journey.</p>
+
+                    <form class="booking-form">
+                        <div class="form-row row-3">
+                            <input type="tel" class="input-field" placeholder="+1 (000)-000-00-00">
+                            <input type="text" class="input-field" placeholder="Name">
+                            <input type="email" class="input-field" placeholder="Email">
+                        </div>
+
+
+                        <div class="form-row row-mixed">
+                            <input type="text" class="input-field field-dest" placeholder="Destination">
+                            <input type="text" class="input-field field-date" placeholder="Dates">
+                            <input type="text" class="input-field field-date" placeholder="Type of Request">
+                        </div>
+
+                        <textarea class="textarea-field" placeholder="Message"></textarea>
+
+                        <div class="privacy-row">
+                            <input type="checkbox" id="privacy-check" class="custom-checkbox">
+                            <label for="privacy-check">You agree to our friendly <a href="#">privacy policy</a>.</label>
+                        </div>
+
+                        <button type="submit" class="learn-more-btn">
+                            <span>Learn more</span>
+                            <div class="arrow-circle">
+                                <img src="./../assets/icons/right-arrow-prim.svg" alt="">
+                            </div>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="booking-image-side">
+                    <img src="./../assets/img/form-img.webp" alt="">
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="footer fade-in">
+        <div class="footer__layout">
+            <div class="footer__navigation">
+                <div class="footer__column footer__column_left">
+                    <div class="footer__nav-section footer__s1">
+                        <p class="footer__title">Navigation</p>
+                        <div class="footer__links">
+                            <a class="footer__link" href="">Main</a>
+                            <a class="footer__link" href="">Team</a>
+                            <a class="footer__link" href="">Investments</a>
+                            <a class="footer__link" href="">Contacts</a>
+                            <a class="footer__link" href="">Cases</a>
+                        </div>
+                    </div>
+
+                    <div class="footer__nav-section footer__s3">
+                        <p class="footer__title">Investments</p>
+                        <div class="footer__links">
+                            <a class="footer__link" href="">What is it?</a>
+                            <a class="footer__link" href="">What we offer</a>
+                            <a class="footer__link" href="">Advantages of investments</a>
+                            <a class="footer__link" href="">Investment models</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__column footer__column_right">
+                    <div class="footer__nav-section footer__s2">
+                        <p class="footer__title">About us</p>
+                        <div class="footer__links">
+
+                            <a class="footer__link" href="">Team</a>
+                            <a class="footer__link" href="">Vacancies</a>
+                        </div>
+                    </div>
+
+                    <div class="footer__nav-section footer__s4">
+
+                        <p class="footer__title">Social networks</p>
+                        <div class="footer__links">
+                            <a class="footer__link" href="">Instagram</a>
+                            <a class="footer__link" href="">Telegram</a>
+                            <a class="footer__link" href="">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__contact-us">
+                <div class="footer__controls">
+                    <button class="footer__btn">
+                        <img src="./../assets/icons/right-arrow.svg" alt="">
+                    </button>
+                    <div class="footer__email">
+                        <span>e-mail</span>
+                        <span>Support@PneumaFit.com</span>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p>Privacy Policy</p>
+                    <p>LUMI CLUB. All rights reserved</p>
+                    <p>Ⓒ 2026</p>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+    <img src="./../assets/footer-logo.png" alt="" class="footer__background" />
+
+    <script src="./../libs/swiper/swiper-bundle.min.js" defer></script>
+    <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js" defer></script>
+    <script src="./../libs/gsap/gsap.min.js" defer></script>
+    <script src="./../libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="./../script.js" defer></script>
+    <script src="./../js/scrollButtons.js" defer></script>
+    <script src="./../js/burger.js" defer></script>
+</body>
+
+</html>

@@ -152,3 +152,56 @@ blocks.forEach((block) => {
     block.classList.add('active');
   });
 });
+
+
+
+//Mask for phone
+const phoneInputs = document.querySelectorAll('input[type="tel"]');
+
+phoneInputs.forEach((input) => {
+  if (!input) return;
+
+
+  input.setAttribute("placeholder", "+1 (000)-000-00-00");
+
+  function formatPhone(digits) {
+    digits = digits.slice(0, 10);
+    let result = "";
+
+    if (digits.length > 0) {
+      result = "+1 (" + digits.slice(0, 3);
+    }
+    if (digits.length >= 3) {
+      result += ")-" + digits.slice(3, 6);
+    }
+    if (digits.length >= 6) {
+
+      result += "-" + digits.slice(6, 8);
+    }
+    if (digits.length >= 8) {
+
+      result += "-" + digits.slice(8, 10);
+    }
+    return result;
+  }
+
+  function getDigits(value) {
+    return value.replace(/^\+1/, "").replace(/\D/g, "");
+  }
+
+  input.addEventListener("input", (e) => {
+    const digits = getDigits(e.target.value);
+    e.target.value = formatPhone(digits);
+  });
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Backspace") {
+      const digits = getDigits(input.value);
+
+      if (digits.length > 0) {
+        e.preventDefault();
+        input.value = formatPhone(digits.slice(0, -1));
+      }
+    }
+  });
+});

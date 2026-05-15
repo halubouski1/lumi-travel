@@ -231,7 +231,23 @@
 
   }
 
+  &_dark {
+    background-color: #413421;
+    color: white;
 
+    div {
+      background-color: white;
+    }
+
+    img {
+      transform: rotate(-45deg);
+    }
+
+    &:hover {
+      background-color: white;
+      color: $color-primary;
+    }
+  }
 }
 
 
