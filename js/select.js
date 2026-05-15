@@ -1,26 +1,47 @@
-const selectTriggers = document.querySelectorAll('.select .select-trigger');
+document.querySelectorAll('.custom-select').forEach((select) => {
+  const trigger = select.querySelector('.custom-select__trigger');
+  const dropdown = select.querySelector('.custom-select__dropdown');
+  const label = trigger.querySelector('.custom-select__trigger-label');
 
-selectTriggers.forEach((trigger) => {
-  const options = trigger.nextElementSibling;
+  if (!trigger || !dropdown) return;
 
-  trigger.addEventListener('click', () => {
-    options.classList.toggle('open');
-    trigger.classList.toggle('active');
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = dropdown.classList.contains('is-open');
+
+    // close all other open dropdowns
+    document.querySelectorAll('.custom-select__dropdown.is-open').forEach((d) => {
+      d.classList.remove('is-open');
+      d.closest('.custom-select').querySelector('.custom-select__trigger').classList.remove('is-active');
+    });
+
+    if (!isOpen) {
+      dropdown.classList.add('is-open');
+      trigger.classList.add('is-active');
+    }
   });
 
-  options.querySelectorAll('li').forEach((option) => {
+  dropdown.querySelectorAll('.custom-select__option').forEach((option) => {
     option.addEventListener('click', () => {
-      trigger.querySelector('span').textContent = option.textContent;
-      trigger.classList.add('has-value');
-      trigger.classList.remove('active');
-      options.classList.remove('open');
+      dropdown.querySelectorAll('.custom-select__option').forEach((o) => o.classList.remove('is-selected'));
+      option.classList.add('is-selected');
+
+      if (label) label.textContent = option.dataset.value ?? option.textContent.trim();
+
+      dropdown.classList.remove('is-open');
+      trigger.classList.remove('is-active');
+
+      select.dispatchEvent(new CustomEvent('custom-select:change', {
+        bubbles: true,
+        detail: { value: option.dataset.value ?? option.textContent.trim(), option },
+      }));
     });
   });
+});
 
-  document.addEventListener('click', (e) => {
-    if (!trigger.parentElement.contains(e.target)) {
-      options.classList.remove('open');
-      trigger.classList.remove('active');
-    }
+document.addEventListener('click', () => {
+  document.querySelectorAll('.custom-select__dropdown.is-open').forEach((d) => {
+    d.classList.remove('is-open');
+    d.closest('.custom-select').querySelector('.custom-select__trigger').classList.remove('is-active');
   });
 });
