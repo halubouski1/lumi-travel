@@ -2,6 +2,7 @@
 
 
 .blog {
+    overflow-x: clip;
 
     &__hero {
         padding: 350px 35px 150px;
@@ -101,6 +102,7 @@
     }
 
     &__2col {
+        min-width: 0;
 
         @include media-tablet-lg {
             grid-template-columns: 1fr;
@@ -109,6 +111,7 @@
     }
 
     &__3col {
+        min-width: 0;
         row-gap: 80px;
 
         @include media-laptop-xl {
@@ -136,6 +139,8 @@
         display: flex;
         flex-direction: column;
         gap: 20px;
+        min-width: 0;
+        max-width: 100%;
 
         @include media-tablet-lg {
             gap: 15px;

@@ -13224,6 +13224,9 @@ body {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 21.33%, rgba(0, 0, 0, 0.5) 76.69%);
 }
 
+.blog {
+  overflow-x: clip;
+}
 .blog__hero {
   padding: 350px 35px 150px;
   display: flex;
@@ -13334,6 +13337,9 @@ body {
     padding: 50px 10px 100px;
   }
 }
+.blog__2col {
+  min-width: 0;
+}
 @media (max-width: 992px) {
   .blog__2col {
     grid-template-columns: 1fr;
@@ -13341,6 +13347,7 @@ body {
   }
 }
 .blog__3col {
+  min-width: 0;
   row-gap: 80px;
 }
 @media (max-width: 1600px) {
@@ -13371,6 +13378,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-width: 0;
+  max-width: 100%;
 }
 @media (max-width: 992px) {
   .blog__card {
