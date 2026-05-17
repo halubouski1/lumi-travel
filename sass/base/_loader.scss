@@ -12,12 +12,20 @@
   height: 100vh;
   height: 100dvh;
   opacity: 1;
+  visibility: visible;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
   background-color: $color-primary;
   overflow: hidden;
   cursor: progress;
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+#preloader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .loader {

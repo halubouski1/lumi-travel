@@ -1292,12 +1292,20 @@ body {
   height: 100vh;
   height: 100dvh;
   opacity: 1;
+  visibility: visible;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
   background-color: #F4EFE8;
   overflow: hidden;
   cursor: progress;
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+#preloader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .loader {
@@ -6835,6 +6843,11 @@ body {
   width: 100%;
   overflow: hidden;
 }
+@media (max-width: 992px) {
+  .about .network__layout {
+    overflow: visible;
+  }
+}
 .about .network__bg {
   position: absolute;
   z-index: 2;
@@ -6925,6 +6938,7 @@ body {
     order: 1;
     flex-direction: column-reverse;
     gap: 50px;
+    height: auto;
   }
 }
 .about .network__intro-top {
@@ -7078,7 +7092,9 @@ body {
 }
 @media (max-width: 992px) {
   .about .network__feature {
-    aspect-ratio: 330/354;
+    aspect-ratio: auto;
+    height: auto;
+    min-height: 0;
   }
 }
 .about .network__feature-image {
@@ -7121,7 +7137,8 @@ body {
 }
 @media (max-width: 768px) {
   .about .network__feature-image {
-    height: calc(100% - 116px);
+    height: auto;
+    min-height: 0;
   }
 }
 .about .network__feature-text {
@@ -7197,13 +7214,14 @@ body {
     font-weight: 400;
     line-height: 1.9rem;
     gap: 5px;
+    margin-top: 14px;
   }
   .about .network__feature-text img {
     margin: 5px 2px 0;
     width: 9px;
   }
   .about .network__feature-text span {
-    width: 300px;
+    width: 100%;
   }
 }
 .about .partners.hero {
