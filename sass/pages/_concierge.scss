@@ -213,7 +213,8 @@
       }
     }
 
-    &__tabs.swiper-initialized &__tab-list {
+    &__tabs.swiper-initialized &__tab-list,
+    &__tabs.swiper-initialized .swiper-wrapper {
       gap: 0;
     }
 
