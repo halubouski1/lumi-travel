@@ -105,6 +105,7 @@
         @include media-tablet-lg {
             grid-template-columns: 1fr;
             gap: 30px;
+            overflow: hidden;
         }
     }
 
@@ -117,6 +118,7 @@
 
         @include media-laptop-lg {
             row-gap: 60px;
+            overflow: hidden;
         }
 
         @include media-laptop {

@@ -13338,6 +13338,7 @@ body {
   .blog__2col {
     grid-template-columns: 1fr;
     gap: 30px;
+    overflow: hidden;
   }
 }
 .blog__3col {
@@ -13351,6 +13352,7 @@ body {
 @media (max-width: 1440px) {
   .blog__3col {
     row-gap: 60px;
+    overflow: hidden;
   }
 }
 @media (max-width: 1200px) {
