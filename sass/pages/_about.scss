@@ -692,7 +692,7 @@
 
             @include media-tablet-sm {
                 height: 950px;
-                max-height: 100vh;
+                max-height: var(--fixed-vh);
             }
 
             &::after {

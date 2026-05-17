@@ -3,7 +3,7 @@
 .partnership-booking {
     background-color: #F3EEE6;
     display: flex;
-    min-height: 100vh;
+    min-height: var(--fixed-vh);
 
     position: relative;
     z-index: 4;

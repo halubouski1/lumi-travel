@@ -7249,7 +7249,7 @@ body {
 @media (max-width: 600px) {
   .about .partners.hero {
     height: 950px;
-    max-height: 100vh;
+    max-height: var(--fixed-vh);
   }
 }
 .about .partners.hero::after {
@@ -13642,7 +13642,7 @@ body {
 .partnership-booking {
   background-color: #F3EEE6;
   display: flex;
-  min-height: 100vh;
+  min-height: var(--fixed-vh);
   position: relative;
   z-index: 4;
   margin: -100px 20px 0;
