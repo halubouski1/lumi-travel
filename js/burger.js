@@ -2,8 +2,8 @@ const burgerBtn = document.querySelector('.burger-button');
 const burger = document.querySelector('.burger');
 const closeBtn = document.querySelector('.burger__cross');
 const panel = document.querySelector('.burger__panel');
-const body = document.body;
-const html = document.documentElement;
+const bodyB = document.body;
+const htmlB = document.documentElement;
 const menuLinks = document.querySelectorAll('.burger__navigation a');
 
 if (burgerBtn && burger && closeBtn) {
@@ -12,23 +12,23 @@ if (burgerBtn && burger && closeBtn) {
   const lockScroll = () => {
     scrollPosition = window.scrollY || window.pageYOffset;
     window.lenis?.stop();
-    html.classList.add('html--lock');
-    body.classList.add('body--lock');
-    body.style.position = 'fixed';
-    body.style.top = `-${scrollPosition}px`;
-    body.style.left = '0';
-    body.style.right = '0';
-    body.style.width = '100%';
+    htmlB.classList.add('html--lock');
+    bodyB.classList.add('body--lock');
+    bodyB.style.position = 'fixed';
+    bodyB.style.top = `-${scrollPosition}px`;
+    bodyB.style.left = '0';
+    bodyB.style.right = '0';
+    bodyB.style.width = '100%';
   };
 
   const unlockScroll = () => {
-    html.classList.remove('html--lock');
-    body.classList.remove('body--lock');
-    body.style.position = '';
-    body.style.top = '';
-    body.style.left = '';
-    body.style.right = '';
-    body.style.width = '';
+    htmlB.classList.remove('html--lock');
+    bodyB.classList.remove('body--lock');
+    bodyB.style.position = '';
+    bodyB.style.top = '';
+    bodyB.style.left = '';
+    bodyB.style.right = '';
+    bodyB.style.width = '';
     window.scrollTo(0, scrollPosition);
     window.lenis?.start();
   };

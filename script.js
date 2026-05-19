@@ -42,7 +42,7 @@ if (window.scrollY > 0) {
   window.scrollTo(0, 0); // Сбросить прокрутку в начало при загрузке
 }
 
-const classesToExclude = ['burger'];
+const classesToExclude = ['burger', 'modal'];
 
 function getCurrentScale() {
   const body = document.body;
@@ -121,6 +121,59 @@ lenis.on('scroll', (e) => {
 });
 
 // popup
+
+const consultationTriggers = document.querySelectorAll('[data-modal-trigger]');
+const consultationModal = document.querySelector('.modal');
+const body = document.body;
+const html = document.documentElement;
+
+if (consultationTriggers.length && consultationModal) {
+  const consultationCloseElement = consultationModal?.querySelector('[data-modal-close]');
+  const consultationForm = consultationModal?.querySelector('.modal__form');
+
+  const openConsultationModal = () => {
+    if (!consultationModal) return;
+
+    consultationModal.classList.add('is-open');
+
+    html.classList.add('html--lock');
+    body.classList.add('body--lock');
+
+  };
+
+  const closeConsultationModal = () => {
+    if (!consultationModal) return;
+
+    consultationModal.classList.remove('is-open');
+
+    html.classList.remove('html--lock');
+    body.classList.remove('body--lock');
+  };
+
+  consultationTriggers.forEach((trigger) => {
+
+    trigger.addEventListener('click', openConsultationModal);
+
+  });
+
+  consultationCloseElement?.addEventListener('click', closeConsultationModal);
+
+  consultationModal?.addEventListener('click', (event) => {
+    if (event.target === consultationModal) {
+      closeConsultationModal();
+    }
+  });
+
+  consultationForm?.addEventListener('submit', (event) => {
+    event.preventDefault();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && consultationModal?.classList.contains('is-open')) {
+      closeConsultationModal();
+    }
+  });
+}
 
 
 

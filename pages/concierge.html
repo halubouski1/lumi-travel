@@ -67,7 +67,7 @@
 
     <p class="header__title">LUMI CLUB</p>
 
-    <button class="button button_sm header__button">
+    <button class="button button_sm header__button" data-modal-trigger>
       <p>Start Your Journey</p>
       <div>
         <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
@@ -89,7 +89,7 @@
 
 
       </div>
-      <button class="button hero__content-btn">
+      <button class="button hero__content-btn" data-modal-trigger>
         <p>Request a quote</p>
         <div>
           <img src="./../assets/icons/right-arrow.svg" alt="arrow" />
@@ -660,6 +660,32 @@
 
   </footer>
   <img src="./../assets/footer-logo.png" alt="" class="footer__background" />
+  <div class="modal" aria-hidden="true">
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" aria-label="Close consultation form" data-modal-close>
+        <img src="./assets/icons/modal-close.svg" alt="" />
+      </button>
+      <div class="modal__content">
+        <p class="modal__title">
+          <span>Fill out a</span>
+          <span class="secondary">consultation request</span>
+        </p>
+
+        <form class="modal__form">
+          <input type="text" class="input-field" name="name" placeholder="Name" autocomplete="name" />
+          <input type="tel" class="input-field" name="phone" placeholder="+1 (000)-000-00-00" autocomplete="tel" />
+          <input type="email" class="input-field" name="email" placeholder="example@email.com" autocomplete="email" />
+
+          <button class="button modal__button">
+            <p>Start Your Journey</p>
+            <div>
+              <img src="./../assets/icons/right-arrow-prim.svg" alt="arrow" />
+            </div>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
 
   <script src="./../libs/swiper/swiper-bundle.min.js" defer></script>
   <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js" defer></script>
