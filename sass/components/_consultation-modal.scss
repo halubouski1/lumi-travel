@@ -132,6 +132,10 @@
         background-color: rgba(65, 52, 33, 1);
         transform: scale(1.05);
     }
+
+    @include media-tablet-sm {
+        width: 100%;
+    }
 }
 
 .modal {
