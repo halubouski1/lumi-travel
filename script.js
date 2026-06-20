@@ -166,6 +166,19 @@ if (consultationTriggers.length && consultationModal) {
 
   consultationForm?.addEventListener('submit', (event) => {
     event.preventDefault();
+
+    const formData = new FormData(consultationForm);
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(formData).toString(),
+    })
+      .then(() => {
+        closeConsultationModal();
+        consultationForm.reset();
+      })
+      .catch((error) => alert(error));
   });
 
   document.addEventListener('keydown', (event) => {
@@ -176,6 +189,14 @@ if (consultationTriggers.length && consultationModal) {
 }
 
 
+
+// WhatsApp widget — show after scrolling past hero
+const whatsappWidget = document.querySelector('.whatsapp-widget');
+if (whatsappWidget) {
+  window.addEventListener('scroll', () => {
+    whatsappWidget.classList.toggle('is-visible', window.scrollY > window.innerHeight * 0.75);
+  }, { passive: true });
+}
 
 //Fade-in
 

@@ -464,12 +464,12 @@
           <span class="secondary">consultation request</span>
         </p>
 
-        <form class="modal__form">
+        <form name="contact" method="POST" netlify class="modal__form">
           <input type="text" class="input-field" name="name" placeholder="Name" autocomplete="name" />
           <input type="tel" class="input-field" name="phone" placeholder="+1 (000)-000-00-00" autocomplete="tel" />
           <input type="email" class="input-field" name="email" placeholder="example@email.com" autocomplete="email" />
 
-          <button class="button modal__button">
+          <button type="submit" class="button modal__button">
             <p>Start Your Journey</p>
             <div>
               <img src="./../assets/icons/right-arrow-prim.svg" alt="arrow" />
@@ -489,6 +489,13 @@
   <script src="./../script.js" defer></script>
   <script src="./../js/scrollButtons.js" defer></script>
   <script src="./../js/burger.js" defer></script>
+
+  <a href="https://wa.me/447828736777" class="whatsapp-widget" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.979-1.406A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" fill="white"/>
+      <path d="M17.006 14.494c-.274-.137-1.618-.798-1.868-.889-.25-.09-.432-.136-.614.137-.182.273-.706.888-.864 1.07-.159.182-.318.205-.592.068-.273-.137-1.155-.426-2.2-1.358-.813-.725-1.362-1.62-1.521-1.893-.159-.274-.017-.422.12-.558.122-.122.273-.319.41-.478.136-.16.181-.274.272-.456.09-.183.045-.342-.023-.478-.068-.137-.614-1.48-.841-2.027-.222-.533-.447-.46-.614-.469-.159-.007-.341-.009-.523-.009-.183 0-.478.069-.729.342-.25.274-.956.934-.956 2.277 0 1.344.979 2.642 1.115 2.824.136.182 1.928 2.944 4.671 4.13.653.282 1.163.45 1.561.576.656.208 1.253.179 1.724.108.526-.078 1.618-.661 1.846-1.3.228-.638.228-1.185.16-1.3-.068-.114-.25-.182-.523-.319z" fill="#25D366"/>
+    </svg>
+  </a>
 </body>
 
 </html>
